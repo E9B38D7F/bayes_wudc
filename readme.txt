@@ -1,0 +1,1 @@
+https://posev.substack.com/p/rewinding-the-tape-on-wudc
