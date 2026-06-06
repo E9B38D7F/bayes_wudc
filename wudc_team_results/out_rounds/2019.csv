@@ -1,0 +1,34 @@
+round_num,round_name,og,oo,cg,co,og_progress,oo_progress,cg_progress,co_progress
+10,Open Partial Double Octofinal,Sydney C,Cornell A,Brown B,Durham B,false,true,true,false
+10,Open Partial Double Octofinal,Rochester A,Amherst A,Brown A,LSE B,true,false,false,true
+10,Open Partial Double Octofinal,Pennsylvania A,Stanford C,Leiden A,Taylor's A,false,true,true,false
+10,Open Partial Double Octofinal,Yale C,Hart House C,Macquarie B,Cornell B,false,false,true,true
+10,Open Partial Double Octofinal,Queensland A,Wollongong A,Yale B,PEP Belgrade A,true,false,true,false
+10,Open Partial Double Octofinal,IBA Dhaka A,Hart House B,Tel Aviv A,Yale A,true,false,true,false
+10,Open Partial Double Octofinal,Princeton A,Harvard A,Harvard D,CU Hong Kong B,true,true,false,false
+10,Open Partial Double Octofinal,LSE A,Cambridge B,Brandeis A,Cambridge C,true,false,false,true
+11,ESL Quarterfinal,Indonesia A,Gadjah Mada A,IIU Malaysia A,IIU Malaysia B,false,false,true,true
+11,ESL Quarterfinal,Comillas A,Johannesburg A,Tartu A,North-West A,true,false,false,true
+11,ESL Quarterfinal,Lahore Management A,Witwatersrand B,HSE Moscow A,Hebrew Jerusalem B,false,false,true,true
+11,ESL Quarterfinal,Münster A,Tokyo A,IIU Malaysia C,IBA Dhaka B,true,true,false,false
+12,EFL Semifinal,IT Bandung A,Beijing FSU A,Keio A,Sriwijaya A,true,false,true,false
+12,EFL Semifinal,Rosario B,Binus A,Rosario A,Binus B,true,false,false,true
+13,Open Octofinal,Rochester A,LSE B,Harvard B,Zagreb A,false,false,true,true
+13,Open Octofinal,Oxford B,IBA Dhaka A,Durham A,Tel Aviv A,true,false,true,false
+13,Open Octofinal,Queensland A,UCD L&H A,Melbourne B,Yale B,false,true,false,true
+13,Open Octofinal,Sydney B,LSE A,Cambridge A,Cambridge C,true,false,true,false
+13,Open Octofinal,Oxford A,Cape Town A,Cornell A,Brown B,true,true,false,false
+13,Open Octofinal,Harvard A,Oxford C,Pennsylvania B,Princeton A,false,true,false,true
+13,Open Octofinal,Macquarie B,Stanford E,Sydney E,Cornell B,false,true,false,true
+13,Open Octofinal,Sydney A,Leiden A,Sydney D,Stanford C,true,false,true,false
+14,ESL Semifinal,HSE Moscow A,Comillas A,Hebrew Jerusalem B,North-West A,true,false,true,false
+14,ESL Semifinal,Münster A,IIU Malaysia B,Tokyo A,IIU Malaysia A,false,false,true,true
+15,Open Quarterfinal,Zagreb A,Stanford E,Harvard B,Cornell B,true,false,false,true
+15,Open Quarterfinal,Yale B,Oxford C,Princeton A,UCD L&H A,false,true,false,true
+15,Open Quarterfinal,Sydney A,Sydney D,Cape Town A,Oxford A,true,true,false,false
+15,Open Quarterfinal,Oxford B,Durham A,Cambridge A,Sydney B,false,true,false,true
+16,Open Semifinal,Oxford C,Zagreb A,Cornell B,UCD L&H A,false,true,true,false
+16,Open Semifinal,Durham A,Sydney B,Sydney D,Sydney A,false,false,true,true
+17,EFL Grand Final,IT Bandung A,Rosario B,Keio A,Binus B,false,false,true,false
+18,ESL Grand Final,Hebrew Jerusalem B,HSE Moscow A,Tokyo A,IIU Malaysia A,true,false,false,false
+19,Open Grand Final,Cornell B,Sydney A,Sydney D,Zagreb A,false,false,true,false

@@ -1,0 +1,34 @@
+round_num,round_name,og,oo,cg,co,og_progress,oo_progress,cg_progress,co_progress
+10,Partial Octofinals,TEL AVIV C,IBA-DU A,CARLETON A,UWA A,false,true,false,true
+10,Partial Octofinals,MALAYA A,CORNELL A,CAPE TOWN B,LSE A,true,false,false,true
+10,Partial Octofinals,HARVARD C,IIUM A,YALE D,ATENEO A,false,true,true,false
+10,Partial Octofinals,BUDS A,VIC A,HARVARD D,YALE E,false,true,false,true
+10,Partial Octofinals,USU A,TCD PHIL A,BROWN A,HOPKINS A,true,true,false,false
+10,Partial Octofinals,CAMBRIDGE B,YALE B,HARVARD B,UNSW A,false,true,false,true
+10,Partial Octofinals,EDINBURGH A,OXFORD B,OXFORD C,SWARTHMORE A,false,true,true,false
+10,Partial Octofinals,DLSU A,MONASH A,STANFORD C,QDU A,true,true,false,false
+11,Octofinals,OXFORD A,CAMBRIDGE A,YALE E,VIC A,true,true,false,false
+11,Octofinals,STANFORD A,YALE D,TEL AVIV B,IIUM A,true,false,false,true
+11,Octofinals,MALAYA A,LSE A,DURHAM A,YALE A,false,false,true,true
+11,Octofinals,USU B,DLSU A,MONASH A,USU C,true,false,false,true
+11,Octofinals,UWA A,UCD L&amp;H A,TEL AVIV A,IBA-DU A,false,false,true,true
+11,Octofinals,PRINCETON A,YALE C,OXFORD C,OXFORD B,true,false,false,true
+11,Octofinals,UNSW A,YALE B,CAMBRIDGE C,ANU A,true,false,true,false
+11,Octofinals,HARVARD A,USU A,USU D,TCD PHIL A,true,true,false,false
+12,Quarterfinals,IIUM A,STANFORD A,OXFORD A,CAMBRIDGE A,false,true,true,false
+12,Quarterfinals,IBA-DU A,PRINCETON A,OXFORD B,TEL AVIV A,false,true,true,false
+12,Quarterfinals,USU A,DURHAM A,HARVARD A,YALE A,false,false,true,true
+12,Quarterfinals,CAMBRIDGE C,USU B,USU C,UNSW A,false,true,true,false
+13,Semifinals,HARVARD A,YALE A,USU C,USU B,true,false,true,false
+13,Semifinals,OXFORD A,OXFORD B,PRINCETON A,STANFORD A,false,false,true,true
+14,Grand Final,HARVARD A,PRINCETON A,STANFORD A,USU C,true,false,false,false
+15,ESL Quarterfinals,GUU A,HEBREW A,BELGRADE A,VIENNA A,false,true,true,false
+15,ESL Quarterfinals,MONTREAL A,BERLIN A,UFS A,SOLBRIDGE A,true,false,false,true
+15,ESL Quarterfinals,NWU-PUKKE A,UMAC A,CORRIENTE A,INDONESIA A,false,true,true,false
+15,ESL Quarterfinals,MUNICH A,OXFORD D,UGM A,SUFE A,false,true,false,true
+16,ESL Semifinals,SOLBRIDGE A,BELGRADE A,HEBREW A,MONTREAL A,false,true,false,true
+16,ESL Semifinals,OXFORD D,CORRIENTE A,UMAC A,SUFE A,true,true,false,false
+17,ESL Finals,BELGRADE A,MONTREAL A,CORRIENTE A,OXFORD D,false,false,false,true
+18,EFL Semifinals,INDONESIA B,ROSARIO B,ITS A,COMILLAS A,false,true,false,true
+18,EFL Semifinals,BINUS A,ROSARIO A,INDONESIA D,BEIHANG B,true,true,false,false
+19,EFL Finals,BINUS A,ROSARIO A,ROSARIO B,COMILLAS A,false,false,false,true

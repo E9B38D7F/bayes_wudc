@@ -1,0 +1,34 @@
+round_num,round_name,og,oo,cg,co,og_progress,oo_progress,cg_progress,co_progress
+10,Partial Double-Octofinals,University of Sydney Union H,University of New South Wales C,University of Auckland A,Ateneo de Manila University CF,true,false,false,true
+10,Partial Double-Octofinals,Bina Nusantara University B,Yale University B,Princeton University A,Cambridge Union Society B,false,false,true,true
+10,Partial Double-Octofinals,Hart House B,Cornell University A,Hankuk University of Foreign Studies A,"University of California, Los Angeles A",true,false,false,true
+10,Partial Double-Octofinals,Harvard College D,"Sunway University, Malaysia A","Queen’s Debating Union, Queen’s University A",Sciences Po A,true,false,false,true
+10,Partial Double-Octofinals,Hobart and William Smith Colleges B,University of Technology MARA C,Hart House A,Australian National University A,false,true,false,true
+10,Partial Double-Octofinals,Princeton University G,The University of Melbourne A,University of New South Wales B,National University of Singapore A,true,false,false,true
+10,Partial Double-Octofinals,University of Sydney Union C,University of Chicago B,Harvard College C,University of Chicago C,false,true,false,true
+10,Partial Double-Octofinals,"University of California, Berkeley A",Ateneo de Manila University LN,Nanyang Technological University B,University of the Philippines Diliman B,true,false,true,false
+11,Octofinals,McGill University A,Cambridge Union Society B,Princeton University A,University of Zagreb A,true,false,false,true
+11,Octofinals,Tel Aviv University A,University of Oxford B,University of Technology MARA C,Australian National University A,true,true,false,false
+11,Octofinals,University of Sydney Union D,University of Oxford A,Nanyang Technological University B,"University of California, Berkeley A",true,true,false,false
+11,Octofinals,University of Sydney Union H,University of New South Wales A,Dartmouth College A,Ateneo de Manila University CF,false,true,true,false
+11,Octofinals,Stanford University A,"University of Bucharest, Romania A",Sciences Po A,Harvard College D,true,true,false,false
+11,Octofinals,University of Chicago B,University of Sydney Union E,University of Chicago C,University of Sydney Union A,true,false,false,true
+11,Octofinals,Princeton University G,National University of Singapore A,Yale University A,University of Sydney Union F,false,true,false,true
+11,Octofinals,Hart House B,"University of California, Los Angeles A",University of Sydney Union B,University of Belgrade A,false,false,true,true
+12,Quarterfinals,University of Sydney Union B,Tel Aviv University A,University of Oxford B,University of Belgrade A,true,false,false,true
+12,Quarterfinals,University of New South Wales A,"University of Bucharest, Romania A",Dartmouth College A,Stanford University A,false,false,true,true
+12,Quarterfinals,National University of Singapore A,University of Sydney Union D,University of Sydney Union F,University of Oxford A,true,false,false,true
+12,Quarterfinals,University of Zagreb A,University of Chicago B,McGill University A,University of Sydney Union A,true,true,false,false
+13,Semifinals,University of Oxford A,Stanford University A,National University of Singapore A,Dartmouth College A,true,true,false,false
+13,Semifinals,University of Sydney Union B,University of Belgrade A,University of Chicago B,University of Zagreb A,true,true,false,false
+14,Grand Final,Stanford University A,University of Oxford A,University of Belgrade A,University of Sydney Union B,false,true,false,false
+15,ESL Quarterfinals,Bina Nusantara University A,University of Arts Belgrade A,Delhi Technological University 1,Haifa University A 💻,true,false,false,true
+15,ESL Quarterfinals,"Indian Institute of Technology, Bombay B",University of Belgrade B,"Independent University, Bangladesh A",Higher School of Economics (Saint-Petersburg) A,true,true,false,false
+15,ESL Quarterfinals,"Indian Institute of Technology, Bombay A","Indian Institute of Technology, Bombay C",De La Salle University EJ,The University of Hong Kong D,false,true,true,false
+15,ESL Quarterfinals,University of the Philippines Los Baños A,Kwame Nkrumah University of Science and Technology B,The University of Tokyo A,"University of Bucharest, Romania B",true,true,false,false
+16,ESL Semifinals,University of Belgrade B,De La Salle University EJ,"Indian Institute of Technology, Bombay C","Indian Institute of Technology, Bombay B",true,false,true,false
+16,ESL Semifinals,Haifa University A 💻,Kwame Nkrumah University of Science and Technology B,Bina Nusantara University A,University of the Philippines Los Baños A,true,true,false,false
+17,ESL Finals,Kwame Nkrumah University of Science and Technology B,University of Belgrade B,"Indian Institute of Technology, Bombay C",Haifa University A 💻,false,true,false,false
+18,EFL Semifinals,The University of Tokyo B,Universitas Indonesia 1,Universidad del Rosario A,University of Belgrade C,false,true,false,true
+18,EFL Semifinals,BeiHang University A,University of Belgrade D,Atma Jaya Catholic University Of Indonesia A,Telkom University Telkom,false,true,true,false
+19,EFL Finals,Atma Jaya Catholic University Of Indonesia A,University of Belgrade C,University of Belgrade D,Universitas Indonesia 1,false,true,false,false

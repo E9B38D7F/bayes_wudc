@@ -1,0 +1,34 @@
+round_num,round_name,og,oo,cg,co,og_progress,oo_progress,cg_progress,co_progress
+10,Partial Double Octofinals,LSE A,Sheffield A,Ateneo 4,Tokyo A,false,false,true,true
+10,Partial Double Octofinals,Melbourne 1,Princeton B,Cambridge B,Auckland A,false,true,false,true
+10,Partial Double Octofinals,HUJI B,Imperial 1,Bates 1,TCD Hist 1,true,false,false,true
+10,Partial Double Octofinals,Auckland B,Hart House A,NU Q,MAD 1,true,false,true,false
+10,Partial Double Octofinals,LUMS B,Harvard C,Harvard B,Belgrade A,true,false,false,true
+10,Partial Double Octofinals,Streitkultur A,Sydney B,Sofia A,Phil A,false,true,true,false
+10,Partial Double Octofinals,Cornell 2,Sydney A,Edinburgh B,GLC Z,false,true,true,false
+10,Partial Double Octofinals,USU C,Yale 1,Oxford C,Imperial 2,false,true,true,false
+11,Octofinals,Zagreb A,Ateneo 4,MQU A,Tokyo A,true,false,false,true
+11,Octofinals,Ateneo de Manila 1,Princeton B,Princeton C,Auckland A,true,true,false,false
+11,Octofinals,TCD Hist 1,Ateneo de Manila 2,ANU 1,HUJI B,false,true,true,false
+11,Octofinals,Edinburgh A,Sofia A,Bard A,Sydney B,false,true,false,true
+11,Octofinals,LSE B,Oxford C,Yale 2,Yale 1,true,true,false,false
+11,Octofinals,Edinburgh B,Sydney A,Oxford 1,NUS A,false,false,true,true
+11,Octofinals,Monash 2,NU Q,Auckland B,Harvard A,false,true,true,false
+11,Octofinals,LUMS B,Belgrade A,Taylor’s 1,McGill A,false,false,true,true
+12,Quarterfinals,McGill A,Zagreb A,Taylor’s 1,Tokyo A,true,true,false,false
+12,Quarterfinals,Auckland B,Ateneo de Manila 1,Princeton B,NU Q,true,true,false,false
+12,Quarterfinals,NUS A,Ateneo de Manila 2,Oxford 1,ANU 1,false,true,false,true
+12,Quarterfinals,Oxford C,LSE B,Sydney B,Sofia A,false,true,true,false
+13,Semifinals,Ateneo de Manila 1,Ateneo de Manila 2,ANU 1,Auckland B,true,true,false,false
+13,Semifinals,LSE B,McGill A,Zagreb A,Sydney B,true,false,true,false
+14,Grand Final,Ateneo de Manila 2,Zagreb A,LSE B,Ateneo de Manila 1,false,true,false,false
+15,ESL Quarterfinals,Zagreb B,SolBridge 2,Macau 1,TAU 1,true,false,false,true
+15,ESL Quarterfinals,UST 1,Zagreb C,Sunway A,Edinburgh C,false,true,true,false
+15,ESL Quarterfinals,De La Salle 2,HWS A,DLSU 1,UPLB 1,false,false,true,true
+15,ESL Quarterfinals,UNWE 1,BDU 2,KEIO 1,Leiden B,false,true,false,true
+16,ESL Semifinals,DLSU 1,Sunway A,Zagreb C,UPLB 1,true,false,false,true
+16,ESL Semifinals,Zagreb B,BDU 2,Leiden B,TAU 1,true,false,false,true
+17,ESL Finals,TAU 1,Zagreb B,UPLB 1,DLSU 1,true,false,false,false
+18,EFL Semifinals,Kyiv A,KNU 1,St Petersburg 1,TEC CEM 1,true,false,true,false
+18,EFL Semifinals,BUET A,ACG 1,Rosario B,Indonesia 2,true,false,true,false
+19,EFL Finals,Rosario B,BUET A,St Petersburg 1,Kyiv A,false,false,true,false

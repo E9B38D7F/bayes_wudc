@@ -1,0 +1,595 @@
+round_num,og,oo,cg,co,og_points,oo_points,cg_points,co_points
+1,Clemson B,Ghana A,Zagreb A,Alberta B,0,2,3,1
+1,Lisbon A,PEP Belgrade A,Putra Malaysia A,Amherst B,0,3,1,2
+1,Sriwijaya A,Stellenbosch C,Libre de Derecho A,Assumption A,2,1,3,0
+1,Afeka A,IT Bandung A,Split A,Ateneo A,0,2,1,3
+1,Northeastern A,Princeton B,CU Eastern Africa A,Auckland B,1,3,0,2
+1,Georgetown Qatar A,Stanford A,Columbia A,Bates A,0,2,3,1
+1,Colgate C,Johns Hopkins A,Binus International A,Berkeley A,0,2,1,3
+1,Dartmouth A,Bristol A,Middlebury A,Berkeley B,3,1,2,0
+1,Weill Cornell B,Alaska A,Colgate A,Berlin A,0,3,2,1
+1,Jagiellonian A,Cape Town B,Binus A,Brandeis A,0,2,1,3
+1,Rochester A,Sydney D,Hong Kong A,Brown A,0,1,2,3
+1,Melbourne A,Melbourne B,An Najah A,CU Hong Kong A,1,3,0,2
+1,Harvard B,Hebrew Jerusalem A,Rhodes A,Cambridge C,3,2,0,1
+1,Kyushu B,New South Wales A,TCD Hist A,Cape Town C,0,2,3,1
+1,Vienna A,HWS B,Princeton C,Cape Town E,0,2,1,3
+1,Harvard D,Beijing FSU A,Pennsylvania A,Chicago A,2,0,3,1
+1,LSE A,Stanford C,McGill C,CityU Hong Kong A,3,1,2,0
+1,Montréal A,Yale C,Nacional Colombia A,Clemson C,1,3,0,2
+1,Auckland A,UCD L&H A,Chicago C,Colgate B,2,3,1,0
+1,Brown B,Harvard A,Monash A,Comillas B,1,2,3,0
+1,Ghana B,Pretoria B,William & Mary A,Cork A,1,2,3,0
+1,USMA Panamá A,Pretoria A,Macquarie A,Cornell A,0,1,3,2
+1,Southern Illinois B,Clemson D,Seoul A,Cornell B,0,2,1,3
+1,Minas Gerais A,Sydney A,Cape Town D,Cornell C,0,3,2,1
+1,De La Salle B,IIU Malaysia A,Western Sydney A,Duke C,0,3,2,1
+1,Witwatersrand B,Composite A,Comillas A,Fluminense B,3,1,2,0
+1,Southern Illinois A,HSE Moscow A,McGill D,Free State B,0,3,1,2
+1,Macau UST A,Sydney B,De La Salle A,IBA Dhaka B,0,3,2,1
+1,Morehouse A,British Columbia A,Duke B,IIU Malaysia C,3,0,2,1
+1,St Andrews B,Loyola Marymount A,Stellenbosch A,Ibero A,2,1,3,0
+1,St Petersburg State A,North-West A,China Petroleum B,Khartoum A,2,3,0,1
+1,North Georgia A,Swing 1,Multimedia Melaka A,Koç A,0,3,1,2
+1,SolBridge A,Cambridge B,Wollongong B,Kyunghee A,1,2,3,0
+1,Kinnaird A,Cape Town A,Durham A,Kyushu A,0,2,3,1
+1,Khartoum C,Queensland B,Alaska B,La Verne A,0,3,1,2
+1,Hart House C,Yale A,Alberta A,Lahore Management A,0,1,2,3
+1,NYU Abu Dhabi A,Witwatersrand A,CU Hong Kong B,Macquarie B,1,2,0,3
+1,Mississippi B,Keio A,Oxford B,Malaya A,0,2,3,1
+1,Indonesia A,UT Mara A,Australian National A,Morehouse B,1,3,2,0
+1,UCA Khorog A,Pennsylvania B,Binus B,Münster A,0,3,1,2
+1,UT Sydney A,Fluminense A,Hart House B,NUST Bulawayo A,2,0,3,1
+1,Harare Polytechnic A,Clemson A,Rochester C,New South Wales C,3,2,0,1
+1,McGill A,Melbourne C,Navarra A,Otago A,2,3,0,1
+1,Asia Pacific A,Gadjah Mada A,Sydney C,Oxford C,0,1,3,2
+1,Qatar A,Princeton A,Rosario A,Padjadjaran A,2,3,1,0
+1,Coimbra A,McGill B,Fordham A,Parahyangan A,2,3,1,0
+1,Leiden A,Middlebury B,HWS A,Pennsylvania C,2,0,1,3
+1,TCD Phil B,Tel Aviv A,Hebrew Jerusalem B,Princeton D,1,3,2,0
+1,Amherst A,Tufts A,Al-Neelain A,Stanford B,1,2,0,3
+1,Northeastern B,Duke A,Rochester B,Stanford D,3,1,0,2
+1,Queensland A,Indonesia B,Macau A,Stanford E,2,1,0,3
+1,Stellenbosch B,Cambridge A,St Andrews A,Streitkultur A,2,3,0,1
+1,Johannesburg A,Inner Temple A,Columbia B,Swarthmore A,3,0,1,2
+1,Bard A,Tel Aviv B,Bates B,Sydney E,2,0,1,3
+1,Free State A,Queen's B,Stanford F,Tartu A,3,1,2,0
+1,KYU A,Weill Cornell A,Durham B,Technion A,1,0,3,2
+1,TCD Hist B,Virginia A,Oxford A,Tokyo A,0,1,3,2
+1,Khartoum B,Queen's A,Hart House A,Tshwane UT B,0,2,3,1
+1,Western Sydney B,Mississippi A,NUI Galway A,Tsinghua A,1,0,3,2
+1,New South Wales B,Taylor's A,IIU Malaysia B,USAFA A,1,3,0,2
+1,Denver A,Chicago B,Victoria Wellington A,Vermont B,1,2,3,0
+1,Amsterdam A,TCD Phil A,Harvard C,Warwick A,0,1,3,2
+1,Carleton A,Boston A,Stanford G,Wollongong A,2,0,3,1
+1,Rosario B,Glasgow A,Hong Kong UST A,Yale B,1,2,0,3
+1,Vermont A,Tshwane UT A,Pepperdine A,Yale D,1,2,0,3
+1,Edinburgh A,LSE B,IBA Dhaka A,Yale E,1,2,3,0
+2,Otago A,Tshwane UT B,Cape Town C,Al-Neelain A,2,3,1,0
+2,Stanford C,Chicago C,Denver A,Amherst A,1,3,0,2
+2,Beijing FSU A,CU Hong Kong B,Mississippi A,An Najah A,2,3,0,1
+2,British Columbia A,USMA Panamá A,Middlebury B,Asia Pacific A,1,2,0,3
+2,Wollongong A,UCA Khorog A,Cornell C,Bates B,3,0,2,1
+2,Berlin A,Alaska B,Brown B,Binus A,1,2,3,0
+2,McGill D,Montréal A,KYU A,Binus B,0,3,1,2
+2,Princeton D,CityU Hong Kong A,Amsterdam A,CU Eastern Africa A,3,2,0,1
+2,Queen's A,Oxford C,Auckland A,Cape Town A,0,2,1,3
+2,Tsinghua A,Carleton A,Cornell A,Chicago B,0,2,3,1
+2,Pepperdine A,Mississippi B,Colgate C,Clemson B,1,3,0,2
+2,Koç A,Bard A,Auckland B,Coimbra A,2,3,1,0
+2,Pretoria A,Cambridge C,Malaya A,Composite A,1,3,2,0
+2,Alberta A,Leiden A,IT Bandung A,De La Salle A,0,3,1,2
+2,Hart House A,Pennsylvania A,Free State A,Durham A,1,2,0,3
+2,Multimedia Melaka A,Seoul A,Queen's B,Edinburgh A,0,2,1,3
+2,Ibero A,Yale E,Hart House C,Fluminense A,1,3,2,0
+2,Bristol A,Western Sydney B,IBA Dhaka B,Fordham A,2,1,0,3
+2,Middlebury A,HWS A,La Verne A,Ghana A,0,2,3,1
+2,Hebrew Jerusalem B,McGill C,LSE B,HWS B,2,1,3,0
+2,PEP Belgrade A,Sriwijaya A,LSE A,Hart House B,1,0,3,2
+2,Stanford D,Comillas A,Hebrew Jerusalem A,Harvard A,1,3,0,2
+2,UCD L&H A,Witwatersrand B,Northeastern B,Harvard B,1,3,2,0
+2,Tokyo A,Duke B,Technion A,Hong Kong A,3,0,2,1
+2,Monash A,Dartmouth A,Cornell B,IBA Dhaka A,1,2,0,3
+2,New South Wales C,IIU Malaysia C,Stellenbosch C,Indonesia A,2,1,0,3
+2,Australian National A,Cape Town D,Clemson D,Johns Hopkins A,2,1,0,3
+2,Tel Aviv B,Georgetown Qatar A,Weill Cornell A,Khartoum B,2,3,0,1
+2,Inner Temple A,Vienna A,Weill Cornell B,Khartoum C,1,3,0,2
+2,Comillas B,China Petroleum B,Kyunghee A,Kinnaird A,2,1,0,3
+2,Tartu A,Rochester A,De La Salle B,Lisbon A,1,2,3,0
+2,Virginia A,Ghana B,Duke C,Loyola Marymount A,2,0,3,1
+2,Stellenbosch A,Berkeley A,Cambridge A,Macquarie A,0,1,2,3
+2,Keio A,Free State B,Cape Town B,McGill A,0,2,1,3
+2,Oxford B,Durham B,UT Mara A,Melbourne C,3,2,0,1
+2,Rosario A,Kyushu A,Streitkultur A,NYU Abu Dhabi A,0,1,2,3
+2,Berkeley B,Fluminense B,Jagiellonian A,Nacional Colombia A,2,0,3,1
+2,Parahyangan A,Morehouse B,Vermont B,Navarra A,0,3,1,2
+2,McGill B,Columbia A,Sydney E,New South Wales A,0,1,2,3
+2,Split A,Macau UST A,Bates A,New South Wales B,1,2,0,3
+2,Padjadjaran A,Colgate B,Kyushu B,North Georgia A,2,3,1,0
+2,Gadjah Mada A,Chicago A,Melbourne A,Northeastern A,1,3,0,2
+2,Harvard C,Harare Polytechnic A,Johannesburg A,Oxford A,2,1,0,3
+2,Stanford G,Pennsylvania C,Yale B,Pennsylvania B,0,1,2,3
+2,Cambridge B,Harvard D,Queensland A,Pretoria B,1,3,0,2
+2,Sydney A,Morehouse A,Alaska A,Princeton A,2,0,1,3
+2,Yale A,Alberta B,Indonesia B,Princeton C,3,2,0,1
+2,Colgate A,UT Sydney A,Münster A,Qatar A,3,2,1,0
+2,St Andrews A,Afeka A,Boston A,Rhodes A,3,0,2,1
+2,Khartoum A,SolBridge A,TCD Phil A,Rosario B,0,1,2,3
+2,Rochester C,TCD Hist B,Assumption A,Southern Illinois A,2,3,0,1
+2,Rochester B,IIU Malaysia B,Cork A,Southern Illinois B,3,2,1,0
+2,Witwatersrand A,USAFA A,Stellenbosch B,St Andrews B,2,0,1,3
+2,Amherst B,Clemson C,Clemson A,Stanford A,0,2,1,3
+2,Warwick A,Western Sydney A,St Petersburg State A,Stanford F,1,3,0,2
+2,Macau A,Hong Kong UST A,Minas Gerais A,Swing 1,1,2,0,3
+2,Stanford B,Stanford E,Melbourne B,Sydney B,0,1,3,2
+2,Sydney C,Cape Town E,Queensland B,TCD Hist A,1,2,0,3
+2,NUST Bulawayo A,Columbia B,Sydney D,TCD Phil B,0,1,3,2
+2,IIU Malaysia A,Ateneo A,Princeton B,Taylor's A,0,3,2,1
+2,CU Hong Kong A,Swarthmore A,Tshwane UT A,Tufts A,0,1,2,3
+2,Binus International A,Putra Malaysia A,Duke A,Vermont A,0,1,3,2
+2,Yale D,Brown A,Tel Aviv A,Victoria Wellington A,1,3,0,2
+2,Brandeis A,Lahore Management A,HSE Moscow A,Wollongong B,2,3,1,0
+2,Glasgow A,Libre de Derecho A,Macquarie B,Yale C,1,3,0,2
+2,NUI Galway A,William & Mary A,North-West A,Zagreb A,0,2,1,3
+3,Assumption A,Weill Cornell B,Afeka A,Amsterdam A,1,2,0,3
+3,Sydney B,Colgate A,Cape Town E,Bard A,3,2,1,0
+3,Oxford C,Technion A,Montréal A,Brown B,2,1,0,3
+3,Binus B,Stellenbosch A,Princeton D,CU Hong Kong B,3,0,1,2
+3,Yale E,Stellenbosch B,Bristol A,Cambridge B,3,0,2,1
+3,Clemson A,De La Salle B,New South Wales C,Cape Town B,3,1,0,2
+3,Macquarie B,Johannesburg A,Stanford D,Cape Town D,2,3,0,1
+3,Melbourne C,NYU Abu Dhabi A,Chicago A,Carleton A,3,1,0,2
+3,Tshwane UT B,Sydney C,Rosario B,Chicago C,0,3,2,1
+3,Yale C,Brandeis A,New South Wales A,Comillas A,3,2,1,0
+3,Middlebury B,Vermont B,Ibero A,Denver A,2,3,1,0
+3,Kyushu A,Coimbra A,IIU Malaysia C,Duke B,1,0,2,3
+3,Colgate B,Hong Kong A,Chicago B,Free State A,2,1,0,3
+3,Pennsylvania C,Wollongong A,PEP Belgrade A,HSE Moscow A,0,3,1,2
+3,Pretoria B,Australian National A,New South Wales B,Harare Polytechnic A,2,1,3,0
+3,Bates A,St Petersburg State A,Pretoria A,Hart House C,2,0,1,3
+3,Cape Town A,Hart House B,Stanford A,Harvard D,3,2,0,1
+3,Fordham A,Monash A,Clemson C,Hebrew Jerusalem B,0,3,1,2
+3,Columbia B,Berkeley B,Padjadjaran A,Hong Kong UST A,2,3,1,0
+3,Stanford E,Hart House A,Yale A,IIU Malaysia A,3,2,1,0
+3,CityU Hong Kong A,Split A,CU Hong Kong A,IIU Malaysia B,1,0,2,3
+3,Stellenbosch C,Melbourne A,Ghana B,Indonesia B,2,3,0,1
+3,Cork A,Tartu A,Khartoum A,Inner Temple A,0,3,1,2
+3,Cornell B,Warwick A,Kinnaird A,Jagiellonian A,2,1,3,0
+3,Nacional Colombia A,Rhodes A,Khartoum B,Kyushu B,3,2,1,0
+3,Durham B,St Andrews B,Ateneo A,LSE A,3,1,0,2
+3,Cambridge A,Yale D,Tokyo A,LSE B,2,0,1,3
+3,Zagreb A,IBA Dhaka A,Lahore Management A,Libre de Derecho A,3,1,2,0
+3,IBA Dhaka B,An Najah A,British Columbia A,Macau A,3,0,2,1
+3,Cape Town C,Qatar A,SolBridge A,Macau UST A,1,0,3,2
+3,China Petroleum B,CU Eastern Africa A,NUST Bulawayo A,McGill D,2,0,3,1
+3,Swing 1,TCD Hist A,Princeton A,Melbourne B,0,2,1,3
+3,Fluminense B,Lisbon A,Parahyangan A,Minas Gerais A,0,1,2,3
+3,Al-Neelain A,Colgate C,Southern Illinois B,Mississippi A,0,3,1,2
+3,IT Bandung A,Rochester B,Vermont A,Morehouse A,2,3,1,0
+3,Alaska B,Streitkultur A,Glasgow A,NUI Galway A,2,0,3,1
+3,Berkeley A,Koç A,Cambridge C,North-West A,0,2,3,1
+3,Victoria Wellington A,Cornell A,Leiden A,Northeastern B,2,1,3,0
+3,Oxford A,Macquarie A,Pennsylvania B,Oxford B,0,3,1,2
+3,Sydney E,McGill A,Dartmouth A,Pennsylvania A,3,2,0,1
+3,Binus A,Binus International A,Composite A,Pepperdine A,2,3,0,1
+3,Johns Hopkins A,Yale B,Sydney A,Princeton B,2,1,3,0
+3,Navarra A,Berlin A,Western Sydney B,Putra Malaysia A,1,2,3,0
+3,Bates B,Amherst B,Tsinghua A,Queen's A,1,2,0,3
+3,Hebrew Jerusalem A,Alberta A,Gadjah Mada A,Queen's B,0,3,1,2
+3,Loyola Marymount A,Khartoum C,Beijing FSU A,Queensland A,2,0,1,3
+3,Wollongong B,Asia Pacific A,Georgetown Qatar A,Queensland B,2,1,0,3
+3,HWS B,Rochester C,Tel Aviv B,Rochester A,2,0,1,3
+3,Kyunghee A,Multimedia Melaka A,Southern Illinois A,Rosario A,0,1,3,2
+3,HWS A,Auckland A,Mississippi B,Seoul A,2,3,0,1
+3,Boston A,KYU A,USAFA A,Sriwijaya A,3,0,2,1
+3,Princeton C,Clemson B,Comillas B,Stanford C,2,0,1,3
+3,Swarthmore A,Stanford B,Harvard B,Stanford G,2,1,3,0
+3,Harvard A,De La Salle A,Taylor's A,Sydney D,3,0,2,1
+3,McGill C,Amherst A,Northeastern A,TCD Hist B,0,1,3,2
+3,Auckland B,St Andrews A,Ghana A,TCD Phil A,1,3,0,2
+3,UT Mara A,Münster A,Morehouse B,Tel Aviv A,1,3,0,2
+3,Duke A,Stanford F,Free State B,Tshwane UT A,3,1,2,0
+3,Weill Cornell A,North Georgia A,Fluminense A,UCA Khorog A,3,0,1,2
+3,Columbia A,Duke C,UT Sydney A,UCD L&H A,3,2,0,1
+3,Clemson D,Middlebury A,Keio A,USMA Panamá A,2,3,1,0
+3,Alberta B,Malaya A,McGill B,Vienna A,2,1,3,0
+3,Cornell C,Otago A,TCD Phil B,Virginia A,3,0,1,2
+3,Western Sydney A,Harvard C,Tufts A,William & Mary A,1,3,0,2
+3,Alaska A,Edinburgh A,Indonesia A,Witwatersrand A,3,2,1,0
+3,Durham A,La Verne A,Brown A,Witwatersrand B,3,1,2,0
+4,Kyunghee A,Al-Neelain A,North Georgia A,Afeka A,3,1,2,0
+4,North-West A,Chicago C,TCD Hist B,Alaska B,0,2,1,3
+4,Comillas A,Wollongong B,Stanford C,Alberta A,3,0,2,1
+4,IIU Malaysia C,Fordham A,Tartu A,Asia Pacific A,0,2,3,1
+4,Münster A,Binus B,St Andrews B,Auckland A,2,0,1,3
+4,Stanford A,TCD Phil A,Swarthmore A,Australian National A,3,2,0,1
+4,Rhodes A,Navarra A,Bates B,Beijing FSU A,3,0,2,1
+4,Tshwane UT A,CU Hong Kong A,Berlin A,Binus International A,1,3,2,0
+4,Duke B,Northeastern B,Virginia A,Boston A,1,3,0,2
+4,Princeton B,Queensland A,Bard A,Bristol A,1,3,2,0
+4,Stellenbosch C,Bates A,Inner Temple A,British Columbia A,0,1,2,3
+4,Cambridge C,Hebrew Jerusalem B,Harvard A,Cambridge A,0,3,1,2
+4,Taylor's A,Cornell C,Koç A,Cape Town E,3,2,0,1
+4,Jagiellonian A,Pepperdine A,Vienna A,China Petroleum B,2,3,1,0
+4,Cornell A,Harvard B,Yale E,Clemson A,2,3,0,1
+4,Vermont B,Auckland B,Pennsylvania C,Clemson D,1,2,3,0
+4,La Verne A,Victoria Wellington A,Stanford E,Colgate A,1,3,2,0
+4,Pennsylvania B,Brown B,McGill A,Columbia A,2,1,3,0
+4,Cape Town D,Princeton D,Witwatersrand A,Columbia B,1,2,0,3
+4,Fluminense A,Assumption A,Composite A,Cork A,2,0,1,3
+4,De La Salle A,NUST Bulawayo A,Harare Polytechnic A,De La Salle B,2,1,0,3
+4,Princeton A,IBA Dhaka A,Johns Hopkins A,Duke A,1,3,0,2
+4,William & Mary A,Sydney E,Yale C,Durham B,0,3,2,1
+4,Ghana A,Comillas B,Macau A,Gadjah Mada A,2,1,0,3
+4,Morehouse B,Stanford D,Morehouse A,Georgetown Qatar A,0,3,2,1
+4,CU Eastern Africa A,Kyushu B,Fluminense B,Ghana B,0,1,2,3
+4,HSE Moscow A,Tokyo A,Oxford C,Glasgow A,0,2,3,1
+4,Tufts A,Sydney D,Berkeley B,HWS A,1,3,0,2
+4,Seoul A,IBA Dhaka B,Yale D,HWS B,1,3,2,0
+4,Free State B,Free State A,Swing 1,Hart House A,2,3,0,1
+4,LSE B,LSE A,Brandeis A,Harvard C,3,2,0,1
+4,CU Hong Kong B,Cornell B,Rochester A,IT Bandung A,0,2,3,1
+4,New South Wales A,Oxford A,Witwatersrand B,Johannesburg A,1,3,0,2
+4,Indonesia B,Ibero A,Khartoum C,KYU A,1,3,0,2
+4,Mississippi B,Amsterdam A,Kyushu A,Keio A,2,3,0,1
+4,Lahore Management A,Oxford B,Sydney B,Leiden A,1,3,2,0
+4,Libre de Derecho A,Kinnaird A,Edinburgh A,McGill B,1,3,2,0
+4,Malaya A,Princeton C,Loyola Marymount A,Melbourne A,1,3,0,2
+4,Macquarie A,Durham A,Zagreb A,Melbourne B,1,2,3,0
+4,Clemson C,Dartmouth A,UCD L&H A,Middlebury A,0,2,3,1
+4,Hong Kong UST A,McGill D,Qatar A,Middlebury B,1,2,0,3
+4,Hart House B,Alaska A,Wollongong A,Monash A,1,3,2,0
+4,USAFA A,Nacional Colombia A,Tshwane UT B,Montréal A,3,1,2,0
+4,Technion A,Hart House C,NYU Abu Dhabi A,PEP Belgrade A,0,2,1,3
+4,Streitkultur A,Rosario A,Otago A,Pretoria A,1,3,0,2
+4,Yale B,Queensland B,Harvard D,Rochester B,2,1,3,0
+4,Hebrew Jerusalem A,Khartoum B,Clemson B,Rochester C,2,1,0,3
+4,IIU Malaysia B,Cape Town B,Colgate B,SolBridge A,2,3,1,0
+4,An Najah A,Denver A,Lisbon A,Southern Illinois B,0,3,2,1
+4,Putra Malaysia A,Khartoum A,UCA Khorog A,Split A,3,2,0,1
+4,Duke C,Rosario B,Pretoria B,St Andrews A,0,3,1,2
+4,Mississippi A,Parahyangan A,Coimbra A,St Petersburg State A,0,1,2,3
+4,Cambridge B,NUI Galway A,Berkeley A,Stanford B,2,0,1,3
+4,Chicago B,Padjadjaran A,IIU Malaysia A,Stellenbosch A,2,1,3,0
+4,Stanford G,Binus A,Sriwijaya A,Stellenbosch B,2,3,0,1
+4,Brown A,TCD Hist A,Cape Town A,Sydney A,0,1,2,3
+4,Ateneo A,New South Wales B,Melbourne C,Sydney C,3,1,0,2
+4,Cape Town C,Minas Gerais A,Colgate C,Tel Aviv B,3,1,2,0
+4,Chicago A,TCD Phil B,Amherst B,UT Mara A,0,3,1,2
+4,Queen's B,Vermont A,Amherst A,UT Sydney A,2,1,3,0
+4,Hong Kong A,Southern Illinois A,Macau UST A,Warwick A,2,0,1,3
+4,McGill C,New South Wales C,CityU Hong Kong A,Weill Cornell A,3,1,2,0
+4,Multimedia Melaka A,Tsinghua A,USMA Panamá A,Weill Cornell B,2,1,3,0
+4,Pennsylvania A,Northeastern A,Carleton A,Western Sydney A,2,3,0,1
+4,Stanford F,Macquarie B,Queen's A,Western Sydney B,3,1,2,0
+4,Tel Aviv A,Indonesia A,Alberta B,Yale A,2,1,0,3
+5,IBA Dhaka A,Durham A,Oxford B,Alaska A,1,2,3,0
+5,Al-Neelain A,Afeka A,Assumption A,An Najah A,0,3,1,2
+5,Melbourne B,Harvard D,Lahore Management A,Ateneo A,2,3,0,1
+5,Brown A,Oxford A,Cambridge A,Auckland A,1,2,3,0
+5,TCD Phil A,La Verne A,Monash A,Bard A,0,1,2,3
+5,Montréal A,IIU Malaysia C,Padjadjaran A,Binus International A,0,3,1,2
+5,Queen's A,Cambridge C,TCD Hist B,Brandeis A,1,3,0,2
+5,Chicago C,Johns Hopkins A,Western Sydney A,CU Hong Kong A,2,1,3,0
+5,Pepperdine A,Jagiellonian A,Middlebury B,Chicago B,0,1,2,3
+5,Pretoria A,Stanford G,Swarthmore A,CityU Hong Kong A,0,2,3,1
+5,NUST Bulawayo A,Virginia A,Bristol A,Colgate C,1,3,2,0
+5,Harvard A,PEP Belgrade A,Alaska B,Comillas A,3,2,0,1
+5,Hart House A,Pennsylvania C,Tartu A,Dartmouth A,3,1,2,0
+5,Duke B,Macquarie B,Swing 1,De La Salle A,3,2,1,0
+5,Stanford D,HSE Moscow A,Cambridge B,Fordham A,1,2,3,0
+5,New South Wales C,Loyola Marymount A,Beijing FSU A,Ghana B,3,0,2,1
+5,Cornell B,Pretoria B,Tel Aviv A,Glasgow A,3,2,1,0
+5,Clemson A,Rochester B,Melbourne C,Hart House C,0,2,1,3
+5,Durham B,Kinnaird A,Duke A,Harvard C,2,0,3,1
+5,Comillas B,Minas Gerais A,Witwatersrand A,Hebrew Jerusalem A,1,0,3,2
+5,De La Salle B,IBA Dhaka B,New South Wales A,IIU Malaysia B,1,2,3,0
+5,Koç A,IIU Malaysia A,Duke C,IT Bandung A,0,1,3,2
+5,Free State B,Hart House B,Leiden A,Johannesburg A,0,2,3,1
+5,Parahyangan A,China Petroleum B,Split A,Khartoum B,3,0,1,2
+5,Mississippi A,Fluminense B,Qatar A,Kyushu B,2,0,3,1
+5,Sriwijaya A,Fluminense A,Tel Aviv B,Lisbon A,2,1,3,0
+5,Putra Malaysia A,Bates B,Berkeley B,Macau UST A,1,2,3,0
+5,Amsterdam A,Binus B,Alberta A,McGill C,1,2,3,0
+5,Stellenbosch B,Cork A,UT Sydney A,McGill D,1,3,2,0
+5,Hong Kong A,McGill B,Rosario A,Melbourne A,1,2,0,3
+5,Berlin A,Princeton D,Carleton A,Middlebury A,0,2,1,3
+5,CU Hong Kong B,Ghana A,USMA Panamá A,Mississippi B,2,0,1,3
+5,Rochester C,Tshwane UT A,Cape Town D,Morehouse A,1,0,3,2
+5,KYU A,Bates A,Clemson D,Multimedia Melaka A,0,3,2,1
+5,Chicago A,Denver A,Georgetown Qatar A,NUI Galway A,3,2,0,1
+5,Sydney D,Brown B,Cornell A,New South Wales B,3,0,2,1
+5,Composite A,Southern Illinois B,Clemson B,North Georgia A,2,0,3,1
+5,Ibero A,Clemson C,St Petersburg State A,North-West A,1,2,0,3
+5,Northeastern A,Stanford A,Rosario B,Oxford C,1,3,0,2
+5,Hebrew Jerusalem B,Wollongong A,Taylor's A,Pennsylvania B,0,3,1,2
+5,Colgate A,Columbia A,Columbia B,Princeton C,0,1,3,2
+5,Pennsylvania A,Stanford F,Stanford B,Queensland A,1,3,0,2
+5,NYU Abu Dhabi A,Vermont B,Queen's B,Rhodes A,3,1,0,2
+5,Seoul A,Malaya A,Asia Pacific A,SolBridge A,0,2,1,3
+5,UCD L&H A,Princeton A,Northeastern B,St Andrews A,3,2,1,0
+5,Queensland B,USAFA A,Amherst A,St Andrews B,0,3,2,1
+5,Cape Town A,LSE A,Victoria Wellington A,Stanford E,1,2,0,3
+5,Hong Kong UST A,Kyunghee A,Otago A,Stellenbosch A,3,0,1,2
+5,Navarra A,Macau A,Tsinghua A,Stellenbosch C,1,2,0,3
+5,Keio A,Khartoum A,Southern Illinois A,Streitkultur A,2,1,0,3
+5,TCD Hist A,Harvard B,Free State A,Sydney C,1,3,0,2
+5,Sydney A,Zagreb A,LSE B,Sydney E,2,1,0,3
+5,HWS A,Stanford C,Warwick A,TCD Phil B,0,1,3,2
+5,Rochester A,Cornell C,Münster A,Tokyo A,0,2,1,3
+5,Princeton B,Cape Town C,Indonesia A,Tshwane UT B,1,0,3,2
+5,Gadjah Mada A,Witwatersrand B,Binus A,Tufts A,0,2,1,3
+5,Western Sydney B,Australian National A,Colgate B,UT Mara A,0,1,2,3
+5,Inner Temple A,Nacional Colombia A,Amherst B,Vermont A,0,2,3,1
+5,Harare Polytechnic A,Coimbra A,HWS B,Vienna A,0,2,3,1
+5,Morehouse B,Indonesia B,Kyushu A,Weill Cornell A,3,0,2,1
+5,CU Eastern Africa A,UCA Khorog A,Khartoum C,Weill Cornell B,2,1,0,3
+5,Cape Town E,Libre de Derecho A,Boston A,William & Mary A,1,0,2,3
+5,Berkeley A,Technion A,Alberta B,Wollongong B,3,1,2,0
+5,Cape Town B,Edinburgh A,Yale A,Yale B,1,0,2,3
+5,Macquarie A,Sydney B,McGill A,Yale C,2,3,0,1
+5,Auckland B,British Columbia A,Yale E,Yale D,0,3,1,2
+6,TCD Hist A,Amherst A,PEP Belgrade A,Alaska A,1,2,3,0
+6,Streitkultur A,Bristol A,CU Hong Kong B,Amsterdam A,1,3,2,0
+6,Rosario A,UT Sydney A,CityU Hong Kong A,Beijing FSU A,1,2,3,0
+6,TCD Phil B,Johannesburg A,IBA Dhaka B,Berkeley B,3,2,1,0
+6,Colgate B,Berkeley A,HSE Moscow A,Binus B,1,3,2,0
+6,Stanford C,Alaska B,De La Salle B,Brown B,2,1,0,3
+6,Duke C,Bard A,William & Mary A,Cambridge C,0,2,1,3
+6,Melbourne B,Oxford C,Oxford A,Cape Town A,0,2,1,3
+6,Tartu A,Auckland A,La Verne A,Chicago C,3,0,2,1
+6,Tsinghua A,Khartoum C,An Najah A,China Petroleum B,2,0,3,1
+6,IIU Malaysia B,Yale E,Queensland B,Clemson A,2,3,1,0
+6,Tel Aviv B,Qatar A,Western Sydney B,Clemson D,3,1,0,2
+6,Loyola Marymount A,KYU A,McGill D,Composite A,0,3,1,2
+6,Harvard C,Northeastern A,Hart House A,Cornell A,0,3,1,2
+6,Columbia B,Western Sydney A,Hart House C,Cornell B,0,2,1,3
+6,Monash A,St Andrews B,Kinnaird A,Duke B,2,0,3,1
+6,Cambridge A,Zagreb A,LSE A,Durham A,3,1,0,2
+6,Southern Illinois B,Assumption A,Al-Neelain A,Fluminense B,2,1,0,3
+6,Alberta A,Princeton C,Middlebury A,Free State A,2,1,3,0
+6,Southern Illinois A,Harare Polytechnic A,Minas Gerais A,Georgetown Qatar A,1,3,0,2
+6,Australian National A,Colgate A,Clemson C,HWS A,1,0,2,3
+6,Stanford A,Sydney C,UCD L&H A,Harvard A,0,2,3,1
+6,Comillas A,Cambridge B,Cape Town B,Hebrew Jerusalem B,1,3,2,0
+6,Libre de Derecho A,Princeton B,HWS B,Hong Kong A,2,0,1,3
+6,Middlebury B,New South Wales C,Nacional Colombia A,IIU Malaysia C,0,2,1,3
+6,Lisbon A,CU Eastern Africa A,Afeka A,Indonesia B,2,0,1,3
+6,Columbia A,Queen's A,Princeton D,Johns Hopkins A,1,0,2,3
+6,USMA Panamá A,Jagiellonian A,Ibero A,Koç A,0,1,2,3
+6,Tshwane UT A,Pepperdine A,Macau UST A,Kyushu A,2,0,1,3
+6,Leiden A,Yale C,Pennsylvania B,LSE B,0,2,1,3
+6,Fluminense A,Split A,Mississippi A,Macau A,3,0,1,2
+6,Harvard D,Yale B,Durham B,Macquarie A,2,3,1,0
+6,Yale A,Victoria Wellington A,Cornell C,McGill A,2,3,0,1
+6,Swarthmore A,Tshwane UT B,Cape Town E,McGill B,2,1,0,3
+6,Denver A,Cape Town C,Asia Pacific A,Morehouse B,3,0,2,1
+6,New South Wales B,Lahore Management A,Tufts A,Münster A,1,3,0,2
+6,Fordham A,Hong Kong UST A,Rochester C,NUST Bulawayo A,2,1,0,3
+6,British Columbia A,UT Mara A,Melbourne A,NYU Abu Dhabi A,0,2,3,1
+6,Weill Cornell A,Otago A,Montréal A,Navarra A,0,3,1,2
+6,Sydney B,Sydney E,Sydney A,Oxford B,1,2,0,3
+6,Ghana A,NUI Galway A,Stellenbosch A,Padjadjaran A,2,1,3,0
+6,Vermont A,Hebrew Jerusalem A,Gadjah Mada A,Parahyangan A,2,3,1,0
+6,Indonesia A,Northeastern B,Brown A,Pennsylvania A,0,1,2,3
+6,Cape Town D,Free State B,Rhodes A,Pennsylvania C,2,0,1,3
+6,Weill Cornell B,Inner Temple A,Vienna A,Pretoria A,0,2,1,3
+6,Boston A,Rosario B,Brandeis A,Pretoria B,1,2,3,0
+6,Hart House B,Taylor's A,Ateneo A,Princeton A,0,1,2,3
+6,TCD Hist B,Berlin A,Binus International A,Queen's B,2,1,0,3
+6,Macquarie B,Amherst B,Yale D,Rochester A,1,0,2,3
+6,Colgate C,Comillas B,Wollongong B,Seoul A,2,0,3,1
+6,Khartoum B,Stellenbosch B,Multimedia Melaka A,Sriwijaya A,0,2,3,1
+6,Ghana B,Clemson B,Khartoum A,St Petersburg State A,1,0,2,3
+6,CU Hong Kong A,Carleton A,Bates A,Stanford D,2,3,1,0
+6,Sydney D,Tokyo A,IBA Dhaka A,Stanford F,2,0,3,1
+6,Bates B,Glasgow A,Cork A,Stanford G,1,3,0,2
+6,Vermont B,Putra Malaysia A,Keio A,Stellenbosch C,2,1,0,3
+6,Dartmouth A,Stanford B,Malaya A,Swing 1,0,1,2,3
+6,Morehouse A,Binus A,Auckland B,TCD Phil A,3,0,2,1
+6,Coimbra A,McGill C,De La Salle A,Technion A,1,2,3,0
+6,Edinburgh A,SolBridge A,Rochester B,Tel Aviv A,2,0,1,3
+6,Kyushu B,Kyunghee A,North Georgia A,UCA Khorog A,1,2,3,0
+6,New South Wales A,Queensland A,Warwick A,USAFA A,1,2,0,3
+6,St Andrews A,Mississippi B,IT Bandung A,Virginia A,3,0,1,2
+6,IIU Malaysia A,Alberta B,Chicago A,Witwatersrand A,2,0,3,1
+6,North-West A,Melbourne C,Chicago B,Witwatersrand B,0,1,2,3
+6,Stanford E,Duke A,Harvard B,Wollongong A,1,0,3,2
+7,Assumption A,Kyushu B,Loyola Marymount A,Afeka A,2,1,3,0
+7,CityU Hong Kong A,CU Hong Kong A,IIU Malaysia B,Alaska B,0,3,2,1
+7,Rosario B,Münster A,Stanford A,Alberta A,3,1,2,0
+7,Oxford A,Middlebury A,Stanford F,Amherst A,2,0,1,3
+7,TCD Phil A,Ibero A,Stanford B,Amherst B,0,3,1,2
+7,Cape Town E,Streitkultur A,SolBridge A,Auckland B,1,2,0,3
+7,Witwatersrand A,Asia Pacific A,Hong Kong UST A,Australian National A,2,3,0,1
+7,IIU Malaysia C,Yale D,Edinburgh A,Boston A,2,3,0,1
+7,Northeastern B,Comillas A,Pretoria B,Bristol A,1,3,0,2
+7,Tshwane UT B,Tufts A,Stanford G,British Columbia A,0,3,2,1
+7,Khartoum C,Al-Neelain A,UCA Khorog A,CU Eastern Africa A,3,1,2,0
+7,Queen's B,Stellenbosch C,Columbia A,CU Hong Kong B,0,2,1,3
+7,Durham A,Oxford B,Sydney E,Cambridge A,2,0,3,1
+7,Pennsylvania B,Macquarie A,TCD Phil B,Cambridge B,1,2,0,3
+7,Taylor's A,Brown A,Tokyo A,Cape Town B,3,1,2,0
+7,Technion A,Macau A,Sriwijaya A,Cape Town C,3,0,2,1
+7,La Verne A,Chicago A,Virginia A,Cape Town D,2,1,3,0
+7,Georgetown Qatar A,Clemson A,Dartmouth A,Colgate A,1,0,3,2
+7,Princeton D,NYU Abu Dhabi A,Chicago C,Cornell C,0,1,2,3
+7,Rhodes A,Free State A,NUST Bulawayo A,Denver A,2,3,1,0
+7,Queensland A,Durham B,St Andrews A,Duke A,3,2,0,1
+7,Otago A,Rosario A,Harare Polytechnic A,Fluminense A,3,1,2,0
+7,Nacional Colombia A,St Petersburg State A,Pretoria A,Free State B,0,1,3,2
+7,Beijing FSU A,Colgate C,Coimbra A,Ghana A,2,3,0,1
+7,Glasgow A,Harvard C,Stanford C,HSE Moscow A,0,1,3,2
+7,McGill B,Melbourne B,HWS A,Hart House A,1,3,0,2
+7,Alaska A,Chicago B,Hong Kong A,Hart House B,3,0,1,2
+7,Sydney C,Cape Town A,Sydney B,Harvard D,0,2,3,1
+7,Harvard B,LSE B,Yale B,IBA Dhaka A,3,2,1,0
+7,IT Bandung A,New South Wales B,Princeton C,IBA Dhaka B,0,3,1,2
+7,Cork A,Stanford D,Jagiellonian A,Inner Temple A,1,0,2,3
+7,Binus A,Amsterdam A,Stellenbosch B,KYU A,2,3,1,0
+7,Composite A,An Najah A,Ghana B,Keio A,2,0,1,3
+7,Oxford C,Stanford E,Northeastern A,Kinnaird A,3,1,2,0
+7,Fluminense B,Montréal A,Khartoum B,Kyunghee A,3,2,0,1
+7,Brandeis A,Tartu A,Pennsylvania A,LSE A,3,0,1,2
+7,Melbourne A,Cornell A,Harvard A,Lahore Management A,1,3,2,0
+7,Tel Aviv A,McGill A,Johns Hopkins A,Leiden A,3,2,0,1
+7,Rochester B,Tel Aviv B,Hebrew Jerusalem B,Libre de Derecho A,0,1,3,2
+7,Clemson C,Indonesia A,IIU Malaysia A,Macquarie B,0,1,2,3
+7,Auckland A,Stellenbosch A,Hebrew Jerusalem A,Malaya A,3,1,0,2
+7,Binus B,Duke C,North-West A,Melbourne C,0,1,2,3
+7,Khartoum A,Gadjah Mada A,Berlin A,Middlebury B,0,3,2,1
+7,China Petroleum B,Southern Illinois B,Weill Cornell A,Minas Gerais A,0,1,2,3
+7,HWS B,De La Salle B,Vermont A,Mississippi B,0,2,1,3
+7,Brown B,Rochester A,Berkeley A,Monash A,1,3,0,2
+7,Kyushu A,Fordham A,Vermont B,Multimedia Melaka A,1,2,3,0
+7,Witwatersrand B,William & Mary A,UT Mara A,New South Wales A,2,1,0,3
+7,Swing 2,Colgate B,Koç A,New South Wales C,2,0,1,3
+7,Princeton A,Sydney A,USAFA A,PEP Belgrade A,1,3,0,2
+7,Clemson B,Padjadjaran A,Lisbon A,Pepperdine A,3,2,0,1
+7,Alberta B,Morehouse B,Tshwane UT A,Princeton B,2,0,1,3
+7,Clemson D,Bates B,St Andrews B,Putra Malaysia A,0,2,1,3
+7,Binus International A,Macau UST A,Indonesia B,Qatar A,0,2,3,1
+7,Bates A,TCD Hist B,McGill C,Queensland B,2,1,3,0
+7,NUI Galway A,North Georgia A,Seoul A,Rochester C,3,1,2,0
+7,Split A,Mississippi A,Comillas B,Southern Illinois A,3,1,2,0
+7,Swing 1,Columbia B,Morehouse A,Swarthmore A,1,0,3,2
+7,Johannesburg A,Hart House C,Pennsylvania C,TCD Hist A,0,3,1,2
+7,Vienna A,Parahyangan A,Navarra A,USMA Panamá A,1,2,0,3
+7,Wollongong B,Berkeley B,Queen's A,UT Sydney A,1,2,3,0
+7,Yale C,Cornell B,Sydney D,Victoria Wellington A,1,2,3,0
+7,McGill D,Tsinghua A,Weill Cornell B,Western Sydney B,1,2,0,3
+7,Western Sydney A,Ateneo A,Bard A,Yale A,0,2,1,3
+7,Carleton A,Warwick A,Duke B,Yale E,1,3,0,2
+7,Cambridge C,UCD L&H A,Wollongong A,Zagreb A,0,3,2,1
+8,Afeka A,Swing 2,CU Eastern Africa A,Al-Neelain A,0,3,2,1
+8,St Petersburg State A,Kyushu A,Denver A,Alberta B,3,1,2,0
+8,Lisbon A,Weill Cornell B,China Petroleum B,Assumption A,3,2,0,1
+8,Victoria Wellington A,Hart House A,Cambridge C,Bard A,0,2,1,3
+8,Malaya A,Auckland B,Libre de Derecho A,Bates A,1,3,0,2
+8,Dartmouth A,Otago A,Free State B,Bates B,1,2,0,3
+8,William & Mary A,Tufts A,Hart House B,Berkeley A,1,2,3,0
+8,Colgate B,USMA Panamá A,Colgate A,Berlin A,2,0,1,3
+8,Stellenbosch A,Clemson D,Technion A,Binus A,2,3,1,0
+8,IBA Dhaka B,Swarthmore A,IIU Malaysia C,Brown A,2,0,1,3
+8,Asia Pacific A,Swing 1,Stellenbosch C,Carleton A,1,3,0,2
+8,Yale E,CU Hong Kong B,New South Wales C,Chicago C,1,3,0,2
+8,Macau UST A,Cork A,Binus B,Clemson B,0,2,3,1
+8,Stanford B,Vermont A,Tshwane UT B,Clemson C,1,2,0,3
+8,Montréal A,Split A,Cape Town C,Coimbra A,0,3,2,1
+8,Berkeley B,Cape Town D,Streitkultur A,Colgate C,0,2,3,1
+8,Alaska B,Duke B,Glasgow A,Columbia A,0,2,3,1
+8,Amherst B,HWS A,British Columbia A,Columbia B,0,1,3,2
+8,Minas Gerais A,Ghana B,Swing 3,Comillas B,0,3,1,2
+8,Warwick A,Morehouse A,TCD Hist A,Duke A,1,0,3,2
+8,De La Salle B,Koç A,Princeton B,Duke C,2,0,3,1
+8,Hart House C,New South Wales A,Melbourne B,Durham B,2,1,3,0
+8,Chicago B,NUST Bulawayo A,Inner Temple A,Gadjah Mada A,3,1,0,2
+8,Bristol A,Free State A,Macquarie B,HSE Moscow A,1,0,3,2
+8,Indonesia B,CityU Hong Kong A,Wollongong B,Harare Polytechnic A,2,1,3,0
+8,Sydney E,UCD L&H A,Durham A,Harvard B,0,3,1,2
+8,Pretoria B,Cape Town E,Australian National A,Hebrew Jerusalem A,0,1,3,2
+8,North Georgia A,Georgetown Qatar A,Stanford D,Hong Kong UST A,0,2,3,1
+8,Johns Hopkins A,Alberta A,Johannesburg A,IIU Malaysia A,1,2,0,3
+8,Cape Town B,Hong Kong A,Mississippi B,Ibero A,3,2,0,1
+8,Edinburgh A,Witwatersrand A,Fordham A,Indonesia A,2,1,0,3
+8,IT Bandung A,Keio A,NUI Galway A,Jagiellonian A,3,1,2,0
+8,Padjadjaran A,Clemson A,Fluminense A,Khartoum A,0,3,2,1
+8,Macau A,Rochester C,Southern Illinois B,Khartoum C,1,3,0,2
+8,Pennsylvania C,Hebrew Jerusalem B,Auckland A,La Verne A,2,3,0,1
+8,Qatar A,Vienna A,Morehouse B,Loyola Marymount A,1,0,3,2
+8,Chicago A,Boston A,Amsterdam A,McGill C,1,3,0,2
+8,Münster A,TCD Phil B,Brown B,Middlebury A,0,1,2,3
+8,Weill Cornell A,Binus International A,Pepperdine A,Mississippi A,0,2,3,1
+8,Beijing FSU A,Sriwijaya A,Ghana A,Nacional Colombia A,3,2,1,0
+8,An Najah A,McGill D,Kyunghee A,Navarra A,0,2,1,3
+8,PEP Belgrade A,Brandeis A,Cornell B,Northeastern A,1,3,2,0
+8,Pretoria A,Rhodes A,IIU Malaysia B,Northeastern B,0,1,3,2
+8,Yale D,IBA Dhaka A,Princeton A,Oxford A,2,1,0,3
+8,Tel Aviv B,North-West A,Putra Malaysia A,Princeton D,3,2,0,1
+8,UT Mara A,St Andrews A,Harvard C,Queen's A,0,1,3,2
+8,Cornell A,Zagreb A,Cambridge B,Queensland A,2,3,0,1
+8,St Andrews B,Queen's B,TCD Hist B,Rochester B,1,2,0,3
+8,Queensland B,Western Sydney B,Fluminense B,Rosario A,3,1,0,2
+8,LSE A,Stanford E,Rochester A,Rosario B,1,2,3,0
+8,UCA Khorog A,Khartoum B,Kyushu B,Southern Illinois A,0,3,1,2
+8,Amherst A,Harvard A,Yale C,Stanford A,1,3,0,2
+8,Virginia A,Pennsylvania B,New South Wales B,Stanford C,0,3,1,2
+8,Cornell C,Melbourne A,Sydney C,Stanford F,0,1,3,2
+8,UT Sydney A,Seoul A,Parahyangan A,Stellenbosch B,1,3,0,2
+8,Wollongong A,Yale A,Harvard D,Sydney A,2,0,1,3
+8,Oxford B,Cambridge A,Cape Town A,Sydney B,2,3,1,0
+8,Yale B,LSE B,Oxford C,Sydney D,2,1,3,0
+8,Kinnaird A,Melbourne C,McGill B,Tartu A,2,0,3,1
+8,Ateneo A,Tel Aviv A,Macquarie A,Taylor's A,0,3,1,2
+8,McGill A,Pennsylvania A,Alaska A,Tokyo A,0,2,1,3
+8,SolBridge A,HWS B,TCD Phil A,Tshwane UT A,1,3,0,2
+8,Composite A,Middlebury B,Multimedia Melaka A,Tsinghua A,0,1,3,2
+8,Princeton C,Stanford G,NYU Abu Dhabi A,Vermont B,1,3,2,0
+8,Lahore Management A,Leiden A,CU Hong Kong A,Western Sydney A,2,3,1,0
+8,USAFA A,Monash A,Comillas A,Witwatersrand B,2,1,3,0
+9,China Petroleum B,Al-Neelain A,CU Eastern Africa A,Afeka A,3,1,2,0
+9,Cape Town B,New South Wales B,Durham B,Alaska A,2,1,3,0
+9,La Verne A,Victoria Wellington A,Chicago B,Alberta A,0,1,2,3
+9,Kyushu B,Weill Cornell A,North Georgia A,An Najah A,1,2,0,3
+9,Stanford G,IIU Malaysia A,Lahore Management A,Auckland B,2,1,0,3
+9,British Columbia A,Bristol A,TCD Phil B,Bates B,2,3,1,0
+9,Parahyangan A,Lisbon A,Hong Kong UST A,Binus International A,2,0,1,3
+9,Cambridge A,Sydney A,Oxford B,Brandeis A,3,2,0,1
+9,Technion A,Amherst B,Amsterdam A,Cape Town E,1,0,2,3
+9,Johns Hopkins A,St Andrews A,Cape Town D,Chicago A,0,1,2,3
+9,UT Sydney A,Navarra A,Alberta B,Clemson B,2,3,1,0
+9,Malaya A,Berlin A,Gadjah Mada A,Clemson C,2,1,3,0
+9,Vermont A,Beijing FSU A,Binus B,Colgate B,0,2,1,3
+9,Middlebury B,Western Sydney B,Binus A,Comillas B,1,0,3,2
+9,Stanford B,Free State B,Berkeley B,Cork A,1,3,0,2
+9,Taylor's A,Cornell A,Harvard A,Cornell B,3,1,2,0
+9,Clemson D,Wollongong B,Australian National A,Dartmouth A,0,2,3,1
+9,Melbourne C,New South Wales C,Columbia B,De La Salle B,0,1,3,2
+9,Columbia A,Colgate C,Stellenbosch C,Denver A,2,0,1,3
+9,HWS B,Multimedia Melaka A,HWS A,Duke C,1,2,0,3
+9,CU Hong Kong A,William & Mary A,Carleton A,Edinburgh A,1,2,0,3
+9,Ghana A,Cape Town C,USMA Panamá A,Georgetown Qatar A,0,3,1,2
+9,NUI Galway A,Pretoria A,Seoul A,Ghana B,1,3,0,2
+9,Indonesia A,Northeastern B,Yale E,Glasgow A,1,2,0,3
+9,Duke A,Leiden A,Amherst A,Hart House A,1,2,3,0
+9,Tufts A,Monash A,McGill C,Harvard C,1,3,0,2
+9,Bard A,CU Hong Kong B,Sydney D,Harvard D,0,2,3,1
+9,Stanford A,Hart House B,Cambridge B,Hebrew Jerusalem B,0,2,3,1
+9,Pennsylvania C,Cambridge C,Warwick A,IBA Dhaka B,1,3,2,0
+9,Johannesburg A,Queensland B,Vermont B,Indonesia B,3,2,1,0
+9,Pepperdine A,Loyola Marymount A,Pretoria B,Jagiellonian A,2,1,3,0
+9,CityU Hong Kong A,Inner Temple A,Fordham A,Keio A,1,0,3,2
+9,SolBridge A,Tshwane UT B,Rochester C,Khartoum B,1,3,2,0
+9,Weill Cornell B,Southern Illinois A,KYU A,Khartoum C,2,1,3,0
+9,Putra Malaysia A,Rosario A,Clemson A,Kyushu A,0,2,3,1
+9,UT Mara A,Mississippi B,Stellenbosch A,Libre de Derecho A,0,1,2,3
+9,Qatar A,Coimbra A,Nacional Colombia A,McGill D,1,3,0,2
+9,Padjadjaran A,Macau A,Mississippi A,Minas Gerais A,0,1,2,3
+9,TCD Phil A,Composite A,Khartoum A,Montréal A,3,1,2,0
+9,Colgate A,Tshwane UT A,Stellenbosch B,Morehouse B,0,1,2,3
+9,Asia Pacific A,Western Sydney A,St Petersburg State A,Münster A,1,2,0,3
+9,Virginia A,Princeton B,Morehouse A,NYU Abu Dhabi A,2,3,0,1
+9,Middlebury A,Brown A,Yale A,Northeastern A,1,2,3,0
+9,Swarthmore A,IT Bandung A,Ibero A,Otago A,2,1,0,3
+9,Tokyo A,Sydney C,Hart House C,PEP Belgrade A,0,2,3,1
+9,IBA Dhaka A,New South Wales A,McGill B,Pennsylvania A,3,0,1,2
+9,TCD Hist A,Comillas A,Queensland A,Pennsylvania B,0,2,1,3
+9,Chicago C,IIU Malaysia B,Kinnaird A,Princeton A,1,2,0,3
+9,Rhodes A,Duke B,Auckland A,Princeton C,1,0,3,2
+9,McGill A,Cornell C,Tartu A,Queen's A,1,3,2,0
+9,LSE B,Sydney B,Oxford A,Rochester A,1,2,3,0
+9,Free State A,North-West A,Bates A,Rochester B,2,3,1,0
+9,Streitkultur A,Brown B,Swing 1,Rosario B,0,3,2,1
+9,NUST Bulawayo A,Hebrew Jerusalem A,Alaska B,Split A,2,3,1,0
+9,Koç A,Sriwijaya A,Stanford D,St Andrews B,1,2,3,0
+9,Stanford F,LSE A,Macquarie A,Stanford C,1,2,0,3
+9,Tsinghua A,Fluminense A,Harare Polytechnic A,TCD Hist B,2,3,1,0
+9,Cape Town A,Yale B,Stanford E,Tel Aviv A,2,1,3,0
+9,Hong Kong A,IIU Malaysia C,Witwatersrand B,Tel Aviv B,1,2,3,0
+9,Swing 3,Assumption A,Swing 2,UCA Khorog A,3,1,2,0
+9,Oxford C,Harvard B,Sydney E,UCD L&H A,3,1,2,0
+9,Kyunghee A,Macau UST A,Fluminense B,Vienna A,1,2,0,3
+9,Berkeley A,Queen's B,Princeton D,Witwatersrand A,0,2,3,1
+9,Zagreb A,Melbourne B,Durham A,Wollongong A,1,3,2,0
+9,HSE Moscow A,Ateneo A,Melbourne A,Yale C,0,2,1,3
+9,Macquarie B,Boston A,USAFA A,Yale D,3,2,1,0

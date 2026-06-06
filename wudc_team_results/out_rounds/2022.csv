@@ -1,0 +1,34 @@
+round_num,round_name,og,oo,cg,co,og_progress,oo_progress,cg_progress,co_progress
+10,Partial Double-Octofinals,TCD Hist B,Trivium A,Yale University A,Harvard College KL,false,true,true,false
+10,Partial Double-Octofinals,Oxford B,Princeton University C,University of Sydney A,Christ University A,false,true,false,true
+10,Partial Double-Octofinals,Hobart &amp; William Smith Colleges KK,King’s College London A,University of Sydney D,Glasgow University Union A,false,false,true,true
+10,Partial Double-Octofinals,University of Zagreb A,University Philosophical Society A,University College London PP,Australian National University A,false,true,false,true
+10,Partial Double-Octofinals,Princeton University D,University of Zagreb C,Western University A,Sunway University SW,true,true,false,false
+10,Partial Double-Octofinals,Edinburgh University Debates Union A,University of Sydney B,Victoria University of Wellington 1,Nanyang Technological University A,true,true,false,false
+10,Partial Double-Octofinals,Sofia University A,National University of Singapore B,Glasgow University Union C,University of Alberta Debate Society B,true,false,false,true
+10,Partial Double-Octofinals,Cornell University A,University of Wollongong A,Harvard College HT,University of the Philippines Diliman A,false,true,true,false
+11,Octofinals,Edinburgh University Debates Union A,University of Sydney B,Imperial College London A,Princeton University B,false,false,true,true
+11,Octofinals,Visoka Skola Pep A,UNWE A,Princeton University C,Christ University A,true,true,false,false
+11,Octofinals,Princeton University A,University Philosophical Society A,London School of Economics and Political Science A,Australian National University A,false,true,false,true
+11,Octofinals,University of Sydney D,University of Sydney C,University of the Philippines Diliman b,Glasgow University Union A,true,false,false,true
+11,Octofinals,University of Wollongong A,BRAC University A,Harvard College HT,University of Chicago KL,false,true,false,true
+11,Octofinals,Yale University A,Ateneo de Manila University B,Trivium A,Vienna A,true,false,false,true
+11,Octofinals,Princeton University D,McGill Debating Union A,Ateneo de Manila University A,University of Zagreb C,false,true,true,false
+11,Octofinals,London School of Economics and Political Science C,Sofia University A,University of Alberta Debate Society B,National University of Singapore A,false,true,false,true
+12,Quarterfinals,University of Chicago KL,UNWE A,BRAC University A,Visoka Skola Pep A,true,false,true,false
+12,Quarterfinals,Yale University A,National University of Singapore A,Sofia University A,Vienna A,false,true,true,false
+12,Quarterfinals,Ateneo de Manila University A,University Philosophical Society A,Australian National University A,McGill Debating Union A,true,true,false,false
+12,Quarterfinals,Princeton University B,Imperial College London A,University of Sydney D,Glasgow University Union A,true,false,true,false
+13,Semifinals,University of Sydney D,Princeton University B,National University of Singapore A,Sofia University A,false,true,true,false
+13,Semifinals,Ateneo de Manila University A,BRAC University A,University of Chicago KL,University Philosophical Society A,true,true,false,false
+14,Grand Final,Ateneo de Manila University A,BRAC University A,Princeton University B,National University of Singapore A,false,true,false,false
+15,ESL Quarterfinals,Universitas Indonesia A,Technion A,Higher School of Economics A,KNUST Z,false,true,false,true
+15,ESL Quarterfinals,Vienna B,Sciences PO Campus de Reims B,National Law University Delhi A,University of Bucharest A,true,true,false,false
+15,ESL Quarterfinals,University of Santo Tomas 2,Obuasi Campus - Kwame Nkrumah University of Science and Technology B,University of Belgrade B,University of Belgrade A,false,true,false,true
+15,ESL Quarterfinals,Tel Aviv university A,De La Salle University A,Institut Teknologi Bandung A,Haifa University A,false,false,true,true
+16,ESL Semifinals,Haifa University A,Vienna B,Sciences PO Campus de Reims B,Institut Teknologi Bandung A,true,false,true,false
+16,ESL Semifinals,Technion A,University of Belgrade A,KNUST Z,Obuasi Campus - Kwame Nkrumah University of Science and Technology B,true,true,false,false
+17,ESL Finals,Technion A,Haifa University A,University of Belgrade A,Sciences PO Campus de Reims B,false,false,true,false
+18,EFL Semifinals,Universitas Gadjah Mada C,Universidad San Francisco de Quito DS,Atma Jaya Catholic University A,Pontificia Universidad Católica del Perú A,true,false,false,true
+18,EFL Semifinals,Universidad del Rosario B,University of Zagreb B,University of Warsaw A,Nanjing university XZ,false,true,true,false
+19,EFL Finals,Universitas Gadjah Mada C,University of Warsaw A,University of Zagreb B,Pontificia Universidad Católica del Perú A,false,false,true,false

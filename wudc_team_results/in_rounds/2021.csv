@@ -1,0 +1,833 @@
+round_num,og,oo,cg,co,og_points,oo_points,cg_points,co_points
+1,ADDU 2,Strathmore A,Parahyangan 1,XU 2,1,2,0,3
+1,LSE C,GUU C,YUU2,St Petersburg 1,2,3,0,1
+1,Mona,ADDU 1,UT MARA B,LSE D,0,2,1,3
+1,Imperial 2,Chicago B,JHU B,Technion A,1,0,3,2
+1,PUCP 1,Cornell 3,Auckland C,ANU 3,0,2,1,3
+1,CamEd 2,Kyiv A,BUET B,MSU-GSC BD,0,2,1,3
+1,McGill A,UVM 2,KOREA A,Canada West - SFU Crew,3,1,0,2
+1,UTech Ja. 1,IIUM 3,Ayiwoli Awedaga Mahadi,SDS 1,1,2,0,3
+1,ADA 1,Melbourne 3,Harvard C,CUHK C,0,1,2,3
+1,NUL,Split B,Sydney A,Edinburgh C,1,0,3,2
+1,Rosario D,Cornell 1,Imperial 1,DBC,1,2,3,0
+1,Indonesia 3,Koc A,CUDS A,Leiden A,0,1,3,2
+1,UENR 1,NLU A,UNC,ANU 1,1,2,0,3
+1,IITB 2,LSE B,Harvard D,UVM 1,1,3,2,0
+1,FUV 1,SLCU 1,IIUM 4,SMU B,1,3,0,2
+1,Indonesia 4,UWED1,IHU A,MUIC 1,3,1,2,0
+1,UPLB B,NLUD A,UCD L&amp;H A,UFRGS 1,2,1,3,0
+1,ZISU,IDS,EDS 2,Monash 2,2,0,1,3
+1,UFMG 2,Macau 1,WCMQ 1,KC 1,0,3,1,2
+1,UFMG 1,Auckland A,Princeton B,De La Salle 3,0,2,3,1
+1,PKU 2,AUEB A,BUP 1,EDS 1,0,2,1,3
+1,UNTAD,UBC1,Bard A,W&amp;M 2,2,1,3,0
+1,IIUM 1,SIU,Duke 1,JHU A,1,0,2,3
+1,KNUST C,NLIU,HKU A,Indonesia 1,1,3,0,2
+1,UWODS 1,Team 1436,Sheffield A,NU Q,2,0,3,1
+1,MOUA 1,Tufts A,MAD 1,ANU B,0,2,1,3
+1,Cambridge A,Coimbra 2,TSUL 1,PKU 3,3,1,0,2
+1,STRATH 1,KNU 1,PUCP GV,McGill B,3,2,0,1
+1,Malaya 2,UVIC 1,ACG 1,UPM 1,1,0,2,3
+1,WCM-Q 2,Stanford 1,Unhas 1,Cornell 2,0,3,1,2
+1,Cambridge B,SXUK,UGM A,"(UYII, COMSU)",3,2,0,1
+1,Tokyo B,UFRJ A,Bates 1,IUB 1,1,0,3,2
+1,IITB 1,UADS 1,IBA-DU 1,Covenant 1,2,3,0,1
+1,GLC A,Aberdeen DW,GUQ,IDC 1,3,1,2,0
+1,NTU 2,Chula 1,Malaya 3,RUC 1,3,2,1,0
+1,Zagreb C,PUP 1,UWO S,McGill C,1,0,3,2
+1,ETH A,Rosario B,Malaya 1,ILNU-A,0,1,3,2
+1,HUJI B,NTU 3,UPLB 1,Duke 2,3,0,2,1
+1,SEOUL 1,Karlsruhe A,GUU B,Ateneo de Manila 2,2,0,1,3
+1,Yale 2,Oxford 1,TCD Hist 3,UNRI 1,1,3,2,0
+1,Hart House B,Indonesia 2,ILNU B,Vassar 1,2,1,3,0
+1,Harvard B,Phil B,TAU 1,Phil C,3,0,2,1
+1,Team 1295,SUFE 1,TEKNOKRAT,USU C,1,2,0,3
+1,Durham B,Otago A,Wits 1,Pep Belgrade A,1,2,3,0
+1,NUS D,Korea B,Belgrade A,TCD HIST B,0,1,3,2
+1,Phil A,IITR 1,NUS A,Rosario C,2,1,3,0
+1,NUS B,NSU A,GUU A,BDU 2,2,0,3,1
+1,IBA-DU 2,SolBridge 2,BITS Goa 1,Zagreb B,0,1,2,3
+1,NUJS 1,ADMU 3,CU A,Edinburgh B,1,2,0,3
+1,Yale 1,Oxford C,Tokyo A,DTU,1,3,2,0
+1,Ghana 1,Rvce1,UST 1,PLM 1,2,1,3,0
+1,Ateneo 4,ATMA 2,KNUST B,USFQ A,3,1,2,0
+1,ABSU GM,UBC2,MQU A,HWS B,1,2,3,0
+1,Edinburgh A,MAD 4,DUDU 1,HKU B,3,1,2,0
+1,Team 1120,UNTAR,BRAC 2,TEC CEM 1,1,2,0,3
+1,Premier 1,QU 1,Oxford D,UGM D,1,0,3,2
+1,Aalto A,St Andrews A,SEOUL 2,SXCM CM,1,3,2,0
+1,UTech Ja. B,Monash 3,Korea D,KU 1,0,3,2,1
+1,KEIO 1,DAE2,Must 1,Sofia A,2,0,1,3
+1,PU 1,Durham A,KOREA C,UNAIR,1,2,3,0
+1,JHU PM,Rosario A,De La Salle 2,UFRN 1,2,1,3,0
+1,Brown B,Venezuela 1,UADS 2,Habib A,1,0,2,3
+1,St Andrews B,UofK B,HUJI C,NTU 1,2,0,1,3
+1,SdDUFC 1,UAA1,UBAYA,UT MARA A,0,2,3,1
+1,LSE A,Edinburgh D,Zagreb A,ATMA 1,2,1,3,0
+1,STRATH 2,UCD LawSoc A,Sydney D,Leiden B,0,1,2,3
+1,TAU 2,UNRI 2,Swing OT,VU1,1,2,0,3
+1,"SMU(A), SINGAPORE",UCDS 1,"UTDT, ARG",JMU A,1,3,0,2
+1,UCL A,Hart House A,HWS A,Melbourne 1,0,3,1,2
+1,YNC A,Hart House C,Aberdeen BF,UPT 1,3,2,1,0
+1,XU 1,ITB 1,Chittagong B,DAE1,2,3,0,1
+1,UPD 1,SUDS 52,LUMS B,RML 1,1,0,2,3
+1,GLC Z,UWODS 2,QDU B,CUHK A,1,3,0,2
+1,W&amp;M 3,DUTY,Sydney B,Vassar 2,2,1,3,0
+1,TCD Hist 1,BDU1,Oxford 2,NU B,2,1,3,0
+1,UNSW A,Unila,KCL A,GMCB 1,3,0,2,1
+1,UNWE 1,DLSU 1,Yale 3,NU A,2,3,0,1
+1,Chicago A,Gadjah Mada 2,FUTO A,ASET,2,3,0,1
+1,East China 1,UofK A,Singidunum A,Princeton C,2,1,0,3
+1,IIUM 2,Bar-Ilan M&amp;T,BUET A,SSMC,3,0,2,1
+1,Chittagong A,QDU A,Sunway A,BHU1,1,2,3,0
+1,UGM C,Streitkultur A,CUHK B,MUDS B,1,3,0,2
+1,Ateneo de Manila 1,Coimbra 1,PKU 1,USIU-A 1,3,0,1,2
+1,President A,UCEMA,NYUAD,USP,2,0,1,3
+1,RRIS 1,HKU 3,Harvard A,BRAC 1,1,0,3,2
+1,UENR 2,Chicago C,FGV 1,IUTDS A,0,3,1,2
+1,Belgrade B,QU 2,Haifa A,Solbridge 3,2,1,3,0
+1,Taylor’s 1,KNUST A,UNAL A,NUS C,3,1,0,2
+1,JUDO 1,FEU A,Princeton A,Cambridge FM,1,2,3,0
+1,JGU1,Jena1,UWA 1,KC 2,3,0,2,1
+1,KCL B,YUU3,YUU1,NTUEDS 1,2,0,3,1
+1,TAU 3,Auckland B,Split A,GCU,1,3,0,2
+1,YSU,NNU 1,HUJI A,Vellore A,0,1,3,2
+2,Indonesia 1,IITB 1,Melbourne 1,UPLB B,1,2,3,0
+2,Singidunum A,UENR 2,DTU,PUCP 1,0,3,2,1
+2,Must 1,KC 2,UTech Ja. 1,Edinburgh D,2,3,0,1
+2,QU 1,"SMU(A), SINGAPORE",GLC Z,Team 1120,1,0,3,2
+2,Parahyangan 1,UGM A,Split B,HKU 3,3,2,0,1
+2,HKU B,UFRGS 1,Rosario C,DAE2,2,1,3,0
+2,UNAL A,MOUA 1,USFQ A,PKU 2,3,2,1,0
+2,LSE D,Leiden B,TEC CEM 1,HUJI A,1,2,0,3
+2,UGM D,Technion A,NUS C,UWA 1,0,1,2,3
+2,ASET,BUP 1,DAE1,Rosario A,1,2,0,3
+2,KNUST B,SEOUL 1,Leiden A,IHU A,1,3,2,0
+2,Oxford 1,Sunway A,ITB 1,MQU A,3,1,0,2
+2,Tufts A,IUB 1,ADMU 3,Ghana 1,2,0,3,1
+2,HWS A,Duke 2,DUTY,Unhas 1,2,3,1,0
+2,SLCU 1,XU 2,Macau 1,Chicago C,3,1,2,0
+2,MSU-GSC BD,Zagreb A,GLC A,CUDS A,0,3,1,2
+2,NUS A,YUU1,ANU 3,UWODS 2,3,0,2,1
+2,UST 1,Oxford 2,Habib A,Sydney B,0,2,1,3
+2,KOREA A,CUHK B,UFRN 1,WCM-Q 2,2,3,0,1
+2,UADS 1,ANU 1,Oxford C,HUJI B,2,1,0,3
+2,GUQ,TCD HIST B,KC 1,President A,1,3,0,2
+2,Solbridge 3,CU A,SUDS 52,NSU A,0,3,1,2
+2,Split A,IBA-DU 1,UFMG 2,"UTDT, ARG",2,3,1,0
+2,Rvce1,Chittagong A,NU Q,UofK A,2,3,1,0
+2,UWED1,WCMQ 1,Yale 2,Aberdeen DW,2,1,3,0
+2,Cornell 1,Phil A,UNRI 2,XU 1,2,3,0,1
+2,Canada West - SFU Crew,Chicago A,LSE A,Tokyo A,1,2,3,0
+2,De La Salle 3,Aberdeen BF,Indonesia 2,Imperial 2,1,0,3,2
+2,Coimbra 1,Vassar 1,ADA 1,BRAC 2,1,3,0,2
+2,BUET A,BRAC 1,East China 1,UNTAR,2,3,1,0
+2,Imperial 1,SDS 1,Edinburgh A,Ateneo 4,0,2,3,1
+2,Auckland C,TAU 3,IITR 1,HUJI C,2,0,1,3
+2,Malaya 3,IITB 2,NUJS 1,KNUST C,2,0,1,3
+2,DUDU 1,Vellore A,Cornell 3,AUEB A,0,3,2,1
+2,Gadjah Mada 2,Sofia A,Streitkultur A,Princeton A,1,3,2,0
+2,MUIC 1,DBC,NUS D,UNC,1,3,2,0
+2,Duke 1,USIU-A 1,QDU A,SEOUL 2,3,1,2,0
+2,YUU3,UPT 1,Jena1,PUCP GV,1,2,0,3
+2,KNUST A,NUL,Korea B,Melbourne 3,0,2,3,1
+2,NTU 1,UNSW A,Edinburgh B,Wits 1,2,3,1,0
+2,USU C,UPM 1,NTU 2,DLSU 1,2,0,1,3
+2,UCEMA,CamEd 2,PLM 1,IIUM 4,0,0,1,2
+2,LSE B,Monash 2,SXUK,UCDS 1,3,2,1,0
+2,CUHK A,JHU PM,Belgrade B,Chula 1,2,1,3,0
+2,BHU1,TSUL 1,Vassar 2,Swing OT,3,0,2,0
+2,UT MARA B,NYUAD,BDU 2,Rosario D,3,1,2,0
+2,NLUD A,Yale 1,McGill B,BUET B,2,3,1,0
+2,Covenant 1,GUU B,Premier 1,MAD 4,3,2,0,1
+2,Hart House A,ILNU B,Taylor’s 1,UBAYA,2,0,3,1
+2,UBC2,KCL A,ADDU 1,KNU 1,3,0,2,1
+2,SIU,HWS B,Phil B,Yale 3,1,3,2,0
+2,YUU2,FUTO A,Chicago B,UFMG 1,0,1,2,3
+2,Sydney A,Princeton B,NUS B,NLIU,1,3,0,2
+2,Harvard A,Indonesia 4,St Andrews A,GUU A,3,0,2,1
+2,Hart House C,KCL B,Edinburgh C,ACG 1,0,3,2,1
+2,UVM 2,MAD 1,"(UYII, COMSU)",FUV 1,1,3,2,0
+2,NU A,ABSU GM,Zagreb C,EDS 2,3,2,0,1
+2,IDS,SXCM CM,ETH A,NTU 3,0,1,2,3
+2,Otago A,W&amp;M 3,SUFE 1,IIUM 3,2,3,0,1
+2,Team 1436,Pep Belgrade A,STRATH 2,Mona,1,0,3,2
+2,UNAIR,ATMA 1,SdDUFC 1,QDU B,1,3,0,2
+2,Princeton C,JGU1,Monash 3,Sheffield A,3,0,2,1
+2,Kyiv A,BITS Goa 1,JUDO 1,LUMS B,1,3,0,2
+2,TCD Hist 3,TAU 1,JMU A,ADDU 2,2,3,0,1
+2,UVM 1,TEKNOKRAT,UFRJ A,UofK B,1,2,0,3
+2,UT MARA A,PU 1,UCD LawSoc A,Coimbra 2,1,2,3,0
+2,W&amp;M 2,NU B,Venezuela 1,UVIC 1,2,3,0,1
+2,Koc A,Phil C,Tokyo B,UGM C,1,3,0,2
+2,Harvard C,ZISU,NLU A,UWODS 1,2,1,0,3
+2,NTUEDS 1,UENR 1,ATMA 2,TAU 2,1,2,0,3
+2,BDU1,PKU 1,QU 2,Brown B,1,2,0,3
+2,Chittagong B,UCL A,RUC 1,HKU A,1,3,0,2
+2,Auckland A,GCU,KEIO 1,UPLB 1,3,2,0,1
+2,IUTDS A,ILNU-A,SMU B,UADS 2,1,2,0,3
+2,SSMC,St Petersburg 1,NNU 1,Durham B,1,3,0,2
+2,Korea D,Sydney D,UNWE 1,UAA1,1,2,3,0
+2,Harvard D,PKU 3,St Andrews B,Strathmore A,3,0,1,2
+2,Karlsruhe A,UTech Ja. B,Cambridge FM,YSU,1,2,3,0
+2,CUHK C,Cambridge A,EDS 1,McGill A,1,2,0,3
+2,PUP 1,UNRI 1,IBA-DU 2,Unila,2,0,3,1
+2,MUDS B,LSE C,TCD Hist 1,FEU A,0,2,3,1
+2,Auckland B,Zagreb B,IIUM 2,Oxford D,2,3,0,1
+2,KU 1,FGV 1,Malaya 2,Team 1295,0,1,2,3
+2,Rosario B,Aalto A,GMCB 1,IIUM 1,1,3,0,2
+2,UBC1,RRIS 1,SolBridge 2,UPD 1,2,0,1,3
+2,De La Salle 2,Bard A,Cambridge B,Malaya 1,0,3,2,1
+2,Stanford 1,Ateneo de Manila 1,STRATH 1,GUU C,2,3,0,1
+2,Ateneo de Manila 2,JHU A,VU1,Hart House B,2,3,0,1
+2,ANU B,JHU B,USP,Harvard B,1,2,0,3
+2,Durham A,Cornell 2,McGill C,UNTAD,3,2,1,0
+2,Bar-Ilan M&amp;T,IDC 1,Indonesia 3,Ayiwoli Awedaga Mahadi,2,0,3,1
+2,Belgrade A,UCD L&amp;H A,RML 1,UWO S,0,2,1,3
+2,Bates 1,KOREA C,YNC A,Haifa A,2,0,3,1
+3,Unhas 1,UVM 1,IITB 2,ATMA 2,2,0,3,1
+3,UofK A,Ayiwoli Awedaga Mahadi,Team 1436,Karlsruhe A,3,0,1,2
+3,Oxford D,President A,Phil C,BUET A,2,1,0,3
+3,Aberdeen DW,FUV 1,Unila,Tokyo B,2,0,1,3
+3,Princeton B,Harvard B,Oxford 1,Bard A,2,0,3,1
+3,UFRGS 1,UNC,WCM-Q 2,JUDO 1,3,2,1,0
+3,SEOUL 2,SSMC,UNTAR,NUJS 1,3,0,1,2
+3,Strathmore A,Haifa A,LSE C,NTU 2,0,2,3,1
+3,FUTO A,DAE1,KNUST A,Chittagong B,1,0,2,3
+3,GMCB 1,USFQ A,HKU 3,NNU 1,3,2,0,1
+3,AUEB A,UFMG 1,NU B,UNAL A,3,1,2,0
+3,EDS 2,IIUM 4,ASET,NUS B,1,2,0,3
+3,Coimbra 2,Zagreb C,Rosario D,Aberdeen BF,0,2,1,3
+3,Leiden B,Belgrade B,Phil A,BITS Goa 1,3,0,2,1
+3,Cornell 2,Team 1295,Covenant 1,Aalto A,2,3,1,0
+3,Sydney B,Princeton C,HUJI B,LSE B,1,3,0,2
+3,St Andrews A,TCD Hist 1,KCL B,SEOUL 1,0,2,1,3
+3,LUMS B,Ateneo de Manila 2,Hart House A,Macau 1,1,2,3,0
+3,UAA1,BRAC 2,UPLB B,Bar-Ilan M&amp;T,3,1,2,0
+3,UofK B,"(UYII, COMSU)",IUTDS A,KNUST B,0,2,1,3
+3,SXCM CM,BUET B,KU 1,YUU3,3,1,2,0
+3,Sofia A,NUS A,Zagreb B,Zagreb A,2,1,0,3
+3,QU 2,Premier 1,MUIC 1,"SMU(A), SINGAPORE",1,3,0,2
+3,NU Q,NUS D,UNTAD,UNRI 2,2,3,0,1
+3,Edinburgh D,KOREA A,IUB 1,PUP 1,3,0,2,1
+3,RML 1,Leiden A,Yale 1,Chicago A,2,1,3,0
+3,Vassar 1,De La Salle 2,UBC1,KOREA C,0,3,1,2
+3,Split B,"UTDT, ARG",PKU 2,ADA 1,1,0,2,3
+3,PKU 3,Mona,Koc A,Chicago B,1,2,0,3
+3,CUHK B,Malaya 3,Durham B,UST 1,1,0,3,2
+3,HWS B,East China 1,UGM C,IIUM 2,2,0,1,3
+3,Duke 2,ANU B,NU A,Sydney D,1,3,0,2
+3,IBA-DU 1,Hart House B,Indonesia 1,ABSU GM,3,1,0,2
+3,UCDS 1,XU 1,Canada West - SFU Crew,STRATH 2,1,2,3,0
+3,Rosario C,STRATH 1,Imperial 2,Rvce1,3,1,2,0
+3,Rosario A,NUS C,Chittagong A,QDU A,1,3,0,2
+3,FEU A,Must 1,IIUM 1,Parahyangan 1,3,0,2,1
+3,Venezuela 1,Swing OT,DAE2,TSUL 1,2,3,1,0
+3,ACG 1,Imperial 1,Chicago C,GUQ,2,3,1,0
+3,HUJI C,TAU 2,GCU,ADDU 1,3,2,1,0
+3,ADMU 3,Bates 1,SDS 1,UADS 1,2,3,1,0
+3,SUDS 52,UNAIR,SIU,RRIS 1,3,2,0,1
+3,Cornell 3,UBAYA,ANU 1,GLC Z,0,1,3,2
+3,UVIC 1,UTech Ja. 1,Coimbra 1,QU 1,2,1,3,0
+3,Chula 1,McGill B,ADDU 2,NYUAD,1,2,0,3
+3,KC 2,GLC A,Otago A,Harvard C,1,0,3,2
+3,ITB 1,Princeton A,UPM 1,UTech Ja. B,2,3,1,0
+3,Edinburgh B,CUHK C,Gadjah Mada 2,Sunway A,3,1,0,2
+3,QDU B,ETH A,HKU B,TEKNOKRAT,3,1,2,0
+3,ILNU B,UPLB 1,JHU PM,Korea D,2,1,3,0
+3,DBC,St Andrews B,Team 1120,Kyiv A,2,1,0,3
+3,XU 2,KNUST C,GUU C,Tufts A,1,2,3,0
+3,WCMQ 1,DTU,UPT 1,UGM A,0,3,1,2
+3,CUDS A,UWA 1,Cambridge A,Monash 3,3,1,2,0
+3,YUU1,EDS 1,JGU1,PKU 1,2,0,3,1
+3,ILNU-A,Ateneo 4,Brown B,UT MARA B,2,3,1,0
+3,BRAC 1,LSE A,UWODS 1,Durham A,0,2,3,1
+3,Korea B,Sheffield A,St Petersburg 1,IITB 1,2,3,1,0
+3,FGV 1,KEIO 1,UGM D,Hart House C,1,3,0,2
+3,Edinburgh C,TCD Hist 3,UPD 1,Indonesia 2,0,3,2,1
+3,ANU 3,USU C,NLIU,Duke 1,1,3,0,2
+3,NTU 3,HWS A,IIUM 3,PU 1,2,3,0,1
+3,McGill C,Belgrade A,USIU-A 1,ZISU,1,3,2,0
+3,JMU A,IHU A,MOUA 1,KCL A,1,2,0,3
+3,DUTY,NTUEDS 1,Rosario B,Phil B,1,0,2,3
+3,UFRJ A,YSU,UCEMA,SdDUFC 1,2,1,0,3
+3,KNU 1,Malaya 2,NUL,NLUD A,3,0,2,1
+3,BDU 2,BHU1,Ghana 1,Oxford C,2,0,1,3
+3,Yale 3,RUC 1,IDS,Singidunum A,2,3,0,1
+3,HUJI A,Edinburgh A,DLSU 1,UNSW A,2,1,3,0
+3,JHU B,Melbourne 1,Vellore A,W&amp;M 3,2,3,0,1
+3,SMU B,W&amp;M 2,MUDS B,NLU A,0,1,3,2
+3,UCD L&amp;H A,MQU A,Auckland A,Streitkultur A,0,3,2,1
+3,JHU A,Harvard A,McGill A,YNC A,0,2,3,1
+3,PUCP GV,MSU-GSC BD,Indonesia 4,Indonesia 3,3,0,2,1
+3,PLM 1,UFMG 2,PUCP 1,TAU 3,0,2,3,1
+3,SXUK,VU1,UENR 2,BUP 1,1,3,2,0
+3,Melbourne 3,Split A,De La Salle 3,SUFE 1,3,0,2,1
+3,MAD 4,DUDU 1,NSU A,IITR 1,2,1,0,3
+3,UWO S,Taylor’s 1,Ateneo de Manila 1,SLCU 1,0,2,3,1
+3,CU A,Wits 1,ATMA 1,GUU B,2,1,0,3
+3,IDC 1,Solbridge 3,CamEd 2,YUU2,3,0,0,1
+3,Habib A,Sydney A,CUHK A,UCD LawSoc A,2,3,0,1
+3,Monash 2,Harvard D,UBC2,TAU 1,3,0,1,2
+3,KC 1,Tokyo A,UVM 2,BDU1,1,3,0,2
+3,Oxford 2,UNWE 1,NTU 1,Cambridge B,3,1,0,2
+3,MAD 1,GUU A,LSE D,Auckland C,2,3,0,1
+3,HKU A,Vassar 2,UT MARA A,SolBridge 2,0,2,1,3
+3,Malaya 1,Yale 2,UWODS 2,Cornell 1,0,2,1,3
+3,TEC CEM 1,IBA-DU 2,UCL A,UENR 1,2,1,3,0
+3,TCD HIST B,UADS 2,Auckland B,Stanford 1,2,0,1,3
+3,Pep Belgrade A,UFRN 1,UNRI 1,Jena1,3,1,0,2
+3,USP,Cambridge FM,Technion A,UWED1,2,1,3,0
+4,WCMQ 1,Rosario D,ADDU 2,Venezuela 1,2,1,3,0
+4,TCD Hist 3,HUJI C,TCD HIST B,LSE A,1,2,0,3
+4,EDS 1,Indonesia 1,UWED1,Malaya 3,1,3,0,2
+4,UBAYA,ACG 1,BRAC 1,Harvard D,1,2,0,3
+4,DTU,Edinburgh C,ABSU GM,CU A,1,2,0,3
+4,Technion A,UPD 1,MAD 1,Auckland B,0,2,3,1
+4,Phil B,Imperial 2,XU 2,Indonesia 4,2,1,0,3
+4,BITS Goa 1,PUCP GV,JHU A,JHU PM,1,3,2,0
+4,KOREA C,QDU B,CUHK C,NYUAD,2,1,3,0
+4,LSE D,De La Salle 3,Chicago A,SUDS 52,2,1,3,0
+4,TEKNOKRAT,PKU 2,NTUEDS 1,Koc A,1,0,3,2
+4,BUET B,UGM D,SSMC,MOUA 1,3,1,2,0
+4,IIUM 3,Unhas 1,Rvce1,East China 1,0,3,1,0
+4,UNRI 1,TSUL 1,Solbridge 3,CamEd 2,2,0,1,0
+4,Vassar 2,NU Q,UCDS 1,Chittagong A,0,3,2,1
+4,UNTAR,UNAL A,ZISU,DUDU 1,0,2,1,3
+4,UWA 1,IIUM 2,FEU A,Korea B,0,1,2,3
+4,GUU B,Durham B,Cornell 2,HWS A,0,2,3,1
+4,UGM A,IUTDS A,Strathmore A,GLC A,1,0,2,3
+4,NUS C,Duke 1,SLCU 1,Phil A,0,2,1,3
+4,SDS 1,KNUST B,ILNU-A,UNWE 1,0,1,2,3
+4,PKU 1,Parahyangan 1,MAD 4,Chittagong B,1,2,3,0
+4,USFQ A,SdDUFC 1,MSU-GSC BD,Aberdeen DW,3,0,2,1
+4,Oxford C,UWO S,KNUST C,UBC2,3,1,0,2
+4,RUC 1,Team 1120,UENR 1,Zagreb C,1,2,0,3
+4,DLSU 1,UWODS 1,Princeton C,Ateneo de Manila 1,0,1,2,3
+4,Chicago C,Indonesia 3,NLUD A,CUHK B,3,1,2,0
+4,KCL A,BDU 2,HWS B,IITR 1,2,3,0,1
+4,Melbourne 1,Taylor’s 1,Sofia A,Hart House A,1,2,0,3
+4,St Petersburg 1,Brown B,President A,Belgrade B,3,1,2,0
+4,Unila,SMU B,TAU 3,UTech Ja. 1,2,3,1,0
+4,Wits 1,Tokyo B,UFMG 1,Gadjah Mada 2,1,0,2,3
+4,Indonesia 2,NTU 2,Rosario A,UCD L&amp;H A,2,1,0,3
+4,Macau 1,SEOUL 2,Duke 2,UENR 2,2,1,3,0
+4,MQU A,Leiden B,SEOUL 1,Harvard A,1,2,0,3
+4,Sheffield A,Edinburgh B,Cambridge A,TCD Hist 1,1,3,0,2
+4,Jena1,ASET,Bar-Ilan M&amp;T,QU 2,1,3,0,2
+4,UNC,WCM-Q 2,RRIS 1,FUTO A,2,1,3,0
+4,QDU A,Rosario C,Harvard B,Belgrade A,1,0,3,2
+4,NSU A,HKU A,UVM 2,Split A,1,3,0,2
+4,DAE2,YUU2,Coimbra 2,IDS,0,2,3,1
+4,Sydney D,RML 1,W&amp;M 3,KCL B,3,1,0,2
+4,Pep Belgrade A,UT MARA A,Karlsruhe A,FGV 1,0,2,3,1
+4,ATMA 2,UNTAD,UTech Ja. B,UFRJ A,3,2,0,1
+4,NNU 1,Yale 3,YSU,KOREA A,2,3,0,1
+4,ANU 1,Cambridge B,Cornell 1,LSE C,0,2,3,1
+4,Sydney A,Sydney B,ANU B,JHU B,3,2,0,1
+4,McGill B,UT MARA B,PU 1,Coimbra 1,1,2,3,0
+4,UCD LawSoc A,LUMS B,"(UYII, COMSU)",NUS D,1,2,0,3
+4,Bard A,YNC A,Yale 1,ADMU 3,3,0,2,1
+4,IHU A,Ghana 1,Hart House B,UBC1,0,1,2,3
+4,Tokyo A,UST 1,UAA1,GCU,3,1,2,0
+4,UPLB 1,NUJS 1,PKU 3,Premier 1,3,2,0,1
+4,Chicago B,Covenant 1,Edinburgh D,ILNU B,1,2,0,3
+4,UPM 1,NU A,Hart House C,Rosario B,3,0,1,2
+4,GUU A,Otago A,Ateneo de Manila 2,Edinburgh A,1,2,0,3
+4,UPT 1,JMU A,UNAIR,UFMG 2,2,3,1,0
+4,SolBridge 2,MUDS B,DBC,Vellore A,0,1,2,3
+4,BRAC 2,Korea D,UofK B,Must 1,1,3,2,0
+4,VU1,ANU 3,AUEB A,De La Salle 2,1,2,0,3
+4,ADDU 1,PUCP 1,SXCM CM,IBA-DU 2,0,2,1,3
+4,Sunway A,GLC Z,Durham A,Yale 2,1,0,2,3
+4,UADS 2,USP,Melbourne 3,ITB 1,3,1,2,0
+4,Ayiwoli Awedaga Mahadi,Singidunum A,FUV 1,SIU,1,0,2,3
+4,Streitkultur A,Harvard C,Kyiv A,IBA-DU 1,1,2,0,3
+4,Phil C,Malaya 1,IITB 1,STRATH 1,1,2,0,3
+4,IIUM 4,HKU B,UFRGS 1,Cornell 3,1,3,0,2
+4,Zagreb B,Habib A,UNSW A,UCL A,3,1,2,0
+4,IUB 1,GMCB 1,Mona,SXUK,0,2,1,3
+4,NLIU,NUS B,UADS 1,YUU1,1,2,3,0
+4,Cambridge FM,McGill C,Aalto A,IITB 2,1,2,3,0
+4,Zagreb A,McGill A,Monash 2,Oxford 1,3,1,0,2
+4,UFRN 1,MUIC 1,YUU3,UCEMA,2,1,3,0
+4,TAU 1,HUJI B,Ateneo 4,NUS A,0,1,3,2
+4,Haifa A,Oxford D,KNU 1,JGU1,0,1,2,3
+4,NU B,NTU 1,KC 2,NUL,1,3,0,2
+4,GUU C,BUET A,Team 1295,Auckland A,3,2,0,1
+4,BUP 1,ADA 1,Vassar 1,ETH A,0,1,2,3
+4,SUFE 1,KU 1,"SMU(A), SINGAPORE",Chula 1,3,1,0,2
+4,Princeton A,Canada West - SFU Crew,TAU 2,Imperial 1,1,2,0,3
+4,Aberdeen BF,UGM C,UofK A,CUHK A,2,3,1,0
+4,NLU A,Auckland C,BDU1,St Andrews B,0,1,2,3
+4,USIU-A 1,IIUM 1,NTU 3,KEIO 1,0,1,2,3
+4,LSE B,CUDS A,Stanford 1,Oxford 2,3,0,2,1
+4,Bates 1,HUJI A,USU C,Princeton B,1,3,0,2
+4,"UTDT, ARG",PLM 1,UVM 1,Split B,3,1,0,2
+4,Leiden A,TEC CEM 1,Tufts A,UWODS 2,3,1,2,0
+4,Monash 3,UPLB B,XU 1,St Andrews A,1,3,0,2
+4,UNRI 2,EDS 2,PUP 1,Malaya 2,0,3,1,2
+4,ATMA 1,STRATH 2,BHU1,DUTY,3,1,0,2
+4,Swing OT,GUQ,UVIC 1,Team 1436,1,3,0,2
+4,IDC 1,KC 1,W&amp;M 2,KNUST A,0,1,2,3
+4,DAE1,JUDO 1,QU 1,HKU 3,3,1,0,2
+5,Melbourne 1,BUET A,PUCP GV,Yale 1,2,1,0,3
+5,NYUAD,SMU B,ITB 1,XU 2,3,2,1,0
+5,JHU B,Sheffield A,ADMU 3,NUS D,1,3,2,0
+5,KC 2,CUHK A,Ghana 1,Cambridge FM,1,2,0,3
+5,BDU 2,Auckland A,UADS 1,Harvard C,0,2,1,3
+5,NUS A,Sydney D,Imperial 1,Otago A,2,1,0,3
+5,UNSW A,NTU 1,CU A,TCD Hist 3,3,1,0,2
+5,Vassar 1,ADDU 2,Chula 1,Chittagong A,3,2,0,1
+5,QDU A,NU Q,ANU 1,TEC CEM 1,1,2,3,0
+5,Princeton B,Ateneo 4,Stanford 1,LSE A,0,3,2,1
+5,UNWE 1,Phil A,Leiden B,Taylor’s 1,0,3,1,2
+5,JGU1,Oxford C,UWODS 1,MAD 1,1,2,0,3
+5,SXUK,HKU B,Chicago C,KNUST B,3,0,1,2
+5,KCL B,ANU 3,LSE C,St Petersburg 1,1,0,3,2
+5,Technion A,Haifa A,Aberdeen BF,Kyiv A,2,3,0,1
+5,Korea D,UT MARA B,UWA 1,Malaya 1,1,0,3,2
+5,UCD L&amp;H A,Leiden A,KNU 1,USU C,1,3,0,2
+5,YUU1,Edinburgh D,UofK B,IIUM 4,3,0,2,1
+5,GUU B,NUJS 1,KNUST A,UFMG 1,3,2,0,1
+5,Team 1295,NUS B,BITS Goa 1,YNC A,0,3,2,1
+5,IDS,MUIC 1,Ayiwoli Awedaga Mahadi,UTech Ja. 1,1,2,3,0
+5,Auckland B,Gadjah Mada 2,NTU 3,UPLB 1,3,2,0,1
+5,FUV 1,UGM D,IDC 1,Jena1,2,3,1,0
+5,USIU-A 1,BRAC 1,NTUEDS 1,ABSU GM,2,3,0,1
+5,PUCP 1,JHU PM,JMU A,NTU 2,0,3,1,2
+5,"(UYII, COMSU)",UPT 1,Hart House C,RRIS 1,0,2,3,1
+5,St Andrews B,LUMS B,Phil B,HUJI B,1,3,0,2
+5,Indonesia 3,HWS B,Malaya 2,De La Salle 3,0,3,2,1
+5,MOUA 1,JUDO 1,FUTO A,UNRI 1,2,0,3,1
+5,Split B,IITB 1,Aberdeen DW,BRAC 2,0,3,1,2
+5,Karlsruhe A,IIUM 1,GLC Z,Rosario B,0,3,1,2
+5,TAU 1,Streitkultur A,NUL,St Andrews A,2,3,0,1
+5,Team 1120,PKU 1,SolBridge 2,WCMQ 1,2,1,3,0
+5,Oxford D,KOREA C,Macau 1,NUS C,3,2,1,0
+5,UPD 1,Monash 2,JHU A,SEOUL 1,2,1,0,3
+5,Vellore A,HUJI C,Sydney B,De La Salle 2,2,1,3,0
+5,DUTY,Mona,BUET B,UGM A,3,1,2,0
+5,SLCU 1,ILNU B,Tokyo A,Canada West - SFU Crew,0,2,3,1
+5,Bar-Ilan M&amp;T,Venezuela 1,UTech Ja. B,PKU 2,3,0,2,1
+5,Cornell 2,Duke 1,TCD Hist 1,Oxford 2,2,1,3,0
+5,CUDS A,ILNU-A,Sofia A,Harvard D,1,2,3,0
+5,KNUST C,NLIU,UST 1,Brown B,3,1,2,0
+5,WCM-Q 2,UNTAD,CUHK B,NU A,1,0,3,2
+5,IIUM 2,PU 1,Aalto A,UPM 1,1,0,3,2
+5,UT MARA A,ASET,UENR 2,Yale 3,1,3,0,2
+5,GMCB 1,SEOUL 2,UBAYA,Tufts A,3,0,2,1
+5,Belgrade B,Rvce1,Rosario A,XU 1,3,1,2,0
+5,Belgrade A,Duke 2,CUHK C,KEIO 1,1,0,2,3
+5,Habib A,Covenant 1,UPLB B,ANU B,3,1,0,2
+5,Split A,STRATH 2,Coimbra 1,IUB 1,1,2,0,3
+5,Imperial 2,LSE D,EDS 2,McGill C,2,3,0,1
+5,SXCM CM,UNAL A,ATMA 2,Auckland C,2,0,1,3
+5,SSMC,UNAIR,KC 1,FGV 1,3,1,2,0
+5,MQU A,IBA-DU 1,Zagreb B,Bates 1,3,1,2,0
+5,Cornell 3,Edinburgh C,NLUD A,DUDU 1,2,3,1,0
+5,Swing OT,ADDU 1,Coimbra 2,SUDS 52,2,3,1,0
+5,ETH A,Ateneo de Manila 2,DBC,USFQ A,0,3,2,1
+5,ADA 1,IUTDS A,Team 1436,SIU,1,3,0,2
+5,ACG 1,GLC A,UBC1,RML 1,1,3,0,2
+5,Rosario C,DTU,NU B,ATMA 1,2,3,1,0
+5,UNRI 2,UFRN 1,UFMG 2,UVIC 1,0,1,3,2
+5,Yale 2,Cambridge B,Korea B,Harvard B,2,3,0,1
+5,UFRJ A,SdDUFC 1,TEKNOKRAT,UVM 2,3,1,2,0
+5,Sunway A,MAD 4,Melbourne 3,UGM C,2,0,1,3
+5,IIUM 3,BUP 1,PKU 3,NSU A,0,2,1,3
+5,ZISU,Chittagong B,Pep Belgrade A,RUC 1,0,1,2,3
+5,Hart House B,QDU B,Parahyangan 1,TAU 2,2,1,0,3
+5,UFRGS 1,QU 2,Vassar 2,Koc A,0,2,3,1
+5,IHU A,IITB 2,NLU A,DAE1,1,3,2,0
+5,TSUL 1,Solbridge 3,DAE2,YSU,0,1,2,3
+5,HUJI A,Hart House A,LSE B,Oxford 1,1,3,0,2
+5,Strathmore A,Unhas 1,UCL A,Zagreb C,1,0,2,3
+5,GUU A,UADS 2,Indonesia 4,UBC2,0,2,1,3
+5,VU1,Indonesia 2,STRATH 1,TCD HIST B,0,2,1,3
+5,"SMU(A), SINGAPORE",TAU 3,UNTAR,UWED1,2,3,1,0
+5,UWODS 2,W&amp;M 3,USP,SDS 1,2,0,1,3
+5,HWS A,UWO S,KCL A,President A,3,2,1,0
+5,UCDS 1,UCD LawSoc A,UofK A,GUQ,3,2,0,1
+5,KU 1,UNC,Tokyo B,YUU3,2,0,3,1
+5,FEU A,IBA-DU 2,Durham A,Durham B,0,1,3,2
+5,HKU 3,Must 1,KOREA A,Rosario D,2,3,1,0
+5,GUU C,Cornell 1,Bard A,Sydney A,0,2,1,3
+5,MUDS B,Monash 3,AUEB A,Indonesia 1,1,2,0,3
+5,Princeton A,UAA1,Chicago A,Cambridge A,2,1,3,0
+5,Harvard A,Ateneo de Manila 1,Zagreb A,Princeton C,1,2,3,0
+5,Edinburgh B,McGill A,DLSU 1,Edinburgh A,1,2,0,3
+5,"UTDT, ARG",BHU1,YUU2,UENR 1,3,2,1,0
+5,PUP 1,EDS 1,Unila,NNU 1,0,2,1,3
+5,IITR 1,MSU-GSC BD,Chicago B,SUFE 1,3,0,2,1
+5,Phil C,Wits 1,HKU A,Malaya 3,2,3,0,1
+5,GCU,W&amp;M 2,McGill B,Premier 1,2,1,3,0
+5,QU 1,Singidunum A,UCEMA,UVM 1,1,2,0,3
+6,UPLB B,McGill C,SMU B,USP,0,1,2,3
+6,CUHK B,Belgrade B,QDU A,Melbourne 3,3,1,0,2
+6,Phil B,NU B,NUS C,USIU-A 1,2,0,1,3
+6,Venezuela 1,UVM 2,IDS,Solbridge 3,1,3,2,0
+6,"(UYII, COMSU)",RRIS 1,Malaya 3,Must 1,1,3,0,2
+6,ADDU 1,Strathmore A,NNU 1,IITB 1,2,0,1,3
+6,BHU1,Indonesia 3,XU 2,Split A,2,0,3,1
+6,UWODS 1,ANU B,Zagreb C,JHU PM,1,2,0,3
+6,UPT 1,Team 1120,PU 1,Malaya 2,1,3,0,2
+6,FUTO A,XU 1,Koc A,Rvce1,3,0,1,2
+6,UFMG 1,Team 1295,President A,GLC Z,1,0,2,3
+6,Indonesia 2,DLSU 1,TAU 1,JHU B,0,1,3,2
+6,PUCP GV,UPM 1,Gadjah Mada 2,UADS 1,3,1,0,2
+6,MAD 4,USFQ A,MUDS B,Tokyo B,3,0,1,2
+6,De La Salle 2,UCD L&amp;H A,KNUST C,CUDS A,1,2,0,3
+6,KNUST A,TEC CEM 1,STRATH 2,EDS 1,1,0,2,3
+6,UST 1,Harvard D,Malaya 1,FEU A,3,2,0,1
+6,Edinburgh A,Oxford 1,Phil A,Sydney A,1,3,0,2
+6,Hart House C,SolBridge 2,HWS B,CU A,2,1,0,3
+6,RML 1,LSE D,KNUST B,IIUM 1,1,3,0,2
+6,UofK A,ADA 1,Chula 1,UNAIR,2,1,3,0
+6,Parahyangan 1,Brown B,QU 2,W&amp;M 2,1,3,0,2
+6,Chittagong B,Ayiwoli Awedaga Mahadi,Aberdeen DW,MSU-GSC BD,3,1,2,0
+6,ANU 3,St Andrews B,Cambridge FM,UAA1,1,2,0,3
+6,IIUM 4,KC 2,ABSU GM,W&amp;M 3,1,2,0,3
+6,McGill B,Belgrade A,UWO S,NU Q,0,3,2,1
+6,Duke 2,SLCU 1,UCD LawSoc A,YUU1,2,0,3,1
+6,Yale 1,KEIO 1,Cornell 1,Taylor’s 1,1,2,0,3
+6,Unhas 1,Chittagong A,BRAC 2,UT MARA B,1,3,2,0
+6,KC 1,De La Salle 3,KU 1,TAU 3,1,3,2,0
+6,Ateneo de Manila 2,TCD HIST B,LUMS B,Duke 1,3,1,2,0
+6,DTU,Bates 1,Edinburgh C,KCL B,2,3,0,1
+6,Wits 1,NUS D,YNC A,Macau 1,1,0,3,2
+6,EDS 2,DUDU 1,ETH A,Karlsruhe A,3,1,2,0
+6,Tufts A,BUET B,UWODS 2,UBC1,3,0,2,1
+6,PKU 3,WCM-Q 2,UNTAD,UNC,3,1,2,0
+6,St Petersburg 1,Durham B,GUU C,TCD Hist 3,0,2,3,1
+6,UofK B,GUQ,Yale 3,Vassar 2,1,3,2,0
+6,HUJI B,GUU B,Sunway A,Imperial 1,2,1,0,3
+6,GCU,SUFE 1,IUTDS A,Cambridge A,2,1,0,3
+6,UGM C,Chicago A,Auckland B,NUS B,0,1,2,3
+6,NLIU,ADDU 2,Phil C,Korea D,2,3,1,0
+6,UBAYA,UWA 1,KOREA C,Princeton A,1,2,0,3
+6,HKU B,RUC 1,SSMC,Rosario A,2,3,1,0
+6,Harvard B,ADMU 3,Princeton B,Aalto A,1,3,2,0
+6,ANU 1,JGU1,ILNU B,Auckland A,3,2,0,1
+6,Oxford C,NUS A,Melbourne 1,LSE B,1,3,0,2
+6,IBA-DU 1,Vellore A,UPD 1,Sydney D,1,0,3,2
+6,UNTAR,WCMQ 1,YSU,UTech Ja. B,3,2,1,0
+6,SDS 1,Indonesia 4,IITR 1,Haifa A,2,3,0,1
+6,UPLB 1,Chicago C,NYUAD,Technion A,2,0,1,3
+6,KCL A,Rosario C,Imperial 2,IIUM 2,3,0,2,1
+6,Singidunum A,PKU 2,IIUM 3,UNRI 2,1,0,2,3
+6,BITS Goa 1,Indonesia 1,UCDS 1,Monash 2,3,1,0,2
+6,ILNU-A,HWS A,Streitkultur A,BUET A,0,2,3,1
+6,UFRN 1,DAE1,UFRGS 1,ZISU,2,1,0,3
+6,Korea B,Oxford 2,UNWE 1,NTU 1,1,3,2,0
+6,TAU 2,GMCB 1,Canada West - SFU Crew,DBC,1,0,3,2
+6,Edinburgh D,UENR 2,UVIC 1,TEKNOKRAT,3,1,2,0
+6,FGV 1,SUDS 52,MUIC 1,Team 1436,2,0,1,0
+6,Sheffield A,MQU A,Harvard A,Stanford 1,2,3,1,0
+6,UFMG 2,UFRJ A,PUCP 1,Aberdeen BF,2,0,3,1
+6,HKU 3,FUV 1,YUU3,HKU A,3,2,1,0
+6,UCEMA,UTech Ja. 1,TSUL 1,QU 1,3,2,1,0
+6,QDU B,IUB 1,VU1,JMU A,3,1,2,0
+6,Ghana 1,Premier 1,Bar-Ilan M&amp;T,Coimbra 2,3,2,0,1
+6,Sydney B,MAD 1,Otago A,McGill A,2,0,1,3
+6,Princeton C,Bard A,LSE A,Leiden B,2,1,3,0
+6,NU A,NLU A,PKU 1,ITB 1,1,2,0,3
+6,Rosario B,St Andrews A,Monash 3,IBA-DU 2,1,2,3,0
+6,SEOUL 2,AUEB A,NSU A,UGM D,1,2,0,3
+6,CUHK C,Oxford D,GLC A,SXUK,3,1,2,0
+6,NTU 2,KNU 1,ASET,DUTY,1,3,0,2
+6,BRAC 1,NUL,Hart House B,Covenant 1,3,1,2,0
+6,Jena1,UNRI 1,JUDO 1,Split B,0,3,2,1
+6,NTUEDS 1,"SMU(A), SINGAPORE",BUP 1,UNAL A,3,1,0,2
+6,JHU A,UCL A,GUU A,Chicago B,2,0,1,3
+6,HUJI C,USU C,Habib A,UADS 2,1,3,0,2
+6,Ateneo de Manila 1,Zagreb A,Ateneo 4,Hart House A,3,2,0,1
+6,STRATH 1,ACG 1,Auckland C,BDU 2,1,0,2,3
+6,Leiden A,LSE C,Edinburgh B,Zagreb B,1,2,3,0
+6,UVM 1,KOREA A,IDC 1,PUP 1,2,1,0,3
+6,Sofia A,Yale 2,UBC2,Tokyo A,2,1,0,3
+6,Coimbra 1,YUU2,SdDUFC 1,MOUA 1,2,1,3,0
+6,ATMA 1,"UTDT, ARG",UT MARA A,ATMA 2,2,0,3,1
+6,IITB 2,Cornell 3,NUJS 1,Vassar 1,1,3,0,2
+6,Kyiv A,NLUD A,SXCM CM,NTU 3,1,3,0,2
+6,Durham A,TCD Hist 1,HUJI A,Cambridge B,2,3,1,0
+6,UGM A,IHU A,Pep Belgrade A,Unila,2,3,1,0
+6,UWED1,UENR 1,Rosario D,DAE2,0,3,1,0
+6,Harvard C,SEOUL 1,UNSW A,Cornell 2,2,3,1,0
+6,CUHK A,Swing OT,SIU,Mona,3,0,1,2
+7,UNTAD,Coimbra 1,UENR 1,ADA 1,3,2,1,0
+7,Aberdeen BF,UVM 1,"UTDT, ARG",KNUST A,3,2,0,1
+7,UVM 2,FGV 1,TAU 3,"SMU(A), SINGAPORE",2,3,0,1
+7,KEIO 1,GUU C,USU C,ANU 1,0,2,1,3
+7,Rvce1,UGM A,Team 1295,SXCM CM,2,3,1,0
+7,Indonesia 1,USP,Duke 2,GUU B,0,1,2,3
+7,TSUL 1,UWED1,Jena1,UCEMA,1,0,0,0
+7,IIUM 1,HUJI B,Oxford D,UCD L&amp;H A,1,3,2,0
+7,UVIC 1,Vassar 2,DUDU 1,FUV 1,1,2,3,0
+7,MUIC 1,YSU,DAE1,BUP 1,2,1,0,3
+7,ILNU B,UPLB 1,Tufts A,QDU B,1,2,3,0
+7,YUU2,TEKNOKRAT,SUDS 52,Indonesia 3,3,2,1,0
+7,SMU B,GUU A,ADDU 1,KNUST C,1,2,3,0
+7,Ateneo 4,UPD 1,Harvard C,Ateneo de Manila 2,1,0,2,3
+7,Imperial 1,Stanford 1,Leiden A,GLC A,3,0,2,1
+7,Leiden B,KCL A,IBA-DU 1,UWA 1,2,1,3,0
+7,Harvard D,St Petersburg 1,IITB 1,NLUD A,0,2,3,1
+7,UNRI 1,"(UYII, COMSU)",WCMQ 1,Pep Belgrade A,2,0,3,1
+7,Bard A,Auckland B,CUDS A,MAD 1,2,3,0,1
+7,Zagreb B,Harvard B,HUJI C,UWO S,3,2,0,1
+7,NSU A,Koc A,UT MARA B,QU 2,1,3,2,0
+7,UBC1,KU 1,IHU A,UCL A,3,0,1,2
+7,SUFE 1,Cambridge FM,NUS D,ASET,1,0,2,3
+7,Otago A,Sofia A,NUS B,HUJI A,1,3,0,2
+7,KNUST B,NNU 1,Brown B,Indonesia 2,0,1,3,2
+7,SIU,NU A,UNAL A,SdDUFC 1,3,2,0,1
+7,ATMA 2,JMU A,Strathmore A,PU 1,1,2,3,0
+7,Zagreb C,Tokyo B,Wits 1,Gadjah Mada 2,2,1,3,0
+7,SolBridge 2,ITB 1,UGM D,NLIU,1,2,0,3
+7,UTech Ja. B,Rosario D,PKU 2,IDS,0,2,3,1
+7,UADS 1,TAU 1,JHU PM,LUMS B,3,1,0,2
+7,DLSU 1,KCL B,UPM 1,Team 1120,3,1,2,0
+7,Cambridge A,Macau 1,St Andrews A,Hart House C,2,1,0,3
+7,Premier 1,UPLB B,Korea D,BUET B,1,2,3,0
+7,Duke 1,Melbourne 3,TAU 2,St Andrews B,3,1,2,0
+7,TEC CEM 1,HKU A,UNAIR,UENR 2,3,0,1,2
+7,XU 2,Ghana 1,UFMG 1,QDU A,2,1,0,3
+7,EDS 1,NYUAD,NTU 2,Belgrade B,0,2,3,1
+7,Mona,ATMA 1,McGill C,Phil C,1,2,3,0
+7,UNC,Split B,Singidunum A,IDC 1,1,2,0,3
+7,McGill A,Edinburgh B,Hart House A,NUS A,3,1,0,2
+7,Taylor’s 1,LSE A,MQU A,TCD Hist 1,2,0,3,1
+7,HWS B,BRAC 2,UPT 1,Rosario C,2,1,3,0
+7,Yale 3,NTU 3,Rosario B,GMCB 1,1,2,3,0
+7,Cambridge B,Princeton B,JGU1,LSE D,3,2,0,1
+7,CU A,Technion A,JHU B,Cornell 3,1,2,3,0
+7,Team 1436,Bar-Ilan M&amp;T,XU 1,WCM-Q 2,0,2,3,1
+7,YNC A,Melbourne 1,BDU 2,Chicago A,0,3,1,2
+7,Malaya 2,President A,FEU A,EDS 2,1,3,0,2
+7,Indonesia 4,UNSW A,UADS 2,HWS A,0,2,1,3
+7,IUTDS A,UNTAR,BHU1,Unhas 1,1,0,2,3
+7,Malaya 1,GCU,YUU1,ANU 3,2,0,1,3
+7,NUS C,ETH A,SLCU 1,MUDS B,3,0,2,1
+7,UCD LawSoc A,Cornell 2,ANU B,BRAC 1,1,3,0,2
+7,Phil A,Yale 1,Sheffield A,Harvard A,1,2,0,3
+7,W&amp;M 3,PUCP 1,De La Salle 3,UCDS 1,1,2,3,0
+7,Edinburgh C,UT MARA A,IIUM 2,STRATH 1,2,1,0,3
+7,LSE C,Durham A,Princeton C,Streitkultur A,2,0,1,3
+7,PKU 1,UNRI 2,UFRN 1,UFRJ A,3,0,1,2
+7,USFQ A,Aberdeen DW,PUP 1,PKU 3,1,3,2,0
+7,ADMU 3,LSE B,Yale 2,CUHK C,1,3,2,0
+7,Chula 1,UBAYA,Chittagong A,Phil B,0,2,1,3
+7,Canada West - SFU Crew,PUCP GV,Bates 1,Oxford C,2,0,1,3
+7,Rosario A,IIUM 4,ZISU,Parahyangan 1,0,3,2,1
+7,Unila,IIUM 3,MSU-GSC BD,KOREA A,1,3,0,2
+7,SEOUL 1,Tokyo A,Edinburgh A,Sydney B,1,2,3,0
+7,Monash 3,UGM C,UAA1,ADDU 2,3,1,0,2
+7,YUU3,ABSU GM,Karlsruhe A,Swing OT,2,3,1,0
+7,Haifa A,USIU-A 1,NU Q,MAD 4,2,0,3,1
+7,NUJS 1,UFMG 2,IUB 1,McGill B,1,0,2,3
+7,NU B,UofK A,SEOUL 2,KC 1,3,2,1,0
+7,GUQ,Hart House B,De La Salle 2,UWODS 1,0,1,2,3
+7,UWODS 2,IITR 1,NTU 1,Sunway A,1,3,0,2
+7,Aalto A,DUTY,SXUK,JHU A,2,1,0,3
+7,Solbridge 3,DAE2,QU 1,Venezuela 1,1,3,0,2
+7,NLU A,SSMC,Edinburgh D,NUL,3,0,1,2
+7,W&amp;M 2,NTUEDS 1,Covenant 1,UofK B,2,0,3,1
+7,Durham B,Chicago B,Sydney D,Belgrade A,0,1,2,3
+7,Cornell 1,Princeton A,Oxford 2,BITS Goa 1,2,0,3,1
+7,RUC 1,Habib A,RML 1,ILNU-A,0,2,3,1
+7,GLC Z,CUHK B,Vellore A,VU1,2,0,3,1
+7,UTech Ja. 1,UFRGS 1,MOUA 1,JUDO 1,1,3,2,0
+7,IBA-DU 2,Chittagong B,IITB 2,STRATH 2,2,1,0,3
+7,Coimbra 2,Malaya 3,Split A,Ayiwoli Awedaga Mahadi,0,1,3,2
+7,Must 1,HKU 3,ACG 1,KC 2,2,1,3,0
+7,RRIS 1,CUHK A,HKU B,KOREA C,2,3,0,1
+7,Zagreb A,Sydney A,Oxford 1,Ateneo de Manila 1,3,0,1,2
+7,Auckland C,Imperial 2,Vassar 1,Korea B,2,3,0,1
+7,Auckland A,DBC,SDS 1,UNWE 1,1,2,0,3
+7,BUET A,TCD Hist 3,TCD HIST B,KNU 1,1,3,2,0
+7,Monash 2,UBC2,DTU,UST 1,3,1,0,2
+7,AUEB A,FUTO A,Kyiv A,Chicago C,1,0,3,2
+8,TEKNOKRAT,NSU A,FUV 1,Bar-Ilan M&amp;T,2,1,3,0
+8,Sydney D,Sydney B,TCD Hist 3,ADMU 3,1,2,0,3
+8,LUMS B,Zagreb B,Monash 3,Bard A,1,2,0,3
+8,HKU A,Team 1436,Venezuela 1,DAE1,1,0,0,2
+8,NU Q,BITS Goa 1,BRAC 1,Durham A,2,1,0,3
+8,Vellore A,JHU A,LSE D,Sheffield A,0,3,1,2
+8,Malaya 3,Parahyangan 1,UNRI 1,IUTDS A,2,3,0,1
+8,JMU A,IIUM 2,Rvce1,WCMQ 1,1,3,0,2
+8,XU 1,ATMA 2,Rosario C,SSMC,2,1,0,3
+8,Covenant 1,UBC1,MAD 4,ACG 1,0,3,2,1
+8,Ateneo de Manila 1,Zagreb A,McGill A,MQU A,3,2,0,1
+8,JUDO 1,UCEMA,Solbridge 3,Singidunum A,3,2,0,1
+8,JHU PM,GLC Z,IIUM 1,De La Salle 3,2,3,0,1
+8,QU 2,Unila,ADA 1,"(UYII, COMSU)",0,3,2,1
+8,UGM D,FEU A,Chittagong B,Edinburgh D,3,0,1,2
+8,Vassar 2,KNUST B,GCU,PKU 1,2,0,3,1
+8,NUS D,VU1,GUQ,Harvard D,1,2,0,3
+8,Koc A,ZISU,GMCB 1,HKU B,2,1,3,0
+8,NLUD A,Kyiv A,KCL B,DTU,1,2,3,0
+8,Chicago C,SIU,RUC 1,SMU B,3,2,0,1
+8,DBC,BDU 2,Chicago A,TAU 1,1,3,0,2
+8,TCD HIST B,Hart House C,Harvard B,UST 1,0,2,3,1
+8,BRAC 2,Split A,NU A,Ghana 1,1,0,2,3
+8,Hart House A,Harvard C,Oxford C,Edinburgh B,2,0,3,1
+8,W&amp;M 3,UWODS 2,ATMA 1,Strathmore A,1,2,3,0
+8,UWA 1,QDU A,Indonesia 2,PUCP 1,0,1,2,3
+8,UENR 2,KNUST A,KU 1,ETH A,2,3,0,1
+8,TCD Hist 1,Harvard A,LSE B,Streitkultur A,0,2,3,1
+8,STRATH 2,EDS 2,DUTY,HUJI C,2,1,0,3
+8,UBC2,CUDS A,NLIU,ADDU 1,0,2,1,3
+8,ASET,McGill B,ANU B,NLU A,1,3,2,0
+8,UNSW A,Canada West - SFU Crew,Monash 2,Phil A,2,0,3,1
+8,NYUAD,NUS C,ILNU-A,ILNU B,3,1,2,0
+8,USP,Sunway A,RRIS 1,UBAYA,2,3,1,0
+8,Oxford 2,Yale 1,HWS A,Auckland B,0,3,1,2
+8,KOREA A,SXCM CM,Karlsruhe A,MUIC 1,1,2,0,3
+8,Belgrade A,HUJI A,Cambridge B,GUU C,2,0,3,1
+8,KNU 1,YNC A,Macau 1,Hart House B,0,1,3,2
+8,SUDS 52,Coimbra 2,UNRI 2,YSU,2,1,3,0
+8,BUP 1,UCDS 1,Mona,BHU1,2,3,1,0
+8,IBA-DU 1,Princeton C,Otago A,Melbourne 1,1,2,0,3
+8,PKU 2,UNAIR,UTech Ja. 1,TAU 3,1,2,0,3
+8,NUS B,RML 1,Technion A,Imperial 2,2,1,0,3
+8,IITR 1,Phil B,UPLB 1,President A,3,1,2,0
+8,MSU-GSC BD,UTech Ja. B,Indonesia 3,UNC,3,1,2,0
+8,GLC A,NTU 2,KEIO 1,Oxford D,1,2,0,3
+8,KOREA C,Malaya 1,W&amp;M 2,SolBridge 2,0,2,1,3
+8,Oxford 1,Edinburgh A,Taylor’s 1,NUS A,1,3,0,2
+8,IUB 1,Yale 3,QDU B,Indonesia 1,0,1,3,2
+8,USU C,JHU B,Leiden A,Princeton B,1,2,0,3
+8,Sydney A,Imperial 1,SEOUL 1,LSE C,3,2,0,1
+8,Gadjah Mada 2,UFMG 1,EDS 1,UofK A,2,3,1,0
+8,SdDUFC 1,UVIC 1,USFQ A,YUU2,0,3,1,2
+8,Ayiwoli Awedaga Mahadi,Phil C,Premier 1,Coimbra 1,2,3,0,1
+8,UAA1,Korea B,Cornell 3,Edinburgh C,1,2,0,3
+8,NTU 3,Zagreb C,UCD L&amp;H A,GUU A,1,2,0,3
+8,St Andrews A,Korea D,USIU-A 1,IIUM 4,1,3,0,2
+8,LSE A,UADS 1,HUJI B,Ateneo 4,3,0,2,1
+8,IITB 1,Tufts A,Duke 1,DLSU 1,0,2,1,3
+8,Chittagong A,Aberdeen BF,UGM A,HWS B,0,1,3,2
+8,NUJS 1,KNUST C,TEC CEM 1,IHU A,1,2,3,0
+8,NNU 1,PUP 1,SUFE 1,UPLB B,2,0,1,3
+8,Jena1,QU 1,UWED1,TSUL 1,0,2,0,0
+8,Tokyo A,ANU 1,Ateneo de Manila 2,Sofia A,1,3,0,2
+8,ITB 1,SDS 1,UGM C,UPT 1,0,3,2,1
+8,DUDU 1,YUU1,St Andrews B,CUHK B,1,3,0,2
+8,UT MARA B,IDC 1,UFRJ A,SEOUL 2,1,2,0,3
+8,Cambridge FM,YUU3,NTUEDS 1,Team 1295,2,1,3,0
+8,UADS 2,UWODS 1,Leiden B,UPD 1,1,2,0,3
+8,NUL,XU 2,IBA-DU 2,NU B,0,3,1,2
+8,McGill C,Aalto A,St Petersburg 1,KCL A,1,2,3,0
+8,ABSU GM,MUDS B,HKU 3,UNTAD,2,3,0,1
+8,ADDU 2,TAU 2,CUHK A,Duke 2,1,2,0,3
+8,PU 1,Pep Belgrade A,KC 1,UVM 2,0,3,2,0
+8,UENR 1,Rosario A,"SMU(A), SINGAPORE",UFRGS 1,0,1,0,3
+8,UCL A,Malaya 2,Belgrade B,UT MARA A,0,2,1,3
+8,MAD 1,CUHK C,GUU B,Bates 1,2,1,0,3
+8,Brown B,CU A,BUET A,Wits 1,1,2,0,3
+8,FUTO A,Chula 1,UVM 1,IIUM 3,0,2,1,3
+8,Tokyo B,Vassar 1,Must 1,SLCU 1,2,0,1,3
+8,BUET B,UFMG 2,KC 2,IITB 2,2,0,3,1
+8,UPM 1,Auckland C,Auckland A,PUCP GV,1,2,3,0
+8,Yale 2,UNWE 1,Cornell 2,Cornell 1,3,1,2,0
+8,DAE2,IDS,WCM-Q 2,Split B,0,1,2,3
+8,Rosario D,MOUA 1,Swing OT,"UTDT, ARG",1,3,0,2
+8,UNAL A,PKU 3,UNTAR,UFRN 1,3,2,1,0
+8,Chicago B,Cambridge A,Princeton A,Habib A,2,1,3,0
+8,NTU 1,UofK B,FGV 1,AUEB A,3,1,0,2
+8,Stanford 1,Rosario B,Haifa A,Indonesia 4,2,1,3,0
+8,Melbourne 3,STRATH 1,ANU 3,UCD LawSoc A,0,3,2,1
+8,Aberdeen DW,SXUK,Unhas 1,Team 1120,2,3,0,1
+8,UWO S,De La Salle 2,Durham B,JGU1,0,3,2,1
+9,HUJI A,Oxford 2,GLC Z,Duke 2,1,2,3,0
+9,NUL,UFRGS 1,UofK B,MUIC 1,1,2,0,3
+9,Edinburgh C,CUHK C,UADS 1,Leiden A,2,3,0,1
+9,LSE B,Sofia A,ANU 1,Yale 1,2,1,3,0
+9,FGV 1,IUTDS A,UofK A,UFMG 2,0,2,1,3
+9,Ghana 1,MUDS B,Tokyo B,QDU A,3,0,1,2
+9,XU 2,Leiden B,Brown B,USP,0,3,2,1
+9,UCDS 1,GMCB 1,RRIS 1,NLUD A,1,2,0,3
+9,DAE1,PU 1,UVM 2,PKU 2,1,0,0,3
+9,Bar-Ilan M&amp;T,Indonesia 3,Coimbra 2,HKU A,1,3,2,0
+9,Bates 1,Tufts A,UPD 1,UNSW A,3,2,0,1
+9,SEOUL 1,NU Q,St Petersburg 1,TAU 1,0,3,1,2
+9,Vassar 2,UCD L&amp;H A,Team 1120,Belgrade B,1,2,3,0
+9,PUP 1,KC 1,Split A,YUU3,3,1,0,2
+9,IHU A,Rvce1,UNRI 2,Malaya 3,2,3,0,1
+9,KOREA A,"UTDT, ARG",MSU-GSC BD,NSU A,2,1,0,3
+9,EDS 1,AUEB A,W&amp;M 2,Edinburgh D,3,0,1,2
+9,TCD Hist 1,GUU C,Edinburgh B,HWS A,2,1,3,0
+9,Malaya 1,CUHK B,UGM D,Indonesia 4,3,1,2,0
+9,JHU B,Ateneo de Manila 2,Durham A,Sydney B,1,3,0,2
+9,NTU 2,UST 1,JHU PM,PUCP 1,1,3,2,0
+9,Habib A,NU B,Indonesia 1,NUS C,3,1,2,0
+9,Macau 1,NYUAD,RML 1,Auckland C,2,0,1,3
+9,Vassar 1,HKU B,PKU 1,Pep Belgrade A,1,0,2,3
+9,MQU A,Edinburgh A,Ateneo de Manila 1,Zagreb A,0,1,2,3
+9,Aalto A,TCD Hist 3,BITS Goa 1,CU A,0,2,3,1
+9,USU C,UWODS 1,UNWE 1,IBA-DU 1,3,2,1,0
+9,KCL B,UADS 2,Cornell 1,GLC A,0,3,2,1
+9,Solbridge 3,Jena1,UWED1,TSUL 1,0,1,0,0
+9,YSU,Karlsruhe A,SUDS 52,"(UYII, COMSU)",0,1,2,3
+9,President A,CUHK A,UBC2,HWS B,1,3,2,0
+9,UNAIR,Team 1295,Rosario A,UNTAR,3,0,2,1
+9,NNU 1,NLU A,Parahyangan 1,UFMG 1,1,3,0,2
+9,XU 1,BHU1,USIU-A 1,Unila,2,0,3,1
+9,Streitkultur A,Auckland B,Melbourne 1,Yale 2,0,2,1,3
+9,Rosario C,ADA 1,UENR 1,UFRJ A,3,1,2,0
+9,Venezuela 1,Team 1436,UNC,UTech Ja. B,2,0,0,1
+9,BRAC 2,Unhas 1,Chittagong B,Cambridge FM,2,3,1,0
+9,SdDUFC 1,WCM-Q 2,UNRI 1,Premier 1,2,3,0,1
+9,Duke 1,SDS 1,CUDS A,Durham B,2,3,0,1
+9,Swing OT,QU 2,DAE2,IDS,2,3,0,1
+9,Monash 2,Tokyo A,Belgrade A,LSE C,3,1,2,0
+9,KCL A,PUCP GV,GCU,NTU 1,2,1,0,3
+9,STRATH 1,Phil A,TAU 2,Sydney D,2,3,0,1
+9,TEKNOKRAT,IDC 1,IITB 2,BUET B,0,3,1,2
+9,EDS 2,ASET,SIU,UWODS 2,1,3,0,2
+9,McGill A,Harvard A,Sydney A,Oxford C,2,3,0,1
+9,LSE A,ADMU 3,Bard A,Hart House A,2,0,3,1
+9,IIUM 1,Kyiv A,GUU B,Vellore A,1,3,0,2
+9,De La Salle 2,ADDU 1,Wits 1,MAD 1,1,0,2,3
+9,Melbourne 3,DUTY,W&amp;M 3,KNU 1,1,0,2,3
+9,BRAC 1,JGU1,Rosario B,IITB 1,1,2,3,0
+9,UENR 2,St Andrews B,KOREA C,UNTAD,0,1,2,3
+9,Koc A,SSMC,UVIC 1,FUV 1,2,3,0,1
+9,Aberdeen BF,ABSU GM,ITB 1,NUS D,0,3,2,1
+9,KC 2,SMU B,WCMQ 1,IIUM 3,2,0,1,3
+9,UPM 1,ATMA 1,Indonesia 2,SXUK,2,1,3,0
+9,ILNU B,UBAYA,Covenant 1,NU A,3,2,1,0
+9,MAD 4,UT MARA A,Korea B,SolBridge 2,1,2,0,3
+9,KNUST C,SEOUL 2,KNUST A,NTUEDS 1,1,0,2,3
+9,Cornell 3,Gadjah Mada 2,UWA 1,DTU,0,3,1,2
+9,UPT 1,McGill C,YNC A,DUDU 1,0,3,2,1
+9,TAU 3,ETH A,KNUST B,SXCM CM,0,1,3,2
+9,DLSU 1,Princeton C,Cornell 2,Oxford D,1,3,2,0
+9,IUB 1,Chittagong A,UNAL A,ZISU,3,2,0,1
+9,UWO S,ACG 1,UPLB B,BUET A,1,3,0,2
+9,PKU 3,USFQ A,UVM 1,FUTO A,1,3,2,0
+9,BDU 2,Harvard C,Haifa A,NUS B,2,3,0,1
+9,KEIO 1,UGM A,Phil B,NTU 3,3,0,2,1
+9,St Andrews A,Must 1,Yale 3,Phil C,0,2,3,1
+9,IIUM 2,Aberdeen DW,IIUM 4,VU1,1,3,0,2
+9,Chicago C,NLIU,Harvard D,SLCU 1,0,2,3,1
+9,LSE D,Hart House C,Ateneo 4,Sheffield A,1,0,3,2
+9,RUC 1,Mona,BUP 1,Strathmore A,1,3,0,2
+9,TEC CEM 1,IBA-DU 2,UAA1,Malaya 2,3,1,2,0
+9,Chicago A,Technion A,Cambridge A,Hart House B,2,0,3,1
+9,Coimbra 1,HKU 3,UT MARA B,KU 1,1,0,2,3
+9,Princeton A,Auckland A,GUU A,LUMS B,1,2,0,3
+9,Ayiwoli Awedaga Mahadi,SUFE 1,Chula 1,NUJS 1,0,1,2,3
+9,Rosario D,JUDO 1,"SMU(A), SINGAPORE",UFRN 1,3,0,0,2
+9,YUU2,JMU A,GUQ,UCL A,0,2,1,3
+9,Canada West - SFU Crew,UBC1,ANU 3,Sunway A,1,2,0,3
+9,MOUA 1,FEU A,Split B,ATMA 2,3,2,1,0
+9,HUJI C,McGill B,Chicago B,Monash 3,0,2,3,1
+9,Singidunum A,UTech Ja. 1,QU 1,UCEMA,2,1,3,0
+9,Oxford 1,Imperial 1,NUS A,Cambridge B,2,1,3,0
+9,De La Salle 3,UGM C,UCD LawSoc A,Zagreb C,0,1,2,3
+9,Korea D,YUU1,ILNU-A,STRATH 2,0,3,2,1
+9,ANU B,TCD HIST B,ADDU 2,QDU B,2,3,1,0
+9,Taylor’s 1,Zagreb B,HUJI B,Princeton B,3,0,1,2
+9,UPLB 1,DBC,Stanford 1,Otago A,2,1,3,0
+9,IITR 1,Imperial 2,JHU A,Harvard B,1,2,0,3

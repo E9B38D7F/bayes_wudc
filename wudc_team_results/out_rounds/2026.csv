@@ -1,0 +1,34 @@
+round_num,round_name,og,oo,cg,co,og_progress,oo_progress,cg_progress,co_progress
+10,Partial Double Octofinals,University of Waterloo Debate Society - Canada A,University of Auckland A,The University of New South Wales C,McGill Debating Union A,false,true,false,true
+10,Partial Double Octofinals,Princeton Debate Panel A,Peking University A,The University of New South Wales B,University of Sydney Union C,true,true,false,false
+10,Partial Double Octofinals,The University of New South Wales E,Debattierklub Wien B,The Cambridge Union Society A,Seoul National University Debate Association A,true,false,true,false
+10,Partial Double Octofinals,University of Western Ontario Debate Society A,University of Zagreb A,National and Kapodistrian University of Athens A,University of Cape Town A,true,false,true,false
+10,Partial Double Octofinals,University of Sydney Union D,Debate Society at Penn A,National University of Singapore D,Oxford Union Society B,false,false,true,true
+10,Partial Double Octofinals,"University of California, Los Angeles A",University of Sydney Union H,The Cambridge Union Society C,The University of Melbourne A,true,false,true,false
+10,Partial Double Octofinals,The Australian National University A,Columbia University B,Debattierklub Wien A,Oxford Union Society D,true,false,true,false
+10,Partial Double Octofinals,Oxford Union Society E,Harvard University A,Copenhagen Debating Society A,Columbia University A,true,false,true,false
+11,Octofinals,The Cambridge Union Society A,The University of New South Wales E,New Bulgarian University A,The Cambridge Union Society B,true,false,true,false
+11,Octofinals,University of Auckland A,McGill Debating Union A,Harvard University C,University of Sydney Union A,false,true,false,true
+11,Octofinals,University of Sydney Union B,Princeton Debate Panel A,Oxford Union Society A,Peking University A,true,true,false,false
+11,Octofinals,"Sofia University ""St. Kliment Ohridski"" A","University of California, Los Angeles A",Indira Gandhi National Open University B,The Cambridge Union Society C,true,false,false,true
+11,Octofinals,Oxford Union Society B,The University of New South Wales A,National University of Singapore D,Pontificia Universidad Católica del Peru (PUCP) C,true,true,false,false
+11,Octofinals,Oxford Union Society E,Copenhagen Debating Society A,Oxford Union Society C,National University of Singapore A,true,false,true,false
+11,Octofinals,National and Kapodistrian University of Athens A,University of Ljubljana - Slovenia A,University of Western Ontario Debate Society A,The University of Tokyo A,true,false,false,true
+11,Octofinals,National University of Singapore B,Stanford University A,The Australian National University A,Debattierklub Wien A,true,true,false,false
+12,Quarterfinals,"Sofia University ""St. Kliment Ohridski"" A",The Cambridge Union Society C,Princeton Debate Panel A,University of Sydney Union B,true,false,false,true
+12,Quarterfinals,National and Kapodistrian University of Athens A,The University of Tokyo A,National University of Singapore B,Stanford University A,true,false,false,true
+12,Quarterfinals,Oxford Union Society E,Oxford Union Society C,New Bulgarian University A,The Cambridge Union Society A,true,false,false,true
+12,Quarterfinals,McGill Debating Union A,University of Sydney Union A,The University of New South Wales A,Oxford Union Society B,true,true,false,false
+13,Semifinals,University of Sydney Union A,McGill Debating Union A,"Sofia University ""St. Kliment Ohridski"" A",University of Sydney Union B,true,false,true,false
+13,Semifinals,Stanford University A,The Cambridge Union Society A,Oxford Union Society E,National and Kapodistrian University of Athens A,true,true,false,false
+14,Grand Final,University of Sydney Union A,Stanford University A,"Sofia University ""St. Kliment Ohridski"" A",The Cambridge Union Society A,true,false,false,false
+15,ESL Quarterfinals,Indira Gandhi National Open University C,Ben Gurion University A,Veritas University A,Indira Gandhi National Open University A,false,true,false,true
+15,ESL Quarterfinals,National Open University of Nigeria A,University of Zagreb B,Leiden Debate A,Korea University Debate Club A,false,true,false,true
+15,ESL Quarterfinals,University of Malaya A,University of Zagreb C,University of Belgrade C,The University of Tokyo D,false,true,true,false
+15,ESL Quarterfinals,Erasmus Debating Society A,Amsterdamse Studenten Debat Vereniging Bonaparte A,University of Arts Belgrade A,Adam Mickiewicz University A,false,false,true,true
+16,ESL Semifinals,University of Zagreb B,Korea University Debate Club A,University of Belgrade C,University of Zagreb C,true,false,true,false
+16,ESL Semifinals,Indira Gandhi National Open University A,Adam Mickiewicz University A,Ben Gurion University A,University of Arts Belgrade A,true,true,false,false
+17,ESL Finals,Indira Gandhi National Open University A,University of Zagreb B,Adam Mickiewicz University A,University of Belgrade C,false,false,false,true
+18,EFL Semifinals,University of Tsukuba A,University of Belgrade A,University of Zagreb D,University of Belgrade D,true,true,false,false
+18,EFL Semifinals,University of Belgrade Z,Pontificia Universidad Católica del Peru (PUCP) B,Pontificia Universidad Católica del Peru (PUCP) A,University of Belgrade B,false,true,false,true
+19,EFL Finals,Pontificia Universidad Católica del Peru (PUCP) B,University of Belgrade A,University of Tsukuba A,University of Belgrade B,false,true,false,false

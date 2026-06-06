@@ -1,0 +1,786 @@
+round_num,og,oo,cg,co,og_points,oo_points,cg_points,co_points
+1,University of Durham B,University of Oxford B,President University A,Boom Box,2,3,1,0
+1,Duke University C,Amherst College A,University of La Verne B,University of Otago A,1,0,2,3
+1,R.V. College of Engineering B,Bates College C,Brandeis University A,Princeton University A,1,0,2,3
+1,University of Durham A,University of Montreal A,Amherst College B,Universitas Indonesia A,3,0,1,2
+1,Universiti Teknologi MARA B,University of Chicago B,Duke University B,Universidad a Distancia de Madrid A,3,1,0,2
+1,Macquarie University A,Open University Israel A,Cambridge University B,National University of Ireland Galway A,3,1,2,0
+1,University of Wollongong B,Universitas Padjadjaran A,Georgetown University Qatar B,London School of Economics A,1,2,0,3
+1,University of Alberta A,Weill Cornell Medical College Qatar B,New York University Abu Dhabi A,Institut Teknologi Bandung A,2,0,1,3
+1,Wheaton College A,Universitas Brawijaya A,Universiti Putra Malaysia A,University of Central Asia Khorog A,3,1,2,0
+1,Sekolah Tinggi Pariwisata Ambarrukmo A,Royal Institute of Colombo A,McGill University A,Akita International University A,0,2,3,1
+1,Yale University A,Yale University B,Universitas Kristen Petra A,Assumption University A,3,2,1,0
+1,University of St Andrew's A,University of Denver B,Candle,Boston University A,1,2,0,3
+1,University of Tokyo A,Swing 1,University of Pennsylvania A,Solbridge International School A,1,0,3,2
+1,Western Sydney University A,University of Cape Town A,Saxophone,Vellore Institute of Technology A,2,3,0,1
+1,North South University B,Astana University A,Middlebury College A,Seoul National University C,1,2,0,3
+1,Singapore Management University D,Otgontenger University A,Monash University Malaysia A,Indian Institute of Technology Bombay A,2,0,3,1
+1,Tufts University B,BRAC University B,Amsterdamse Studenten Debatvereniging Bonaparte A,National University of Science and Technology A,2,0,3,1
+1,Nanyang Technological University B,Harvard University D,Universitas Ahmad Dahlan A,Hart House B,1,2,0,3
+1,Sciences Po A,Briefcase,Streitkultur e.V. B,University of Ghana B,1,2,3,0
+1,Backpack,University of Melbourne B,Princeton University B,IPB University A,3,2,1,0
+1,Tel Aviv University A,Universidad del Rosario B,Hitotsubashi University A,Northeastern University Qinhuangdao A,2,1,3,0
+1,University of Zagreb A,University of British Columbia A,University of Alberta C,Kwame Nkrumah University of Science and Technology B,3,1,2,0
+1,Harvard University A,University of Helsinki A,Fordham University A,Sled,3,2,1,0
+1,Guitar,Universitas Gadjah Mada A,University of Macau B,City University of Hong Kong B,1,2,3,0
+1,North South University C,Clemson University C,University of Vermont B,Princeton University D,0,2,1,3
+1,Singapore Management University A,Wheaton College B,Kyushu University A,Lahore University of Management Sciences C,3,2,0,1
+1,National University of Singapore B,University of Technology Jamaica B,Universitas Indonesia B,Queen's University A,3,1,0,2
+1,Clemson University B,Afeka College of Engineering A,Brown University B,University of the Free State A,1,0,3,2
+1,University of Denver A,London School of Economics C,Cornell University B,Symbiosis Law School Pune A,0,3,1,2
+1,Columbia University A,College of William &amp; Mary A,University of York B,University of Central Asia Naryn A,1,2,3,0
+1,Bard College A,Hobart &amp; William Smith Colleges B,Glasgow University B,Colgate University C,2,1,3,0
+1,University of Rochester C,Seoul National University B,George Washington University A,Institute of Business Administration at Jahangirnagar University A,2,3,0,1
+1,Nagoya University A,University of Manchester A,Berlin Debating Union C,Bates College B,0,2,1,3
+1,Lahore University of Management Sciences A,Yale University D,Tel Aviv University B,University College London A,3,1,2,0
+1,Swarthmore College A,Tokai University B,University of Vermont A,Taylor's University B,3,0,1,2
+1,Columbia University B,University of the West Indies Mona A,Fulbright University Vietnam A,Ewha Women's University A,3,2,0,1
+1,Ton Duc Thang University A,University of Hong Kong A,Berlin Debating Union B,University of Auckland B,1,2,0,3
+1,International Christian University A,University of Technology Jamaica A,University of Sydney Union C,University of Oxford D,2,0,1,3
+1,Princeton University C,Northeastern University USA A,Vellore Institute of Technology B,University of Queensland A,2,1,0,3
+1,Stanford University B,Southern Illinois University A,University of Alberta D,International Islamic University Malaysia C,3,0,2,1
+1,Glasgow University A,BRAC University A,Lahore University of Management Sciences B,Presents Tree,3,2,1,0
+1,Cornell University A,University of Auckland A,Brandeis University B,University of Malaya B,2,3,0,1
+1,Islamic University of Technology B,Korea University B,Singapore Management University C,University of Vienna A,1,2,0,3
+1,University of Bristol A,City University of New York A,Brown University A,Nanjing University of Science and Technology A,3,1,2,0
+1,Diplomatic Academy of Vietnam B,University of Queensland B,University of Melbourne C,Universitas Gadjah Mada B,0,3,2,1
+1,University of Wollongong A,Atma Jaya Catholic University B,Universitas Terbuka A,University of Malaya A,3,1,0,2
+1,Seoul National University A,University of Sydney Union D,Clemson University A,Fordham University B,2,3,1,0
+1,Georgetown University Qatar A,University of Auckland C,University of Sydney Union E,Hobart &amp; William Smith Colleges A,0,3,2,1
+1,University of Belgrade B,Kyoto University A,Macquarie University B,McGill University D,2,0,3,1
+1,University of the Witwatersrand A,University of Technology Sydney A,Colgate University B,Harvard University C,0,1,3,2
+1,Nanyang Technological University A,Cambridge University C,National Research University Higher School of Economics Saint Petersburg A,Shanghai University of Finance and Economics A,2,3,0,1
+1,University of Colombo A,Harvard University B,Tokai University A,Yale University C,1,3,0,2
+1,Universitas Universal A,University of Western Ontario B,North South University A,Jagiellonian University A,0,1,3,2
+1,University of Rochester A,University of New South Wales A,Bina Nusantara A,Stanford University C,0,3,1,2
+1,University of Waterloo A,Universiti Teknologi MARA A,Singapore Management University B,Colgate University A,2,1,3,0
+1,Composite Team,Aalto University B,National University of Singapore A,University of the West Indies Mona B,1,2,3,0
+1,Diplomatic Academy of Vietnam A,Christ University A,University of Sheffield A,Laval University A,0,2,3,1
+1,Australian National University B,Symbiosis Law School Pune B,McGill University C,Dalhousie University A,3,2,1,0
+1,Swing 2,University of Ghana C,Hart House C,University of Waterloo B,1,2,3,0
+1,Universitas Diponegoro B,University of Chicago D,Moscow State Institute of International Relations A,De La Salle University B,0,2,3,1
+1,University of Melbourne A,University of Sydney Union A,University of Ottawa A,Swing 3,3,2,1,0
+1,Airlangga University A,University of Oxford C,Korea University A,University of La Verne A,1,2,3,0
+1,Vanderbilt University A,University of California Berkeley A,Qatar University A,Hamburger,3,2,0,1
+1,London School of Economics B,Hart House A,R.V. College of Engineering A,Blowing,3,2,1,0
+1,Australian National University A,University of Belgrade A,International Islamic University Malaysia B,McGill University B,1,3,0,2
+1,United States Air Force Academy A,University of Edinburgh A,Middlebury College B,Universidad Central de Venezuela A,1,3,2,0
+1,University of Vienna B,Victoria University of Wellington A,Universidad Pontificia Comillas A,Universidad Catolica Santa Maria La Antigua A,1,3,2,0
+1,Islamic University of Technology A,University of Cape Town B,University of Split A,University of Bristol B,3,2,1,0
+1,Yogyakarta State University A,Osaka University A,Stanford University D,Syiah Kuala University A,1,2,3,0
+1,Tel Aviv University C,Kobe University A,Trinity College Dublin Historical Society B,University College London B,2,1,3,0
+1,Stanford University E,Kyushu University B,University of Vienna C,Mahidol University International College A,3,2,1,0
+1,Australian National University C,University of California Berkeley B,University of Ljubljana A,Chinese University of Hong Kong A,2,0,3,1
+1,Queen's University B,Institute of Business Administration at Dhaka University A,Government Law College Mumbai A,Universitas Diponegoro A,2,3,1,0
+1,Trinity College Dublin Philosophical Society A,Trinity College Dublin Historical Society A,Keio University A,Monash University Australia B,2,0,1,3
+1,University of York A,University of Chicago C,Stanford University A,Carleton University A,1,2,3,0
+1,City University of Hong Kong A,Assumption University B,Swarthmore College B,University of Western Ontario A,1,0,3,2
+1,Cambridge University A,Monash University Australia A,Queen's University C,Jeans,3,1,0,2
+1,Trinity College Dublin Philosophical Society B,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,De La Salle University A,Hawaii Pacific University A,3,1,2,0
+1,Universidad del Rosario A,Bates College A,Yale University E,Stellenbosch University A,2,1,3,0
+1,Hole in One,Johns Hopkins University A,Solbridge International School B,Nazarbayev University A,0,3,2,1
+1,BINUS International University A,Taylor's University A,West Bengal National University of Juridicial Sciences A,Universitas Indonesia C,1,2,3,0
+1,Nagoya University B,Tufts University A,Atma Jaya Catholic University A,Duke University A,0,3,1,2
+1,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology A,International Islamic University Malaysia A,Aalto University A,Berlin Debating Union A,1,2,0,3
+1,Solbridge International School C,University of Alberta B,Chulalongkorn University A,University of Sydney Union F,1,2,0,3
+1,Northwest University A,Tribhuvan University A,University of Rochester B,Vassar University A,3,0,2,1
+1,University College Dublin Literature &amp; Historical Society A,Weill Cornell Medical College Qatar A,Institute of Business Administration at Dhaka University B,Curling,2,0,3,1
+1,Kwame Nkrumah University of Science and Technology A,University of Chicago A,University of Sydney Union B,Streitkultur e.V. A,0,1,3,2
+1,Hushed,University of Ghana A,Universitas Surabaya A,Ateneo de Manila University A,0,1,2,3
+2,Fulbright University Vietnam A,Qatar University A,Trinity College Dublin Historical Society A,Tokai University A,2,1,3,0
+2,Universitas Gadjah Mada B,University of York A,International Islamic University Malaysia C,Bates College A,1,2,0,3
+2,Streitkultur e.V. B,Monash University Malaysia A,Princeton University A,Lahore University of Management Sciences A,2,1,3,0
+2,Colgate University C,Universitas Diponegoro B,Tokai University B,Swing 4,2,3,0,1
+2,Wheaton College B,Solbridge International School B,University of Alberta A,Astana University A,2,0,3,1
+2,University of Vienna C,Lahore University of Management Sciences B,University of Vienna B,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,0,2,3,1
+2,University of Queensland A,Hart House B,Columbia University B,University of New South Wales A,1,3,2,0
+2,University of Otago A,Colgate University B,Seoul National University C,University of Sydney Union D,3,2,0,1
+2,Universitas Indonesia A,Singapore Management University D,Tel Aviv University C,Universitas Surabaya A,2,1,3,0
+2,Universidad Catolica Santa Maria La Antigua A,Presents Tree,Tribhuvan University A,Berlin Debating Union B,3,1,2,0
+2,University of Ghana C,University of Durham B,University of Oxford C,Christ University A,0,1,3,2
+2,Northeastern University Qinhuangdao A,City University of Hong Kong B,Universitas Indonesia C,Georgetown University Qatar B,1,0,3,2
+2,Universitas Kristen Petra A,Clemson University B,Ton Duc Thang University A,University of Western Ontario B,1,2,0,3
+2,Harvard University C,Jeans,University of Rochester C,Hart House A,2,1,0,3
+2,Institute of Business Administration at Jahangirnagar University A,Vassar University A,University of Chicago B,Islamic University of Technology B,1,2,3,0
+2,Stanford University D,North South University A,Wheaton College A,University of Wollongong A,3,2,0,1
+2,University of California Berkeley B,National University of Ireland Galway A,University of the Witwatersrand A,Georgetown University Qatar A,3,1,0,2
+2,Hitotsubashi University A,Institute of Business Administration at Dhaka University B,University of Oxford B,Harvard University B,0,3,2,1
+2,Blowing,Hole in One,Kwame Nkrumah University of Science and Technology A,Universitas Universal A,2,3,1,0
+2,Trinity College Dublin Historical Society B,Ateneo de Manila University A,University of Oxford D,University of Zagreb A,0,2,1,3
+2,University of Belgrade A,Institut Teknologi Bandung A,Glasgow University A,Victoria University of Wellington A,1,0,2,3
+2,Monash University Australia B,Singapore Management University B,Macquarie University A,Institute of Business Administration at Dhaka University A,0,2,3,1
+2,University of Alberta D,University of Melbourne C,Yale University B,Kyushu University B,0,2,3,1
+2,Weill Cornell Medical College Qatar A,Dalhousie University A,University College London A,Assumption University B,1,3,2,0
+2,McGill University D,Atma Jaya Catholic University A,Yale University D,Berlin Debating Union C,0,3,2,1
+2,Brandeis University A,University of Rochester B,University of Sydney Union A,University of Manchester A,1,0,3,2
+2,Universiti Putra Malaysia A,Cornell University A,Trinity College Dublin Philosophical Society A,Western Sydney University A,0,2,3,1
+2,Open University Israel A,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology A,University of Wollongong B,University of Sydney Union C,2,1,0,3
+2,De La Salle University B,Composite Team,Yogyakarta State University A,University of Technology Sydney A,2,1,0,3
+2,Assumption University A,Fordham University B,Colgate University A,University of Denver A,0,2,1,3
+2,Singapore Management University C,International Islamic University Malaysia B,Afeka College of Engineering A,University of Montreal A,1,2,0,3
+2,University of La Verne B,Streitkultur e.V. A,Universitas Gadjah Mada A,University of Belgrade B,0,2,3,1
+2,Swing 3,North South University C,University of Central Asia Naryn A,Brandeis University B,0,3,2,1
+2,Middlebury College A,Kyushu University A,University of Technology Jamaica A,Aalto University A,2,1,3,0
+2,Lahore University of Management Sciences C,United States Air Force Academy A,BINUS International University A,Keio University A,2,0,1,3
+2,University of Auckland A,University of Macau B,Boston University A,Australian National University B,3,1,0,2
+2,Osaka University A,University of the Free State A,Duke University A,Universidad Pontificia Comillas A,2,1,3,0
+2,University of Ghana B,Diplomatic Academy of Vietnam B,IPB University A,Nagoya University B,2,0,3,1
+2,Universidad Central de Venezuela A,Hushed,University of the West Indies Mona B,Queen's University C,1,0,2,3
+2,University of La Verne A,Candle,Diplomatic Academy of Vietnam A,Nagoya University A,0,1,3,2
+2,President University A,Fordham University A,City University of New York A,Guitar,2,0,1,3
+2,University of Bristol B,Boom Box,Southern Illinois University A,Bates College C,1,3,0,2
+2,Stellenbosch University A,Sled,Swing 1,Vellore Institute of Technology B,2,1,0,3
+2,Stanford University C,Queen's University B,Briefcase,University of Cape Town B,3,1,0,2
+2,College of William &amp; Mary A,University College Dublin Literature &amp; Historical Society A,University of the West Indies Mona A,Universidad del Rosario A,0,3,1,2
+2,Universiti Teknologi MARA A,University of Ottawa A,Duke University C,Princeton University B,2,0,1,3
+2,National University of Singapore A,Swarthmore College B,Yale University A,University of Auckland C,1,0,3,2
+2,Bina Nusantara A,University of Tokyo A,Nanyang Technological University B,Australian National University A,1,2,0,3
+2,University of Hong Kong A,Jagiellonian University A,McGill University B,Seoul National University A,3,1,2,0
+2,Northeastern University USA A,University of Vermont A,University of Chicago A,Sciences Po A,1,2,3,0
+2,Middlebury College B,Yale University C,University of Helsinki A,Princeton University C,0,1,2,3
+2,University of Malaya B,University of Vermont B,University of Technology Jamaica B,Cornell University B,2,1,0,3
+2,Brown University A,Solbridge International School A,International Islamic University Malaysia A,Harvard University D,1,2,0,3
+2,London School of Economics A,Amsterdamse Studenten Debatvereniging Bonaparte A,Swarthmore College A,University of Edinburgh A,3,0,1,2
+2,University of Vienna A,Islamic University of Technology A,University of Melbourne A,London School of Economics B,2,0,3,1
+2,University of Chicago C,De La Salle University A,University of Western Ontario A,University of Alberta B,0,2,1,3
+2,University of Ghana A,Shanghai University of Finance and Economics A,Universitas Brawijaya A,North South University B,1,2,0,3
+2,National Research University Higher School of Economics Saint Petersburg A,Saxophone,Sekolah Tinggi Pariwisata Ambarrukmo A,Kyoto University A,3,0,1,2
+2,Seoul National University B,Brown University B,Trinity College Dublin Philosophical Society B,Macquarie University B,1,2,0,3
+2,Ewha Women's University A,Chinese University of Hong Kong A,Hobart &amp; William Smith Colleges A,Monash University Australia A,0,1,3,2
+2,Vellore Institute of Technology A,Laval University A,Hamburger,Government Law College Mumbai A,1,2,0,3
+2,Korea University A,Bates College B,University of Durham A,Cambridge University C,2,1,3,0
+2,Nanjing University of Science and Technology A,University of Central Asia Khorog A,Syiah Kuala University A,Universitas Ahmad Dahlan A,2,0,1,3
+2,Aalto University B,Queen's University A,University of Malaya A,Symbiosis Law School Pune B,2,3,0,1
+2,Tufts University A,Yale University E,University of Cape Town A,Stanford University A,3,2,1,0
+2,R.V. College of Engineering A,University of Split A,National University of Science and Technology A,Clemson University A,1,0,2,3
+2,Universidad del Rosario B,University of St Andrew's A,Columbia University A,R.V. College of Engineering B,2,0,1,3
+2,Hart House C,Singapore Management University A,Harvard University A,London School of Economics C,2,1,3,0
+2,Akita International University A,City University of Hong Kong A,Indian Institute of Technology Bombay A,Kobe University A,2,0,3,1
+2,University of Auckland B,Northwest University A,University of Sydney Union F,Cambridge University A,0,1,2,3
+2,Johns Hopkins University A,Berlin Debating Union A,Stanford University B,Stanford University E,2,1,3,0
+2,Symbiosis Law School Pune A,University of Alberta C,University of Denver B,University of Melbourne B,1,2,0,3
+2,Korea University B,Australian National University C,BRAC University A,Nanyang Technological University A,0,3,1,2
+2,Universitas Padjadjaran A,Tufts University B,Universidad a Distancia de Madrid A,Clemson University C,0,1,3,2
+2,McGill University A,University of Sheffield A,University of Bristol A,Glasgow University B,2,1,3,0
+2,Universitas Diponegoro A,Universitas Indonesia B,University of Rochester A,Duke University B,0,3,1,2
+2,Moscow State Institute of International Relations A,University of Ljubljana A,Princeton University D,National University of Singapore B,0,2,3,1
+2,Nazarbayev University A,University of Colombo A,Hobart &amp; William Smith Colleges B,New York University Abu Dhabi A,0,1,2,3
+2,Hawaii Pacific University A,Chulalongkorn University A,Weill Cornell Medical College Qatar B,Amherst College A,2,3,0,1
+2,Taylor's University B,University of Sydney Union E,Royal Institute of Colombo A,Cambridge University B,1,3,0,2
+2,University of Queensland B,University of Pennsylvania A,Vanderbilt University A,West Bengal National University of Juridicial Sciences A,2,3,0,1
+2,University of Waterloo B,Carleton University A,Mahidol University International College A,Universitas Terbuka A,2,3,1,0
+2,Atma Jaya Catholic University B,Solbridge International School C,Swing 2,Amherst College B,1,2,0,3
+2,University of Chicago D,University of Waterloo A,Taylor's University A,Tel Aviv University B,2,0,1,3
+2,George Washington University A,University College London B,Kwame Nkrumah University of Science and Technology B,BRAC University B,1,0,2,3
+2,University of California Berkeley A,Tel Aviv University A,International Christian University A,Bard College A,0,1,3,2
+2,Curling,Airlangga University A,University of British Columbia A,McGill University C,0,1,2,3
+2,University of Sydney Union B,Universiti Teknologi MARA B,Backpack,University of York B,2,0,3,1
+3,McGill University B,National University of Singapore B,Harvard University B,Singapore Management University A,1,0,3,2
+3,Assumption University B,Aalto University A,City University of Hong Kong B,Hushed,1,2,3,0
+3,International Islamic University Malaysia C,Nagoya University B,Sled,George Washington University A,2,1,0,3
+3,Boom Box,Lahore University of Management Sciences C,Carleton University A,Universitas Indonesia B,3,1,2,0
+3,Bates College C,Georgetown University Qatar B,Colgate University C,University of Rochester B,3,1,2,0
+3,Universitas Terbuka A,University of La Verne A,University of Central Asia Khorog A,Saxophone,2,3,0,1
+3,Trinity College Dublin Historical Society A,Western Sydney University A,University of Montreal A,Lahore University of Management Sciences B,3,0,1,2
+3,Bates College B,Hobart &amp; William Smith Colleges A,Christ University A,Osaka University A,2,1,3,0
+3,Solbridge International School B,University of Alberta D,University of Waterloo B,Fulbright University Vietnam A,2,3,0,1
+3,Universitas Brawijaya A,Sciences Po A,Presents Tree,University of St Andrew's A,1,3,0,2
+3,University of New South Wales A,University of Western Ontario A,Stanford University E,Brown University A,2,1,3,0
+3,Institut Teknologi Bandung A,De La Salle University B,University of Belgrade B,Open University Israel A,1,3,2,0
+3,Glasgow University B,National University of Science and Technology A,Dalhousie University A,Chulalongkorn University A,3,1,2,0
+3,University of Technology Jamaica A,Queen's University C,University of California Berkeley B,Clemson University B,0,1,3,2
+3,University of Denver B,Georgetown University Qatar A,University of Chicago C,Korea University B,1,0,2,3
+3,International Islamic University Malaysia B,Universidad Pontificia Comillas A,Kyoto University A,Bina Nusantara A,3,2,0,1
+3,Duke University A,Trinity College Dublin Philosophical Society A,Harvard University D,Universitas Gadjah Mada A,3,2,1,0
+3,BRAC University B,Vanderbilt University A,Hole in One,University of York A,1,2,0,3
+3,Yale University D,National Research University Higher School of Economics Saint Petersburg A,London School of Economics C,Diplomatic Academy of Vietnam A,3,1,2,0
+3,BRAC University A,University of Auckland B,Universiti Teknologi MARA A,Universiti Teknologi MARA B,1,3,0,2
+3,Brandeis University B,Singapore Management University C,Weill Cornell Medical College Qatar A,University of Vienna C,2,1,0,3
+3,Berlin Debating Union B,Universitas Universal A,Assumption University A,Otgontenger University A,3,1,2,0
+3,University of Cape Town A,Princeton University B,University of Cape Town B,University of Alberta C,3,2,1,0
+3,Swarthmore College B,Universidad Catolica Santa Maria La Antigua A,Jeans,University of Tokyo A,3,2,0,1
+3,Amherst College B,Guitar,Nanyang Technological University A,University of Chicago D,2,3,0,1
+3,University of Melbourne C,Cambridge University B,University of Manchester A,National University of Singapore A,0,3,1,2
+3,University of Western Ontario B,Australian National University A,Cornell University A,University of Belgrade A,1,3,0,2
+3,West Bengal National University of Juridicial Sciences A,University of Oxford D,Clemson University C,Monash University Malaysia A,1,2,3,0
+3,Briefcase,BINUS International University A,University of Ghana C,City University of New York A,1,2,3,0
+3,Universitas Surabaya A,R.V. College of Engineering A,Vellore Institute of Technology A,Middlebury College A,1,2,3,0
+3,University of Macau B,Government Law College Mumbai A,London School of Economics B,University of Vienna B,1,0,2,3
+3,Bates College A,McGill University C,Bard College A,Swarthmore College A,1,0,3,2
+3,Amherst College A,Universidad Central de Venezuela A,Ewha Women's University A,Nanyang Technological University B,3,0,1,2
+3,Shanghai University of Finance and Economics A,Stanford University A,Solbridge International School C,Wheaton College A,1,3,2,0
+3,Duke University B,University of the West Indies Mona B,Institute of Business Administration at Jahangirnagar University A,College of William &amp; Mary A,3,0,1,2
+3,Macquarie University B,University of Otago A,Hart House A,University of Durham A,3,1,0,2
+3,Seoul National University C,Taylor's University B,Monash University Australia A,Queen's University B,1,3,2,0
+3,Brown University B,Columbia University B,Australian National University C,McGill University A,1,3,0,2
+3,Princeton University D,Stanford University D,Cambridge University A,Harvard University A,1,0,2,3
+3,University of York B,Universitas Indonesia A,Harvard University C,University of Sheffield A,1,2,3,0
+3,Atma Jaya Catholic University A,New York University Abu Dhabi A,Institute of Business Administration at Dhaka University A,Seoul National University B,2,1,3,0
+3,Fordham University A,Colgate University A,Curling,City University of Hong Kong A,3,2,0,1
+3,Clemson University A,University of Queensland A,North South University B,Aalto University B,0,3,2,1
+3,De La Salle University A,Cornell University B,Northwest University A,University of Chicago A,3,1,2,0
+3,Berlin Debating Union C,Universitas Kristen Petra A,Northeastern University USA A,Atma Jaya Catholic University B,3,1,2,0
+3,University of Central Asia Naryn A,University of Malaya A,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology A,Kwame Nkrumah University of Science and Technology A,0,3,2,1
+3,Chinese University of Hong Kong A,Syiah Kuala University A,Universitas Gadjah Mada B,University of Ghana A,3,0,1,2
+3,Cambridge University C,Boston University A,Universitas Diponegoro B,Hitotsubashi University A,3,2,1,0
+3,Kobe University A,Nagoya University A,Fordham University B,Middlebury College B,3,2,1,0
+3,Candle,Nazarbayev University A,Northeastern University Qinhuangdao A,Qatar University A,0,3,1,2
+3,University of Sydney Union A,University of Melbourne A,Hart House B,University of Bristol A,1,3,2,0
+3,University of Technology Sydney A,Korea University A,Princeton University C,Yale University E,0,3,2,1
+3,University of the West Indies Mona A,Akita International University A,Astana University A,University of British Columbia A,1,3,0,2
+3,University College London A,Seoul National University A,University of Colombo A,Universitas Padjadjaran A,1,3,2,0
+3,University of Oxford B,Universidad a Distancia de Madrid A,University of Alberta B,Hart House C,3,2,1,0
+3,Southern Illinois University A,Yogyakarta State University A,McGill University D,University of Wollongong B,0,1,3,2
+3,Institute of Business Administration at Dhaka University B,Yale University A,Victoria University of Wellington A,Backpack,2,1,0,3
+3,Indian Institute of Technology Bombay A,Keio University A,Universidad del Rosario A,Wheaton College B,2,1,3,0
+3,Princeton University A,Macquarie University A,Tufts University A,Stanford University B,3,2,0,1
+3,University of Sydney Union E,Stanford University C,University of Sydney Union D,North South University A,3,1,2,0
+3,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,University of La Verne B,Nanjing University of Science and Technology A,University of California Berkeley A,3,2,0,1
+3,Streitkultur e.V. A,University of Sydney Union C,Solbridge International School A,University of Helsinki A,0,3,2,1
+3,International Islamic University Malaysia A,University of Ghana B,Blowing,Tribhuvan University A,2,0,1,3
+3,Singapore Management University B,Tel Aviv University B,University of Vienna A,Yale University B,0,1,3,2
+3,Kyushu University A,Ton Duc Thang University A,United States Air Force Academy A,University of Rochester A,1,0,2,3
+3,University of Split A,University of Bristol B,National University of Ireland Galway A,Sekolah Tinggi Pariwisata Ambarrukmo A,1,2,3,0
+3,Universitas Indonesia C,University of Malaya B,Symbiosis Law School Pune B,University of Durham B,1,2,3,0
+3,Berlin Debating Union A,R.V. College of Engineering B,University of Wollongong A,University of Chicago B,3,2,0,1
+3,University of Vermont B,University of Rochester C,University of Waterloo A,Universiti Putra Malaysia A,2,1,3,0
+3,Ateneo de Manila University A,Streitkultur e.V. B,Queen's University A,University College Dublin Literature &amp; Historical Society A,3,0,2,1
+3,Vassar University A,President University A,North South University C,Tel Aviv University A,2,0,3,1
+3,Kwame Nkrumah University of Science and Technology B,Hawaii Pacific University A,Airlangga University A,Duke University C,3,0,1,2
+3,University of Melbourne B,International Christian University A,University of Auckland C,University of Hong Kong A,2,0,1,3
+3,Universitas Ahmad Dahlan A,Trinity College Dublin Historical Society B,Laval University A,University of Vermont A,0,3,2,1
+3,University of Pennsylvania A,University of Zagreb A,London School of Economics A,University of Auckland A,0,1,3,2
+3,Kyushu University B,Lahore University of Management Sciences A,Jagiellonian University A,Singapore Management University D,1,3,2,0
+3,University of Ljubljana A,Glasgow University A,University of Edinburgh A,University of Sydney Union B,1,2,0,3
+3,Weill Cornell Medical College Qatar B,Universitas Diponegoro A,University College London B,Tokai University B,1,3,2,0
+3,Vellore Institute of Technology B,Trinity College Dublin Philosophical Society B,Symbiosis Law School Pune A,Amsterdamse Studenten Debatvereniging Bonaparte A,0,1,2,3
+3,University of Oxford C,University of Alberta A,Johns Hopkins University A,Tel Aviv University C,3,1,2,0
+3,Tokai University A,University of the Witwatersrand A,Diplomatic Academy of Vietnam B,Afeka College of Engineering A,0,3,1,2
+3,Hamburger,Mahidol University International College A,Islamic University of Technology B,University of Technology Jamaica B,2,0,1,3
+3,Colgate University B,University of Sydney Union F,Australian National University B,University of Queensland B,0,3,2,1
+3,Royal Institute of Colombo A,Stellenbosch University A,Composite Team,Columbia University A,2,1,3,0
+3,Taylor's University A,Moscow State Institute of International Relations A,University of the Free State A,Hobart &amp; William Smith Colleges B,2,1,3,0
+3,IPB University A,University of Denver A,Universidad del Rosario B,Tufts University B,1,3,2,0
+3,Yale University C,Monash University Australia B,Islamic University of Technology A,Brandeis University A,3,2,1,0
+4,Institute of Business Administration at Dhaka University A,Princeton University D,University of Melbourne B,University of Cape Town A,3,2,1,0
+4,McGill University C,Streitkultur e.V. A,Sciences Po A,University of Colombo A,3,1,2,0
+4,Keio University A,McGill University B,University of Chicago D,Singapore Management University B,0,3,1,2
+4,Queen's University C,Clemson University A,University of Ghana A,Universitas Diponegoro B,2,3,0,1
+4,Mahidol University International College A,Sekolah Tinggi Pariwisata Ambarrukmo A,Weill Cornell Medical College Qatar A,Weill Cornell Medical College Qatar B,0,1,2,3
+4,Harvard University B,Duke University A,University of Hong Kong A,University of Oxford B,2,0,1,3
+4,Hobart &amp; William Smith Colleges B,Wheaton College A,University of California Berkeley A,United States Air Force Academy A,1,2,3,0
+4,Amsterdamse Studenten Debatvereniging Bonaparte A,Indian Institute of Technology Bombay A,R.V. College of Engineering B,University of Alberta A,1,2,0,3
+4,Sled,Presents Tree,Universitas Universal A,Ton Duc Thang University A,1,3,2,0
+4,City University of New York A,Universitas Terbuka A,City University of Hong Kong A,Kyushu University A,2,1,3,0
+4,Macquarie University A,University of Durham A,University of Sydney Union E,University of Oxford C,2,1,0,3
+4,Hart House A,Tel Aviv University C,Aalto University B,Composite Team,2,3,0,1
+4,Yale University E,London School of Economics B,University College Dublin Literature &amp; Historical Society A,Brown University B,1,2,3,0
+4,University of Helsinki A,Amherst College B,Yale University C,Stanford University D,3,0,2,1
+4,Boston University A,University of York B,Monash University Australia B,Colgate University B,2,0,3,1
+4,Qatar University A,Hitotsubashi University A,Singapore Management University D,University of Denver B,1,0,3,2
+4,Tel Aviv University B,Solbridge International School A,Universitas Indonesia A,University of California Berkeley B,3,1,2,0
+4,Jeans,Diplomatic Academy of Vietnam A,Queen's University B,Universitas Kristen Petra A,0,1,3,2
+4,University of Oxford D,North South University B,University of Belgrade A,Swarthmore College B,1,2,3,0
+4,Afeka College of Engineering A,Columbia University A,Atma Jaya Catholic University B,Diplomatic Academy of Vietnam B,2,3,0,1
+4,Universidad Pontificia Comillas A,University of Vienna C,Kyushu University B,University of La Verne B,2,1,3,0
+4,Universitas Gadjah Mada A,Berlin Debating Union C,Kobe University A,University of Ghana C,1,3,0,2
+4,Queen's University A,Stanford University B,Stanford University C,Glasgow University A,1,3,0,2
+4,Chulalongkorn University A,Brandeis University B,Western Sydney University A,Briefcase,3,1,2,0
+4,Islamic University of Technology B,Nanjing University of Science and Technology A,Hawaii Pacific University A,Yogyakarta State University A,3,2,1,0
+4,University of the Free State A,Swarthmore College A,Taylor's University B,University of Sydney Union A,0,1,2,3
+4,University of Technology Jamaica B,Brandeis University A,BRAC University B,National Research University Higher School of Economics Saint Petersburg A,0,3,1,2
+4,Hamburger,Blowing,Tufts University B,President University A,2,3,1,0
+4,University of Sheffield A,Solbridge International School B,Shanghai University of Finance and Economics A,University of Vermont B,0,2,1,3
+4,University of Sydney Union F,University of Vienna A,Cambridge University A,Columbia University B,1,2,3,0
+4,University of the West Indies Mona B,Assumption University A,Northeastern University Qinhuangdao A,Singapore Management University C,3,0,2,1
+4,New York University Abu Dhabi A,University of New South Wales A,Seoul National University A,University of Waterloo A,2,3,1,0
+4,Universitas Indonesia B,Berlin Debating Union B,University of La Verne A,Brown University A,3,0,2,1
+4,University of Sydney Union D,Stanford University E,University of Queensland B,Northwest University A,3,2,1,0
+4,Hart House B,University of Sydney Union B,Ateneo de Manila University A,Korea University A,2,3,0,1
+4,Cambridge University B,McGill University A,University of Otago A,Princeton University C,1,2,3,0
+4,Jagiellonian University A,National University of Singapore A,University of York A,Tufts University A,1,3,0,2
+4,City University of Hong Kong B,Middlebury College A,University of St Andrew's A,Airlangga University A,0,2,3,1
+4,National University of Science and Technology A,Moscow State Institute of International Relations A,Seoul National University B,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology A,1,3,2,0
+4,Government Law College Mumbai A,Universitas Ahmad Dahlan A,Amherst College A,University of Melbourne C,2,1,0,3
+4,Georgetown University Qatar B,Universitas Gadjah Mada B,University of Durham B,University of Technology Jamaica A,2,0,3,1
+4,Lahore University of Management Sciences C,Universitas Indonesia C,College of William &amp; Mary A,Islamic University of Technology A,1,0,3,2
+4,University of Alberta C,George Washington University A,Wheaton College B,Northeastern University USA A,3,2,0,1
+4,Syiah Kuala University A,Curling,Universidad Central de Venezuela A,Candle,1,3,0,2
+4,Symbiosis Law School Pune B,University of Auckland B,University of Denver A,University of Ljubljana A,2,3,0,1
+4,Carleton University A,Duke University B,Bates College A,International Islamic University Malaysia B,1,2,0,3
+4,Fordham University B,Institute of Business Administration at Jahangirnagar University A,Stellenbosch University A,Fulbright University Vietnam A,3,1,2,0
+4,Backpack,Macquarie University B,University of Auckland A,Institute of Business Administration at Dhaka University B,3,2,0,1
+4,University of Auckland C,Harvard University D,Boom Box,North South University C,2,3,1,0
+4,University of Alberta B,Glasgow University B,Singapore Management University A,University of Pennsylvania A,0,2,1,3
+4,University College London A,Universitas Surabaya A,University of Bristol B,University of Rochester C,2,1,3,0
+4,Tribhuvan University A,London School of Economics C,Clemson University B,Australian National University C,2,3,1,0
+4,Monash University Australia A,University of Belgrade B,Vassar University A,Solbridge International School C,3,2,0,1
+4,Bina Nusantara A,Nanyang Technological University B,Universitas Diponegoro A,Hole in One,1,3,2,0
+4,North South University A,University of Edinburgh A,Bates College C,University of Manchester A,0,3,1,2
+4,Christ University A,University of Vienna B,University of Zagreb A,Trinity College Dublin Historical Society A,3,0,2,1
+4,University of Western Ontario A,University of Wollongong A,Institut Teknologi Bandung A,BRAC University A,2,3,1,0
+4,Hobart &amp; William Smith Colleges A,Kwame Nkrumah University of Science and Technology B,Universiti Teknologi MARA B,Taylor's University A,1,2,0,3
+4,University of Central Asia Khorog A,Tokai University B,Hushed,Otgontenger University A,3,1,2,0
+4,Victoria University of Wellington A,Lahore University of Management Sciences A,De La Salle University B,Yale University D,3,1,0,2
+4,Kyoto University A,Universiti Putra Malaysia A,University of Ghana B,University of Central Asia Naryn A,3,2,1,0
+4,University of British Columbia A,Vellore Institute of Technology A,Korea University B,Universidad del Rosario B,3,2,1,0
+4,Harvard University A,Princeton University A,London School of Economics A,University of Melbourne A,2,1,3,0
+4,University of Chicago C,Seoul National University C,National University of Singapore B,Trinity College Dublin Philosophical Society B,3,0,1,2
+4,University of the West Indies Mona A,Nanyang Technological University A,University of Tokyo A,BINUS International University A,3,1,2,0
+4,University of Rochester B,Ewha Women's University A,Universitas Padjadjaran A,Middlebury College B,2,3,0,1
+4,University of Chicago A,Colgate University C,Nazarbayev University A,Royal Institute of Colombo A,3,2,0,1
+4,Clemson University C,Universidad del Rosario A,Australian National University A,De La Salle University A,1,2,0,3
+4,Monash University Malaysia A,IPB University A,Osaka University A,R.V. College of Engineering A,3,2,0,1
+4,Stanford University A,Akita International University A,Bates College B,Atma Jaya Catholic University A,3,2,1,0
+4,Universidad a Distancia de Madrid A,Australian National University B,Guitar,Yale University A,1,3,0,2
+4,Yale University B,Bard College A,University of Queensland A,Trinity College Dublin Philosophical Society A,0,2,3,1
+4,University of Vermont A,McGill University D,Tel Aviv University A,Cornell University A,2,1,0,3
+4,Colgate University A,International Islamic University Malaysia C,Open University Israel A,Universiti Teknologi MARA A,1,0,2,3
+4,University of Sydney Union C,Harvard University C,Berlin Debating Union A,Johns Hopkins University A,3,0,2,1
+4,University College London B,University of Waterloo B,Nagoya University B,Universitas Brawijaya A,2,1,0,3
+4,Saxophone,Tokai University A,Assumption University B,Southern Illinois University A,2,1,0,3
+4,University of Chicago B,Cornell University B,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,Streitkultur e.V. B,3,2,1,0
+4,University of Cape Town B,Lahore University of Management Sciences B,University of Malaya B,University of Alberta D,2,3,1,0
+4,Laval University A,West Bengal National University of Juridicial Sciences A,Chinese University of Hong Kong A,Vanderbilt University A,2,1,3,0
+4,Dalhousie University A,Symbiosis Law School Pune A,University of Western Ontario B,University of Macau B,0,3,1,2
+4,University of Malaya A,Hart House C,Universidad Catolica Santa Maria La Antigua A,International Christian University A,2,3,0,1
+4,Aalto University A,Kwame Nkrumah University of Science and Technology A,Georgetown University Qatar A,University of Split A,0,3,1,2
+4,Princeton University B,University of Bristol A,Cambridge University C,Trinity College Dublin Historical Society B,1,3,0,2
+4,Astana University A,Vellore Institute of Technology B,University of Wollongong B,University of the Witwatersrand A,0,1,2,3
+4,National University of Ireland Galway A,University of Rochester A,Nagoya University A,International Islamic University Malaysia A,1,3,0,2
+4,University of Montreal A,Duke University C,University of Technology Sydney A,Fordham University A,1,2,3,0
+5,Christ University A,University of Vienna A,Australian National University B,Stanford University B,1,2,0,3
+5,Vellore Institute of Technology B,City University of New York A,Seoul National University C,University of Technology Jamaica B,1,2,3,0
+5,University of Waterloo B,Northeastern University Qinhuangdao A,University of Ghana A,University of Rochester B,2,0,3,1
+5,President University A,Universitas Universal A,University of Central Asia Khorog A,Weill Cornell Medical College Qatar A,3,2,0,1
+5,Macquarie University B,Cambridge University A,University of Oxford B,University of Oxford C,0,3,2,1
+5,Tokai University B,Yogyakarta State University A,Universitas Padjadjaran A,Hushed,0,2,3,1
+5,Aalto University A,Ton Duc Thang University A,Sekolah Tinggi Pariwisata Ambarrukmo A,Assumption University A,0,1,2,3
+5,Hart House B,University of Otago A,University of Queensland A,Macquarie University A,1,3,0,2
+5,Universidad del Rosario A,University of Pennsylvania A,University College Dublin Literature &amp; Historical Society A,Yale University A,2,1,0,3
+5,Presents Tree,Osaka University A,Curling,BRAC University A,1,2,0,3
+5,University College London B,Bina Nusantara A,Hobart &amp; William Smith Colleges B,Nazarbayev University A,1,2,3,0
+5,Southern Illinois University A,Fulbright University Vietnam A,Universitas Terbuka A,Hawaii Pacific University A,1,2,0,3
+5,City University of Hong Kong B,Hitotsubashi University A,Saxophone,International Islamic University Malaysia C,2,0,1,3
+5,Briefcase,Astana University A,Universitas Gadjah Mada B,Georgetown University Qatar A,0,2,3,1
+5,Universiti Putra Malaysia A,Qatar University A,Wheaton College B,Tel Aviv University A,0,1,2,3
+5,United States Air Force Academy A,Jeans,Hole in One,University of Ghana B,1,2,0,3
+5,Berlin Debating Union B,Middlebury College B,University of Rochester C,Candle,0,2,3,1
+5,Harvard University D,University of Sydney Union F,Korea University A,Bard College A,3,2,0,1
+5,National University of Singapore A,Princeton University D,University of Hong Kong A,University of Belgrade A,1,2,0,3
+5,Otgontenger University A,Mahidol University International College A,Tokai University A,Universidad Central de Venezuela A,0,2,1,3
+5,Harvard University B,University of Sydney Union D,University of Auckland B,University of Bristol A,0,2,1,3
+5,Fordham University A,Weill Cornell Medical College Qatar B,University of Split A,Colgate University A,1,0,2,3
+5,Brandeis University B,Nanjing University of Science and Technology A,University of Sheffield A,Nagoya University A,3,0,2,1
+5,Syiah Kuala University A,University of Central Asia Naryn A,Atma Jaya Catholic University B,Nagoya University B,2,3,1,0
+5,Kyushu University A,Diplomatic Academy of Vietnam B,Assumption University B,Sled,2,0,1,3
+5,Lahore University of Management Sciences B,Glasgow University B,Taylor's University A,Monash University Australia B,2,1,0,3
+5,London School of Economics A,Harvard University A,Backpack,University of Sydney Union B,2,3,0,1
+5,University of Durham A,University of Melbourne A,University of Alberta A,Stanford University A,3,2,1,0
+5,McGill University A,Berlin Debating Union A,University of Sydney Union A,Glasgow University A,0,1,2,3
+5,De La Salle University A,University of Sydney Union C,Princeton University A,Institute of Business Administration at Dhaka University A,1,3,2,0
+5,Diplomatic Academy of Vietnam A,University of Technology Jamaica A,Universitas Ahmad Dahlan A,Singapore Management University C,3,0,1,2
+5,Victoria University of Wellington A,Tel Aviv University B,Institute of Business Administration at Dhaka University B,University of Zagreb A,1,2,0,3
+5,Institute of Business Administration at Jahangirnagar University A,Brown University A,Afeka College of Engineering A,Amherst College A,2,3,0,1
+5,University of Colombo A,Tufts University B,Airlangga University A,Universitas Indonesia C,1,2,0,3
+5,Cornell University A,Stanford University D,College of William &amp; Mary A,Harvard University C,1,3,0,2
+5,Solbridge International School C,Keio University A,Clemson University B,University of Durham B,1,2,3,0
+5,Hart House C,University of Auckland A,Symbiosis Law School Pune B,Universitas Indonesia A,1,3,2,0
+5,Australian National University C,University of Waterloo A,City University of Hong Kong A,Kyoto University A,1,3,0,2
+5,Universidad Pontificia Comillas A,University of Chicago D,Fordham University B,George Washington University A,0,2,1,3
+5,University of York B,Stellenbosch University A,Bates College A,National University of Singapore B,3,1,0,2
+5,National University of Ireland Galway A,Universitas Diponegoro A,Universitas Surabaya A,Universitas Kristen Petra A,0,2,1,3
+5,Stanford University E,Yale University B,Monash University Australia A,University of Melbourne B,1,2,0,3
+5,University of California Berkeley B,Brandeis University A,Amherst College B,Islamic University of Technology A,0,3,2,1
+5,Western Sydney University A,Universidad del Rosario B,Kobe University A,Royal Institute of Colombo A,3,1,0,2
+5,Northeastern University USA A,Hamburger,Lahore University of Management Sciences C,University of Montreal A,3,2,1,0
+5,University of Belgrade B,University of Oxford D,University of Ljubljana A,University of Cape Town A,2,3,0,1
+5,University of Edinburgh A,Columbia University B,Clemson University C,North South University B,3,2,1,0
+5,McGill University D,Vassar University A,Open University Israel A,Georgetown University Qatar B,2,1,3,0
+5,Kwame Nkrumah University of Science and Technology A,Islamic University of Technology B,Institut Teknologi Bandung A,University of La Verne A,0,1,3,2
+5,University of La Verne B,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology A,Middlebury College A,BINUS International University A,2,3,0,1
+5,Kyushu University B,Vellore Institute of Technology A,Trinity College Dublin Historical Society A,Australian National University A,0,1,2,3
+5,Streitkultur e.V. B,University of the West Indies Mona B,Universitas Brawijaya A,Universitas Diponegoro B,3,1,2,0
+5,Northwest University A,De La Salle University B,Blowing,Carleton University A,0,2,1,3
+5,Sciences Po A,University of Western Ontario B,Seoul National University B,Korea University B,0,1,3,2
+5,Boston University A,Hart House A,Amsterdamse Studenten Debatvereniging Bonaparte A,University of Alberta C,0,3,1,2
+5,International Islamic University Malaysia B,Trinity College Dublin Historical Society B,Johns Hopkins University A,Trinity College Dublin Philosophical Society A,0,3,2,1
+5,University of Manchester A,Kwame Nkrumah University of Science and Technology B,University of Cape Town B,Bates College B,1,3,0,2
+5,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,Singapore Management University D,Composite Team,University of York A,3,2,1,0
+5,West Bengal National University of Juridicial Sciences A,University of Western Ontario A,Hobart &amp; William Smith Colleges A,R.V. College of Engineering B,0,3,1,2
+5,University of Denver A,National Research University Higher School of Economics Saint Petersburg A,Stanford University C,Solbridge International School B,2,1,3,0
+5,Cambridge University C,Colgate University C,International Islamic University Malaysia A,Bates College C,0,1,3,2
+5,University of Bristol B,University of the Witwatersrand A,Colgate University B,University of Vermont A,1,3,0,2
+5,Queen's University B,International Christian University A,University of Malaya B,University of St Andrew's A,3,2,1,0
+5,Queen's University A,McGill University B,University of New South Wales A,Universidad a Distancia de Madrid A,1,2,3,0
+5,Princeton University B,Boom Box,Singapore Management University A,University of Chicago C,3,0,2,1
+5,Solbridge International School A,Tribhuvan University A,Yale University E,University of the West Indies Mona A,2,0,3,1
+5,University of Ghana C,Princeton University C,Lahore University of Management Sciences A,McGill University C,1,2,3,0
+5,University of Alberta B,Universitas Gadjah Mada A,North South University C,Trinity College Dublin Philosophical Society B,2,1,0,3
+5,Duke University C,Nanyang Technological University B,Seoul National University A,University of the Free State A,2,1,3,0
+5,University of Technology Sydney A,University of Vermont B,University of Rochester A,Guitar,3,0,2,1
+5,Taylor's University B,Duke University A,University of British Columbia A,London School of Economics B,3,1,0,2
+5,University of California Berkeley A,Government Law College Mumbai A,Universiti Teknologi MARA A,IPB University A,3,1,2,0
+5,Atma Jaya Catholic University A,Universitas Indonesia B,Jagiellonian University A,Brown University B,0,2,3,1
+5,Indian Institute of Technology Bombay A,Ateneo de Manila University A,Chinese University of Hong Kong A,University of Sydney Union E,1,2,0,3
+5,R.V. College of Engineering A,University College London A,Ewha Women's University A,Dalhousie University A,1,3,2,0
+5,University of Wollongong A,Singapore Management University B,University of Queensland B,Swarthmore College A,0,3,2,1
+5,London School of Economics C,University of Chicago B,Yale University C,Symbiosis Law School Pune A,2,0,1,3
+5,Clemson University A,University of Chicago A,New York University Abu Dhabi A,Moscow State Institute of International Relations A,1,3,0,2
+5,Tel Aviv University C,University of Auckland C,Tufts University A,Cambridge University B,0,1,2,3
+5,Aalto University B,University of Wollongong B,Universidad Catolica Santa Maria La Antigua A,University of Denver B,0,2,1,3
+5,Columbia University A,National University of Science and Technology A,Nanyang Technological University A,Wheaton College A,2,3,0,1
+5,Cornell University B,University of Vienna B,University of Macau B,University of Melbourne C,2,3,1,0
+5,University of Alberta D,BRAC University B,Streitkultur e.V. A,Universiti Teknologi MARA B,0,2,1,3
+5,Berlin Debating Union C,Yale University D,Akita International University A,University of Helsinki A,2,1,0,3
+5,Laval University A,University of Malaya A,Duke University B,Monash University Malaysia A,0,2,1,3
+5,North South University A,University of Vienna C,Shanghai University of Finance and Economics A,Vanderbilt University A,3,1,0,2
+5,Swarthmore College B,University of Tokyo A,Chulalongkorn University A,Queen's University C,2,3,0,1
+6,London School of Economics B,Australian National University A,Hart House A,Ateneo de Manila University A,0,1,2,3
+6,University of Alberta C,Seoul National University B,University of Tokyo A,Seoul National University A,1,2,3,0
+6,Bard College A,Monash University Malaysia A,University of Chicago A,Kwame Nkrumah University of Science and Technology B,1,0,2,3
+6,University of Belgrade A,Princeton University A,Yale University A,Harvard University D,3,1,2,0
+6,R.V. College of Engineering B,Universitas Kristen Petra A,University of Vermont A,University of Waterloo A,3,2,0,1
+6,University of Melbourne B,Macquarie University B,University of Melbourne A,Taylor's University B,0,1,2,3
+6,Open University Israel A,Cornell University A,Vellore Institute of Technology A,Amsterdamse Studenten Debatvereniging Bonaparte A,3,2,1,0
+6,Yale University D,University of California Berkeley A,Duke University A,University of the Witwatersrand A,0,1,2,3
+6,University of Oxford D,Victoria University of Wellington A,University of Technology Sydney A,Stanford University D,3,2,0,1
+6,University of Sydney Union A,Universidad del Rosario A,De La Salle University A,University of Auckland A,2,1,0,3
+6,Korea University A,Stanford University A,Yale University B,Cornell University B,0,3,2,1
+6,University of Sydney Union D,Symbiosis Law School Pune A,Berlin Debating Union A,Hart House B,2,1,3,0
+6,Trinity College Dublin Historical Society A,University of Rochester A,Queen's University B,Jagiellonian University A,2,1,0,3
+6,Singapore Management University D,Chinese University of Hong Kong A,University of Manchester A,Tel Aviv University C,1,3,0,2
+6,Lahore University of Management Sciences A,University of Queensland A,London School of Economics C,Lahore University of Management Sciences B,2,1,3,0
+6,Yale University C,Princeton University C,Duke University C,Brandeis University A,3,2,1,0
+6,Institute of Business Administration at Dhaka University A,Johns Hopkins University A,Columbia University B,Yale University E,2,1,0,3
+6,University of Queensland B,Harvard University B,Hart House C,Stanford University E,0,3,1,2
+6,Composite Team,Amherst College B,Universiti Teknologi MARA B,Northeastern University USA A,0,2,1,3
+6,University of Bristol A,University of Oxford C,Glasgow University A,University of Vienna A,2,3,1,0
+6,University College Dublin Literature &amp; Historical Society A,Singapore Management University A,Bates College B,Moscow State Institute of International Relations A,2,1,3,0
+6,International Islamic University Malaysia A,Queen's University A,Glasgow University B,University of Malaya A,2,3,0,1
+6,Symbiosis Law School Pune B,Tufts University A,Singapore Management University B,Berlin Debating Union C,0,3,1,2
+6,Solbridge International School A,Clemson University C,Indian Institute of Technology Bombay A,Institute of Business Administration at Dhaka University B,3,0,2,1
+6,University of Hong Kong A,Clemson University B,Harvard University C,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,0,3,1,2
+6,Taylor's University A,University of Denver A,University of Cape Town A,University College London A,3,1,2,0
+6,University of Edinburgh A,University of Helsinki A,Monash University Australia B,University of Pennsylvania A,1,2,0,3
+6,McGill University B,University of Alberta A,National University of Singapore A,University of Vienna B,2,3,0,1
+6,University of Sydney Union F,Cambridge University B,University of New South Wales A,Trinity College Dublin Historical Society B,0,2,3,1
+6,University of Zagreb A,University of Sydney Union B,Macquarie University A,University of Durham A,2,3,0,1
+6,University of Western Ontario A,Stanford University C,Carleton University A,McGill University A,1,2,0,3
+6,University of British Columbia A,Monash University Australia A,North South University B,University of Alberta B,0,3,1,2
+6,Nagoya University B,Tokai University A,Diplomatic Academy of Vietnam B,Ton Duc Thang University A,1,3,2,0
+6,Curling,United States Air Force Academy A,Nanjing University of Science and Technology A,Yogyakarta State University A,1,3,0,2
+6,University of Technology Jamaica B,Sekolah Tinggi Pariwisata Ambarrukmo A,Georgetown University Qatar A,Syiah Kuala University A,1,3,0,2
+6,Middlebury College B,University College London B,Georgetown University Qatar B,Jeans,1,0,2,3
+6,Kyoto University A,New York University Abu Dhabi A,University of Bristol B,University of Vermont B,1,2,3,0
+6,Amherst College A,Fordham University A,Kwame Nkrumah University of Science and Technology A,Astana University A,0,3,1,2
+6,University of Technology Jamaica A,Weill Cornell Medical College Qatar A,Universidad Central de Venezuela A,Middlebury College A,1,2,0,3
+6,National University of Singapore B,Fordham University B,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology A,Government Law College Mumbai A,3,1,0,2
+6,University of Ghana A,Vanderbilt University A,BRAC University B,Hobart &amp; William Smith Colleges B,1,3,2,0
+6,Universitas Gadjah Mada B,IPB University A,University of La Verne B,Universidad Catolica Santa Maria La Antigua A,0,2,3,1
+6,Nagoya University A,University of Rochester B,Sled,City University of Hong Kong B,2,3,0,1
+6,Swarthmore College A,Clemson University A,National University of Science and Technology A,University of York B,2,1,0,3
+6,Brown University B,University of La Verne A,Tel Aviv University A,Universitas Gadjah Mada A,2,1,0,3
+6,University of Vienna C,Cambridge University C,Atma Jaya Catholic University A,Sciences Po A,0,3,2,1
+6,University of Malaya B,Queen's University C,Islamic University of Technology A,Hamburger,1,2,0,3
+6,Brown University A,R.V. College of Engineering A,McGill University D,Diplomatic Academy of Vietnam A,2,1,0,3
+6,Keio University A,Colgate University A,Universitas Diponegoro A,Stellenbosch University A,0,3,1,2
+6,Institut Teknologi Bandung A,Universitas Indonesia A,University of Chicago D,Western Sydney University A,2,3,1,0
+6,University of Cape Town B,Laval University A,Nanyang Technological University B,Hobart &amp; William Smith Colleges A,2,1,0,3
+6,Korea University B,University of Denver B,Universidad a Distancia de Madrid A,De La Salle University B,0,1,2,3
+6,Assumption University A,Universitas Padjadjaran A,Fulbright University Vietnam A,Universitas Surabaya A,1,3,0,2
+6,Guitar,Swarthmore College B,Akita International University A,University of Chicago C,0,3,1,2
+6,Colgate University B,University of Split A,Lahore University of Management Sciences C,Islamic University of Technology B,1,0,2,3
+6,Colgate University C,University of Wollongong A,Columbia University A,Universitas Brawijaya A,1,3,2,0
+6,Blowing,Solbridge International School C,University of Melbourne C,Brandeis University B,1,2,0,3
+6,Saxophone,Kyushu University A,Candle,Universiti Putra Malaysia A,1,2,3,0
+6,Universidad del Rosario B,Wheaton College A,Bina Nusantara A,Universidad Pontificia Comillas A,3,2,1,0
+6,University of Macau B,University of Ghana C,North South University A,International Islamic University Malaysia B,1,0,2,3
+6,Vassar University A,University of Durham B,University of the Free State A,City University of New York A,2,3,0,1
+6,North South University C,Chulalongkorn University A,Hawaii Pacific University A,Streitkultur e.V. A,1,2,0,3
+6,Atma Jaya Catholic University B,Hushed,Hitotsubashi University A,Briefcase,2,0,3,1
+6,Wheaton College B,Australian National University C,Tufts University B,Northwest University A,1,3,2,0
+6,Boom Box,Royal Institute of Colombo A,Kyushu University B,National Research University Higher School of Economics Saint Petersburg A,0,1,2,3
+6,University of St Andrew's A,International Islamic University Malaysia C,Solbridge International School B,West Bengal National University of Juridicial Sciences A,0,3,1,2
+6,Bates College A,Universitas Ahmad Dahlan A,BINUS International University A,University of Alberta D,2,0,1,3
+6,BRAC University A,University of Ljubljana A,Boston University A,Ewha Women's University A,2,1,0,3
+6,Northeastern University Qinhuangdao A,City University of Hong Kong A,National University of Ireland Galway A,Kobe University A,1,2,0,3
+6,University of York A,President University A,University of Ghana B,University of Sheffield A,0,3,1,2
+6,Universitas Diponegoro B,Southern Illinois University A,University of Central Asia Naryn A,Shanghai University of Finance and Economics A,1,2,0,3
+6,Universitas Terbuka A,University of Central Asia Khorog A,Mahidol University International College A,Berlin Debating Union B,0,2,1,3
+6,University of Rochester C,University of California Berkeley B,Institute of Business Administration at Jahangirnagar University A,University of the West Indies Mona B,3,2,1,0
+6,College of William &amp; Mary A,Universitas Indonesia C,McGill University C,Tribhuvan University A,3,0,2,1
+6,Universiti Teknologi MARA A,Bates College C,Universitas Indonesia B,University of the West Indies Mona A,0,3,2,1
+6,University of Wollongong B,Seoul National University C,Osaka University A,University of Western Ontario B,1,2,0,3
+6,Duke University B,Streitkultur e.V. B,International Christian University A,University of Chicago B,2,0,1,3
+6,Universitas Universal A,University of Montreal A,Weill Cornell Medical College Qatar B,Vellore Institute of Technology B,1,2,0,3
+6,Nanyang Technological University A,Singapore Management University C,University of Waterloo B,Aalto University B,3,2,0,1
+6,Qatar University A,Dalhousie University A,Presents Tree,University of Colombo A,0,3,1,2
+6,Tokai University B,Aalto University A,Otgontenger University A,Assumption University B,1,3,0,2
+6,Airlangga University A,Afeka College of Engineering A,Nazarbayev University A,Hole in One,3,0,1,2
+6,University of Sydney Union C,Backpack,University of Otago A,University of Oxford B,0,3,1,2
+6,Princeton University D,University of Sydney Union E,Tel Aviv University B,Christ University A,1,3,2,0
+6,George Washington University A,Trinity College Dublin Philosophical Society B,University of Belgrade B,University of Auckland C,0,3,2,1
+6,Australian National University B,Trinity College Dublin Philosophical Society A,Princeton University B,University of Auckland B,1,0,3,2
+6,Cambridge University A,London School of Economics A,Stanford University B,Harvard University A,3,2,0,1
+7,Diplomatic Academy of Vietnam B,Georgetown University Qatar A,Universiti Putra Malaysia A,Afeka College of Engineering A,2,3,1,0
+7,Universidad Central de Venezuela A,Nagoya University B,Hushed,Mahidol University International College A,0,1,2,3
+7,University of Melbourne C,University of Ghana B,Boom Box,Keio University A,0,1,2,3
+7,Amherst College B,Universidad a Distancia de Madrid A,Universitas Kristen Petra A,University of California Berkeley A,0,3,1,2
+7,Hawaii Pacific University A,Northwest University A,Aalto University B,Hitotsubashi University A,1,0,3,2
+7,Solbridge International School B,Georgetown University Qatar B,United States Air Force Academy A,Wheaton College B,1,3,0,2
+7,Hobart &amp; William Smith Colleges B,Middlebury College A,Syiah Kuala University A,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology A,0,1,3,2
+7,Universitas Brawijaya A,Islamic University of Technology A,Singapore Management University C,City University of Hong Kong A,1,3,2,0
+7,University of Central Asia Naryn A,Sled,Aalto University A,Qatar University A,0,1,2,3
+7,BINUS International University A,University of York A,University of the West Indies Mona B,Kwame Nkrumah University of Science and Technology A,2,0,1,3
+7,University of the Free State A,Universidad Pontificia Comillas A,University of Vienna C,Presents Tree,2,3,1,0
+7,University of Vermont B,North South University C,R.V. College of Engineering A,Colgate University B,0,3,2,1
+7,North South University B,Duke University C,University of Denver A,BRAC University B,0,3,1,2
+7,Fulbright University Vietnam A,Curling,University of Technology Jamaica B,Saxophone,3,2,1,0
+7,Universidad Catolica Santa Maria La Antigua A,Berlin Debating Union B,Astana University A,Nanyang Technological University B,0,1,2,3
+7,City University of New York A,Airlangga University A,Assumption University A,Boston University A,1,3,0,2
+7,Yogyakarta State University A,Universitas Gadjah Mada B,Universitas Universal A,Kyushu University A,1,3,0,2
+7,Weill Cornell Medical College Qatar B,Assumption University B,Briefcase,Nanjing University of Science and Technology A,2,0,1,3
+7,Ton Duc Thang University A,Universitas Terbuka A,Swing 4,Tokai University B,2,1,3,0
+7,Universitas Surabaya A,Candle,Universitas Indonesia C,Institute of Business Administration at Jahangirnagar University A,3,2,1,0
+7,Tokai University A,Atma Jaya Catholic University B,University of Technology Jamaica A,Universitas Ahmad Dahlan A,0,3,2,1
+7,Weill Cornell Medical College Qatar A,Universitas Diponegoro B,Middlebury College B,Southern Illinois University A,0,3,2,1
+7,Tel Aviv University A,Composite Team,Nagoya University A,McGill University D,3,0,2,1
+7,Dalhousie University A,West Bengal National University of Juridicial Sciences A,Tribhuvan University A,University of Malaya B,1,3,0,2
+7,University of Montreal A,Bina Nusantara A,Sciences Po A,Sekolah Tinggi Pariwisata Ambarrukmo A,3,2,1,0
+7,University of Vermont A,University of British Columbia A,Colgate University C,Chulalongkorn University A,1,3,0,2
+7,Universitas Indonesia B,North South University A,Tel Aviv University C,Clemson University A,0,3,1,2
+7,University of Western Ontario B,National University of Singapore A,Vanderbilt University A,University of Wollongong A,0,3,1,2
+7,Nazarbayev University A,University of Waterloo B,Amherst College A,University of Central Asia Khorog A,2,1,3,0
+7,De La Salle University B,Australian National University B,R.V. College of Engineering B,Monash University Australia A,2,3,0,1
+7,Clemson University B,McGill University A,Trinity College Dublin Philosophical Society B,Solbridge International School A,1,3,2,0
+7,University of Rochester A,Hobart &amp; William Smith Colleges A,Cornell University A,Symbiosis Law School Pune B,0,2,3,1
+7,Tufts University B,Western Sydney University A,Fordham University A,National University of Science and Technology A,2,0,1,3
+7,Osaka University A,City University of Hong Kong B,University of St Andrew's A,University of Split A,3,1,2,0
+7,Bates College C,Hart House B,University of Auckland C,Open University Israel A,1,2,0,3
+7,International Islamic University Malaysia C,University of the West Indies Mona A,Brown University B,University of Rochester C,3,1,2,0
+7,University of Chicago A,Bates College B,University of Edinburgh A,University of Sydney Union F,2,1,0,3
+7,University of Manchester A,Guitar,Laval University A,Universitas Padjadjaran A,0,2,1,3
+7,Seoul National University B,De La Salle University A,Northeastern University USA A,Singapore Management University B,1,0,2,3
+7,Hole in One,National University of Ireland Galway A,University College London B,Northeastern University Qinhuangdao A,0,2,1,3
+7,International Christian University A,University of Queensland B,Solbridge International School C,Akita International University A,2,3,1,0
+7,Yale University A,University of Zagreb A,Taylor's University B,University of New South Wales A,2,3,1,0
+7,University of Rochester B,Shanghai University of Finance and Economics A,Royal Institute of Colombo A,University of Wollongong B,0,3,1,2
+7,Monash University Malaysia A,Harvard University C,University of Alberta C,University of Bristol B,1,3,2,0
+7,University of Ljubljana A,University of Ghana A,University College London A,Atma Jaya Catholic University A,2,3,0,1
+7,Wheaton College A,University of Alberta D,Stellenbosch University A,Universitas Diponegoro A,1,2,3,0
+7,McGill University C,Kyushu University B,President University A,Australian National University C,0,1,2,3
+7,Tel Aviv University B,University of Durham A,Universidad del Rosario A,Princeton University A,3,1,0,2
+7,Stanford University A,International Islamic University Malaysia A,Lahore University of Management Sciences A,Victoria University of Wellington A,3,1,0,2
+7,Johns Hopkins University A,Monash University Australia B,University of York B,Chinese University of Hong Kong A,1,3,0,2
+7,Government Law College Mumbai A,BRAC University A,Trinity College Dublin Philosophical Society A,University of Macau B,1,3,2,0
+7,University of Vienna B,Stanford University E,Princeton University C,University of Queensland A,0,1,2,3
+7,University of Sydney Union E,University of Bristol A,University of Auckland A,University of Otago A,3,0,1,2
+7,IPB University A,Korea University B,University of Colombo A,University of Ghana C,0,3,1,2
+7,National Research University Higher School of Economics Saint Petersburg A,Institute of Business Administration at Dhaka University B,Universitas Gadjah Mada A,Institut Teknologi Bandung A,0,3,1,2
+7,Moscow State Institute of International Relations A,Korea University A,George Washington University A,Seoul National University C,0,3,1,2
+7,Yale University B,University of Melbourne B,Swarthmore College B,University College Dublin Literature &amp; Historical Society A,2,1,0,3
+7,Glasgow University B,University of Cape Town B,Streitkultur e.V. A,Vellore Institute of Technology A,0,1,3,2
+7,Stanford University D,International Islamic University Malaysia B,Christ University A,Duke University A,2,0,1,3
+7,Trinity College Dublin Historical Society B,Institute of Business Administration at Dhaka University A,University of the Witwatersrand A,Harvard University B,1,2,0,3
+7,University of Auckland B,Jagiellonian University A,Princeton University D,Queen's University A,3,0,2,1
+7,University of La Verne A,Amsterdamse Studenten Debatvereniging Bonaparte A,Streitkultur e.V. B,Fordham University B,2,3,0,1
+7,University of Chicago D,Columbia University A,Islamic University of Technology B,Clemson University C,0,3,2,1
+7,Stanford University C,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,Bard College A,University of Belgrade B,3,2,0,1
+7,University of Oxford B,Harvard University A,University of Sydney Union B,Backpack,1,2,0,3
+7,Colgate University A,Diplomatic Academy of Vietnam A,University of Alberta B,Hart House C,0,1,2,3
+7,University of Waterloo A,Seoul National University A,University of Denver B,Universidad del Rosario B,1,3,0,2
+7,Cambridge University B,Glasgow University A,Ateneo de Manila University A,Tufts University A,2,1,3,0
+7,Jeans,Blowing,Vassar University A,Lahore University of Management Sciences C,2,3,1,0
+7,Universitas Indonesia A,University of Chicago C,Swarthmore College A,Trinity College Dublin Historical Society A,0,1,2,3
+7,New York University Abu Dhabi A,University of Hong Kong A,Brandeis University A,Yale University D,1,3,0,2
+7,University of Alberta A,Stanford University B,University of Pennsylvania A,London School of Economics C,0,3,1,2
+7,University of Tokyo A,Macquarie University A,Harvard University D,McGill University B,0,3,1,2
+7,Kwame Nkrumah University of Science and Technology B,Berlin Debating Union C,University of Sydney Union D,University of Sydney Union C,1,2,3,0
+7,Cornell University B,University of Technology Sydney A,London School of Economics B,University of Western Ontario A,0,3,1,2
+7,University of Sheffield A,Nanyang Technological University A,Vellore Institute of Technology B,Universiti Teknologi MARA A,1,2,0,3
+7,Australian National University A,Indian Institute of Technology Bombay A,University of Chicago B,Taylor's University A,3,2,0,1
+7,Yale University E,Princeton University B,University of Oxford D,University of Melbourne A,1,0,3,2
+7,Ewha Women's University A,Brandeis University B,Lahore University of Management Sciences B,Singapore Management University A,0,2,1,3
+7,Columbia University B,University of Cape Town A,Hamburger,College of William &amp; Mary A,1,2,3,0
+7,Berlin Debating Union A,University of Sydney Union A,University of Helsinki A,Macquarie University B,1,2,0,3
+7,Universiti Teknologi MARA B,Brown University A,Cambridge University C,Queen's University B,2,1,0,3
+7,Carleton University A,University of La Verne B,Queen's University C,Singapore Management University D,3,0,1,2
+7,University of Durham B,National University of Singapore B,University of Malaya A,Duke University B,2,0,3,1
+7,Symbiosis Law School Pune A,Yale University C,University of Vienna A,Hart House A,1,3,0,2
+7,Kobe University A,Bates College A,Kyoto University A,University of California Berkeley B,1,2,3,0
+7,University of Oxford C,London School of Economics A,University of Belgrade A,Cambridge University A,0,3,1,2
+8,Assumption University B,Universidad Central de Venezuela A,Ton Duc Thang University A,Nagoya University B,0,3,1,2
+8,University of Melbourne A,London School of Economics C,Harvard University B,University of Sydney Union A,1,2,3,0
+8,University of Malaya A,Princeton University C,De La Salle University B,Columbia University A,3,2,1,0
+8,Government Law College Mumbai A,University of Wollongong B,University of Waterloo A,University of Cape Town B,1,2,3,0
+8,Trinity College Dublin Philosophical Society B,Monash University Australia B,University of Sydney Union F,Australian National University B,2,1,3,0
+8,Universitas Ahmad Dahlan A,Assumption University A,Universitas Universal A,University of Waterloo B,0,3,1,2
+8,Hobart &amp; William Smith Colleges A,Korea University A,Brandeis University B,Johns Hopkins University A,1,2,0,3
+8,Singapore Management University B,McGill University B,University of Durham A,Berlin Debating Union A,0,3,2,1
+8,Backpack,Cambridge University A,University of Zagreb A,London School of Economics A,1,0,3,2
+8,University of Sydney Union B,McGill University A,Cambridge University B,Macquarie University A,3,1,0,2
+8,Middlebury College B,Fulbright University Vietnam A,Qatar University A,Colgate University C,2,3,0,1
+8,Universitas Gadjah Mada A,Taylor's University A,University of Melbourne B,University of Queensland B,1,3,0,2
+8,University of Auckland C,University of Ghana C,National Research University Higher School of Economics Saint Petersburg A,University of Denver A,2,0,1,3
+8,Monash University Australia A,University of Alberta C,BRAC University A,University of Tokyo A,1,0,2,3
+8,Candle,Atma Jaya Catholic University A,Wheaton College B,Fordham University A,3,2,1,0
+8,Brandeis University A,Universitas Brawijaya A,Bina Nusantara A,Universitas Gadjah Mada B,3,0,1,2
+8,Tufts University A,Institute of Business Administration at Dhaka University B,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,University of Alberta A,0,3,2,1
+8,Glasgow University B,Kwame Nkrumah University of Science and Technology A,University of Vermont A,Laval University A,0,2,1,3
+8,Chinese University of Hong Kong A,Hart House C,Stanford University D,Princeton University B,0,3,2,1
+8,Chulalongkorn University A,University of Malaya B,Jeans,Universitas Indonesia B,1,2,3,0
+8,Nanyang Technological University B,Keio University A,University of Alberta D,Airlangga University A,0,3,1,2
+8,Aalto University B,North South University B,Nagoya University A,University of Chicago D,0,2,1,3
+8,Vellore Institute of Technology A,Symbiosis Law School Pune B,University of Durham B,Blowing,0,2,3,1
+8,University of the Witwatersrand A,Swarthmore College A,Solbridge International School A,Seoul National University B,2,1,3,0
+8,University of Pennsylvania A,Yale University E,University of Bristol A,Stanford University C,0,3,1,2
+8,Islamic University of Technology A,University of Bristol B,University of the West Indies Mona A,Solbridge International School C,0,3,1,2
+8,Akita International University A,University of Sheffield A,University of Rochester B,University of La Verne B,0,2,1,3
+8,Mahidol University International College A,Hawaii Pacific University A,Southern Illinois University A,National University of Ireland Galway A,1,3,0,2
+8,Middlebury College A,McGill University D,University of California Berkeley B,Atma Jaya Catholic University B,2,1,3,0
+8,National University of Science and Technology A,Bard College A,Korea University B,Swarthmore College B,0,1,2,3
+8,BRAC University B,University of York B,Universidad del Rosario B,Universitas Indonesia A,1,3,0,2
+8,Stellenbosch University A,Duke University B,University of Vienna B,University of British Columbia A,0,1,2,3
+8,Streitkultur e.V. A,University of Belgrade B,Australian National University C,Lahore University of Management Sciences A,1,2,3,0
+8,Vanderbilt University A,Universiti Teknologi MARA B,International Islamic University Malaysia B,Columbia University B,0,3,1,2
+8,Sled,Weill Cornell Medical College Qatar A,University of York A,University College London B,0,1,2,3
+8,Afeka College of Engineering A,Swing 4,Tokai University B,Universitas Terbuka A,1,2,3,0
+8,Singapore Management University C,Boston University A,Moscow State Institute of International Relations A,Vassar University A,1,2,3,0
+8,University of Chicago B,R.V. College of Engineering B,Monash University Malaysia A,University of Ghana A,1,3,0,2
+8,Amsterdamse Studenten Debatvereniging Bonaparte A,Islamic University of Technology B,Yale University D,International Christian University A,2,0,1,3
+8,University of Split A,University of Technology Jamaica B,Northwest University A,Weill Cornell Medical College Qatar B,3,1,2,0
+8,Duke University A,University College Dublin Literature &amp; Historical Society A,Kwame Nkrumah University of Science and Technology B,Yale University B,0,3,1,2
+8,University of New South Wales A,Australian National University A,Victoria University of Wellington A,Princeton University D,2,3,1,0
+8,University of Manchester A,BINUS International University A,Western Sydney University A,Composite Team,2,1,0,3
+8,University of Otago A,Yale University A,University of Oxford C,University of Oxford D,1,2,3,0
+8,Universitas Padjadjaran A,Kyoto University A,Diplomatic Academy of Vietnam A,Shanghai University of Finance and Economics A,3,2,0,1
+8,Universitas Diponegoro A,University of Colombo A,City University of New York A,Streitkultur e.V. B,2,3,1,0
+8,Presents Tree,Universidad Catolica Santa Maria La Antigua A,Berlin Debating Union B,Diplomatic Academy of Vietnam B,2,3,0,1
+8,Hitotsubashi University A,Amherst College A,Lahore University of Management Sciences C,Aalto University A,1,2,3,0
+8,Universitas Indonesia C,Colgate University B,Kyushu University A,Sciences Po A,1,3,0,2
+8,Cornell University B,Ewha Women's University A,Colgate University A,New York University Abu Dhabi A,2,1,0,3
+8,Seoul National University A,Tel Aviv University C,International Islamic University Malaysia C,Duke University C,0,3,1,2
+8,Astana University A,Kobe University A,Dalhousie University A,Boom Box,1,3,0,2
+8,Tribhuvan University A,Northeastern University Qinhuangdao A,University College London A,Solbridge International School B,3,2,1,0
+8,University of Cape Town A,University of Alberta B,Stanford University E,University of Edinburgh A,2,3,1,0
+8,University of Ghana B,University of the Free State A,University of St Andrew's A,Vellore Institute of Technology B,1,3,0,2
+8,Georgetown University Qatar A,Hobart &amp; William Smith Colleges B,City University of Hong Kong A,University of Vienna C,2,1,0,3
+8,University of Vienna A,Institut Teknologi Bandung A,University of Western Ontario A,University of Hong Kong A,1,2,0,3
+8,Hushed,Hole in One,University of Central Asia Naryn A,Tokai University A,2,3,1,0
+8,Universidad a Distancia de Madrid A,Christ University A,University of Sydney Union C,Indian Institute of Technology Bombay A,2,3,1,0
+8,Harvard University C,Hamburger,Trinity College Dublin Historical Society B,Clemson University B,3,0,2,1
+8,Harvard University D,Northeastern University USA A,Hart House B,University of Technology Sydney A,1,3,0,2
+8,University of the West Indies Mona B,University of Melbourne C,City University of Hong Kong B,United States Air Force Academy A,1,3,0,2
+8,Stanford University B,University of Belgrade A,Harvard University A,University of Sydney Union E,0,1,2,3
+8,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology A,Syiah Kuala University A,Universitas Diponegoro B,R.V. College of Engineering A,2,1,0,3
+8,Hart House A,Open University Israel A,Berlin Debating Union C,University of Chicago A,1,3,0,2
+8,University of Denver B,McGill University C,IPB University A,Bates College A,1,3,0,2
+8,Queen's University C,College of William &amp; Mary A,University of La Verne A,University of Ljubljana A,1,3,0,2
+8,Trinity College Dublin Philosophical Society A,London School of Economics B,University of Chicago C,De La Salle University A,0,3,1,2
+8,Sekolah Tinggi Pariwisata Ambarrukmo A,Nazarbayev University A,University of Vermont B,University of Technology Jamaica A,1,3,0,2
+8,Georgetown University Qatar B,Tel Aviv University A,Guitar,Tufts University B,1,3,0,2
+8,Seoul National University C,Brown University B,Clemson University A,President University A,2,3,1,0
+8,University of Auckland A,Trinity College Dublin Historical Society A,Stanford University A,Yale University C,0,2,1,3
+8,University of Montreal A,University of Rochester A,University of Western Ontario B,North South University C,0,3,1,2
+8,Singapore Management University A,University of Helsinki A,Symbiosis Law School Pune A,Cornell University A,1,2,3,0
+8,University of Queensland A,Glasgow University A,Institute of Business Administration at Dhaka University A,North South University A,1,2,3,0
+8,Clemson University C,Universitas Surabaya A,National University of Singapore B,Nanyang Technological University A,1,3,0,2
+8,Nanjing University of Science and Technology A,Institute of Business Administration at Jahangirnagar University A,Yogyakarta State University A,Curling,3,0,2,1
+8,Royal Institute of Colombo A,University of Rochester C,Wheaton College A,Osaka University A,1,0,2,3
+8,Ateneo de Manila University A,University of Oxford B,University of Sydney Union D,Tel Aviv University B,1,2,3,0
+8,Universitas Kristen Petra A,Carleton University A,University of California Berkeley A,International Islamic University Malaysia A,1,0,2,3
+8,Lahore University of Management Sciences B,Universiti Teknologi MARA A,West Bengal National University of Juridicial Sciences A,Singapore Management University D,1,2,3,0
+8,Fordham University B,University of Macau B,Universidad Pontificia Comillas A,Cambridge University C,0,2,1,3
+8,Jagiellonian University A,Queen's University B,University of Wollongong A,Universidad del Rosario A,1,2,3,0
+8,University of Central Asia Khorog A,Briefcase,Universiti Putra Malaysia A,Saxophone,3,2,1,0
+8,Bates College B,Queen's University A,Bates College C,National University of Singapore A,1,2,0,3
+8,Amherst College B,George Washington University A,Brown University A,Kyushu University B,0,2,3,1
+8,Princeton University A,Taylor's University B,Macquarie University B,University of Auckland B,0,2,3,1
+9,Western Sydney University A,Solbridge International School B,Mahidol University International College A,Hole in One,1,3,2,0
+9,University of Ljubljana A,University of Auckland C,North South University C,Columbia University A,2,3,1,0
+9,Bard College A,University of Melbourne B,University of Chicago B,Kobe University A,1,3,2,0
+9,International Islamic University Malaysia A,Princeton University A,University of Bristol A,University of Queensland B,2,1,3,0
+9,University of Denver A,North South University A,University of Bristol B,Seoul National University C,2,3,1,0
+9,National University of Singapore B,Wheaton College B,University of Ghana C,Composite Team,3,2,1,0
+9,Universitas Kristen Petra A,Universidad del Rosario A,University of Edinburgh A,Lahore University of Management Sciences B,0,3,1,2
+9,Boom Box,Chulalongkorn University A,University of Sheffield A,Georgetown University Qatar B,1,2,3,0
+9,Diplomatic Academy of Vietnam A,Universidad del Rosario B,Government Law College Mumbai A,University of Western Ontario B,1,2,0,3
+9,University of Waterloo A,Hamburger,Cornell University B,Cornell University A,3,1,2,0
+9,Yale University E,University College Dublin Literature &amp; Historical Society A,University of Belgrade A,University of Otago A,2,3,0,1
+9,University of California Berkeley B,University of Macau B,Universitas Gadjah Mada B,Kwame Nkrumah University of Science and Technology A,0,3,1,2
+9,Symbiosis Law School Pune A,Trinity College Dublin Historical Society A,McGill University A,Tel Aviv University B,2,1,3,0
+9,University of Oxford C,Yale University A,University of Sydney Union B,Macquarie University B,2,3,0,1
+9,University of Central Asia Khorog A,Streitkultur e.V. B,University of the West Indies Mona B,Kyushu University A,1,2,3,0
+9,R.V. College of Engineering A,Bates College C,Cambridge University C,McGill University C,0,2,3,1
+9,Brown University A,Stanford University E,New York University Abu Dhabi A,Monash University Australia A,2,0,1,3
+9,University of Waterloo B,Hobart &amp; William Smith Colleges B,Universitas Brawijaya A,Northwest University A,2,3,0,1
+9,Universitas Surabaya A,Universiti Teknologi MARA A,International Islamic University Malaysia C,University of Vienna B,1,3,0,2
+9,Ewha Women's University A,Nagoya University A,University of the Free State A,Monash University Malaysia A,2,0,1,3
+9,University of Helsinki A,Stanford University D,University of Auckland A,Johns Hopkins University A,3,0,1,2
+9,Institute of Business Administration at Dhaka University B,University of Melbourne A,University of Auckland B,Harvard University C,2,3,0,1
+9,Carleton University A,Candle,Solbridge International School C,Brandeis University B,2,0,1,3
+9,University of Chicago C,Duke University B,University of Wollongong B,International Islamic University Malaysia B,1,2,3,0
+9,Universidad Pontificia Comillas A,Vellore Institute of Technology B,Royal Institute of Colombo A,Amherst College A,3,2,0,1
+9,Universidad Central de Venezuela A,Berlin Debating Union B,Institute of Business Administration at Jahangirnagar University A,Universitas Universal A,3,1,0,2
+9,Harvard University B,Backpack,Cambridge University A,Harvard University A,3,2,0,1
+9,Boston University A,University of the West Indies Mona A,Singapore Management University D,Wheaton College A,1,3,0,2
+9,University of York A,Atma Jaya Catholic University B,Presents Tree,Sekolah Tinggi Pariwisata Ambarrukmo A,1,3,0,2
+9,Yale University C,Macquarie University A,McGill University B,University of Oxford B,3,0,1,2
+9,Hawaii Pacific University A,University of Vermont A,Middlebury College A,Nanjing University of Science and Technology A,2,3,0,1
+9,University of British Columbia A,University of Belgrade B,Brown University B,Queen's University B,2,3,0,1
+9,University of Malaya B,Tufts University B,Laval University A,Nanyang Technological University A,2,0,1,3
+9,Fordham University B,Aalto University B,United States Air Force Academy A,University of Rochester C,2,3,1,0
+9,University of Pennsylvania A,Berlin Debating Union C,University of Alberta A,University of Durham B,3,2,0,1
+9,Amsterdamse Studenten Debatvereniging Bonaparte A,Hart House B,Jagiellonian University A,Tel Aviv University A,1,3,2,0
+9,University of California Berkeley A,University of Cape Town A,Keio University A,Korea University A,1,3,0,2
+9,De La Salle University A,University of Ghana A,Korea University B,Indian Institute of Technology Bombay A,1,2,0,3
+9,Open University Israel A,University of Sydney Union F,Australian National University A,Taylor's University B,3,1,2,0
+9,University of Technology Jamaica B,University of Central Asia Naryn A,University of Vermont B,Weill Cornell Medical College Qatar B,1,2,3,0
+9,Universitas Ahmad Dahlan A,Universiti Putra Malaysia A,Nagoya University B,Sled,3,2,0,1
+9,City University of Hong Kong A,Briefcase,Hushed,Aalto University A,2,0,1,3
+9,Tufts University A,Chinese University of Hong Kong A,Columbia University B,University of Rochester A,1,3,0,2
+9,University of Denver B,Nazarbayev University A,University of Montreal A,Glasgow University B,3,1,0,2
+9,University of La Verne B,Lahore University of Management Sciences C,Trinity College Dublin Philosophical Society A,Seoul National University B,2,0,1,3
+9,George Washington University A,University of Alberta C,BRAC University B,Lahore University of Management Sciences A,0,2,1,3
+9,Diplomatic Academy of Vietnam B,City University of Hong Kong B,Southern Illinois University A,Weill Cornell Medical College Qatar A,2,1,0,3
+9,London School of Economics A,University of Zagreb A,University of Sydney Union E,University of Sydney Union D,3,1,2,0
+9,Queen's University C,President University A,North South University B,Vellore Institute of Technology A,1,0,2,3
+9,Islamic University of Technology B,Tribhuvan University A,University of Colombo A,Bates College A,1,3,0,2
+9,University of Western Ontario A,Brandeis University A,Yale University D,Moscow State Institute of International Relations A,1,3,0,2
+9,Singapore Management University A,Duke University C,Universitas Indonesia A,Clemson University B,3,2,1,0
+9,Trinity College Dublin Historical Society B,Universidad a Distancia de Madrid A,Hart House A,University of Hong Kong A,1,0,2,3
+9,Northeastern University Qinhuangdao A,University of Manchester A,University of Vienna C,Bina Nusantara A,2,1,3,0
+9,London School of Economics C,Ateneo de Manila University A,Institute of Business Administration at Dhaka University A,Stanford University C,0,1,3,2
+9,Yale University B,University of Wollongong A,Queen's University A,Victoria University of Wellington A,1,2,0,3
+9,International Christian University A,BRAC University A,R.V. College of Engineering B,Australian National University B,2,0,1,3
+9,McGill University D,University College London A,Universitas Indonesia C,National University of Ireland Galway A,2,3,1,0
+9,Bates College B,West Bengal National University of Juridicial Sciences A,University of Sydney Union C,Princeton University D,0,1,2,3
+9,Assumption University B,Swing 4,Tokai University A,Ton Duc Thang University A,1,3,0,2
+9,Assumption University A,BINUS International University A,Georgetown University Qatar A,University College London B,1,3,0,2
+9,Berlin Debating Union A,University of Sydney Union A,Cambridge University B,Christ University A,1,3,0,2
+9,Dalhousie University A,University of Split A,Fordham University A,Vassar University A,2,3,1,0
+9,Universiti Teknologi MARA B,Institut Teknologi Bandung A,University of York B,London School of Economics B,2,1,0,3
+9,Swarthmore College A,Kyoto University A,Streitkultur e.V. A,College of William &amp; Mary A,3,0,1,2
+9,Syiah Kuala University A,Islamic University of Technology A,University of Melbourne C,Guitar,0,1,2,3
+9,Hobart &amp; William Smith Colleges A,Symbiosis Law School Pune B,Jeans,University of Vienna A,2,3,1,0
+9,Universitas Diponegoro A,Sciences Po A,University of La Verne A,Universidad Catolica Santa Maria La Antigua A,0,3,1,2
+9,Princeton University C,University of Technology Sydney A,Solbridge International School A,University of Tokyo A,3,1,2,0
+9,Monash University Australia B,Australian National University C,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,Duke University A,1,3,0,2
+9,Glasgow University A,National University of Singapore A,Hart House C,Stanford University B,0,2,3,1
+9,University of the Witwatersrand A,Harvard University D,Universitas Padjadjaran A,De La Salle University B,2,3,0,1
+9,Stanford University A,University of Malaya A,Northeastern University USA A,University of New South Wales A,3,1,2,0
+9,University of Durham A,University of Chicago A,Trinity College Dublin Philosophical Society B,University of Oxford D,3,1,0,2
+9,Nanyang Technological University B,National Research University Higher School of Economics Saint Petersburg A,Kyushu University B,University of Alberta D,2,1,3,0
+9,Tel Aviv University C,Swarthmore College B,Princeton University B,Singapore Management University B,2,1,3,0
+9,Taylor's University A,University of Alberta B,Kwame Nkrumah University of Science and Technology B,University of Queensland A,3,0,1,2
+9,Clemson University C,Stellenbosch University A,Atma Jaya Catholic University A,Colgate University B,1,3,0,2
+9,Qatar University A,University of St Andrew's A,Curling,IPB University A,0,2,1,3
+9,Shanghai University of Finance and Economics A,Universitas Gadjah Mada A,Seoul National University A,University of Chicago D,2,0,3,1
+9,University of Technology Jamaica A,University of Rochester B,City University of New York A,Hitotsubashi University A,3,0,2,1
+9,Tokai University B,Saxophone,Universitas Terbuka A,Afeka College of Engineering A,2,0,1,3
+9,Universitas Diponegoro B,Yogyakarta State University A,Colgate University C,Akita International University A,0,1,2,3
+9,Vanderbilt University A,Fulbright University Vietnam A,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology A,National University of Science and Technology A,1,2,0,3
+9,Astana University A,Middlebury College B,University of Ghana B,Singapore Management University C,3,0,2,1
+9,Airlangga University A,Clemson University A,Osaka University A,Blowing,3,0,1,2
+9,Colgate University A,Universitas Indonesia B,University of Cape Town B,Amherst College B,0,1,3,2

@@ -1,0 +1,577 @@
+round_num,og,oo,cg,co,og_points,oo_points,cg_points,co_points
+1,University of Tokyo C,Pontificia Universidad Católica del Perú A,Universidad del Rosario A,Cornell University C,1,2,0,3
+1,Colgate University A,Nanyang Technological University A,University of Tokyo D,Edinburgh University Debates Union A,0,2,1,3
+1,Middlebury Debate society B,University of Malaya A,University of Sydney D,University of Sydney E,0,3,1,2
+1,University of the Philippines Diliman A,Stanford University B,University of Queensland B,Split Debating Union A,2,3,0,1
+1,Hart House A,Tel Aviv University A,"College Historical Society, Trinity College Dublin B",Hart House B,2,3,0,1
+1,Monash University C,University of Auckland A,Nazarbayev University A,De La Salle University A,2,3,0,1
+1,Macquarie University A,University of Zagreb A,University of Otago A,Singapore Management University A,2,3,1,0
+1,The Oxford Union A,University of St Andrews A,Universidad de Almería A,Harvard College D,3,2,0,1
+1,Atma Jaya Catholic University of Indonesia A,Cambridge Union Society D,University of Ottawa A,National Taiwan University A,1,2,3,0
+1,Duke University A,University of Chicago B,University of Auckland B,Monash University B,1,3,2,0
+1,University of New South Wales A,Yonsei University A,Universiti Teknologi MARA A,University of Western Australia A,3,1,0,2
+1,Lewis &amp; Clark College A,Davidson College A,Princeton University D,Universiti Teknologi MARA B,0,2,3,1
+1,University of Sydney C,ETH Zurich/University of Zurich A,Bangladesh University of Engineering and Technology A,Carleton University C,3,0,2,1
+1,Yale University D,University of Otago C,University of New South Wales C,Middlebury Debate society C,2,1,3,0
+1,University of Sydney B,Yale University B,Kwame Nkrumah University of Science and Technology A,"Hebrew University of Jerusalem, Israel A",3,2,0,1
+1,Glasgow University Union B,Bates College B,University of Aberdeen A,Tel Aviv University C,1,3,0,2
+1,Colgate University C,Ateneo de Manila University B,University of Belgrade A,Bangladesh University of Engineering and Technology B,1,3,0,2
+1,Brown University B,Diponegoro University A,"College Historical Society, Trinity College Dublin C",Yale University C,1,3,0,2
+1,University of Hong Kong B,University of Pennsylvania A,University of Bucharest A,Debattierklub Wien A,0,1,2,3
+1,University of Chicago A,Cambridge Union Society A,Williams College A,McGill Debating Union B,1,2,0,3
+1,University of California Berkeley A,Vanderbilt University B,Queen's Debating Union A,Ben-Gurion University of the Negev A,1,2,3,0
+1,Yale University A,London School of Economics D,Fordham University A,University of Alberta B,3,2,0,1
+1,Fordham University B,McGill Debating Union A,Independent A,University of Sofia B,0,3,2,1
+1,The Oxford Union B,University of Tokyo B,International Islamic University Malaysia B,Tel Aviv University D,2,3,1,0
+1,University College London D,Duke University B,University of Sydney F,University of Chicago C,0,3,2,1
+1,Carleton University A,Princeton University B,McGill Debating Union D,The Open University of Israel A,2,3,1,0
+1,Chulalongkorn University A,Brown University A,IT Bandung A,Ateneo de Manila University A,1,2,0,3
+1,Harvard College C,Kansas State University A,University of California Berkeley B,University of Hong Kong C,3,1,2,0
+1,London School of Economics C,Wheaton College B,London School of Economics B,Monash University A,2,0,3,1
+1,Reichman University A,Debattierklub Wien B,Chulalongkorn University B,Queen's Debating Union B,2,3,0,1
+1,Vanderbilt University C,Comillas A,Hart House C,Kwame Nkrumah University of Science and Technology B,0,3,1,2
+1,Universitas Airlangga A,Nanyang Technological University C,University of New South Wales B,Strathmore Debate Society A,1,2,3,0
+1,Imperial College London A,Harvard College A,Stanford University F,Gadjah Mada University A,2,3,0,1
+1,Nottingham Trent University B,University of Khartoum A,Cornell University A,University of New South Wales D,2,0,3,1
+1,"Symbiosis Law School, Pune A",University College London C,Trinity College Dublin University Philosophical Society C,Yale - NUS A,0,2,3,1
+1,Universitas Padjadjaran A,Stanford University A,University of Vermont A,University College Dublin Literary and Historical Society A,1,3,0,2
+1,University of Sofia A,University of Queensland A,Universiti Teknologi MARA C,University of Hong Kong A,3,1,2,0
+1,Cornell University B,Princeton University C,International Islamic University Malaysia A,Technion A,1,3,0,2
+1,University of Vermont C,Durham Debate A,University of Waterloo B,University of Western Ontario Debate Society C,1,3,0,2
+1,De La Salle University B,Copenhagen Debating Society A,Bates College A,Ben-Gurion University of the Negev B,1,2,3,0
+1,Cambridge Union Society B,Singapore Management University B,Alneelain University A,Ateneo de Manila University C,2,1,0,3
+1,Adelaide University A,Hobart &amp; William Smith A,University of Sydney A,University of Chicago E,1,2,3,0
+1,De La Salle University C,Wheaton College A,National University of Singapore C,Universidad de Chile A,0,1,3,2
+1,Bangladesh University of Engineering and Technology D,Victoria University of Wellington A,Carleton University B,University of Otago B,0,2,1,3
+1,Monash University D,University of Technology Sydney A,University of Hong Kong D,International Islamic University Malaysia C,2,3,1,0
+1,"College Historical Society, Trinity College Dublin A",Stanford University E,Edinburgh University Debates Union B,Stanford University G,2,3,0,1
+1,Cambridge Union Society C,Edinburgh University Debates Union C,Sciences Po Reims A,Harvard College E,2,0,1,3
+1,Trinity College Dublin University Philosophical Society A,Université du Québec à Montréal A,Bangladesh University of Engineering and Technology C,Nottingham Trent University C,3,1,2,0
+1,University College London B,London School of Economics A,McGill Debating Union C,University of Western Ontario Debate Society A,0,3,1,2
+1,The University of Melbourne A,King’s College London A,Stanford University D,Nanyang Technological University B,1,3,0,2
+1,Vanderbilt University D,Universitas Indonesia A,University of Wollongong A,Glasgow University Union A,1,3,0,2
+1,Alneelain University B,Australian National University A,University of Athens A,The Oxford Union C,0,3,1,2
+1,Trinity College Dublin University Philosophical Society B,National University of Singapore A,Tel Aviv University B,The University of Melbourne C,0,3,1,2
+1,Berlin Debating Union A,National University of Singapore B,Copenhagen Debating Society B,University of National and World Economy A,1,3,0,2
+1,Imperial College London B,University of Auckland C,Korea University Debate Club A,Sciences Po Reims B,2,3,1,0
+1,University of Bucharest B,Vanderbilt University A,Swarthmore College B,University of Vermont B,2,3,1,0
+1,Reichman University B,Durham Debate B,University of Alberta A,Debate ITAM A,1,2,3,0
+1,University of Ghana A,The Oxford Union D,University of Chicago D,University of Coimbra A,1,3,2,0
+1,Harvard College B,Princeton University A,Colgate University B,University of Western Ontario Debate Society B,1,3,0,2
+1,Swarthmore College C,Bina Nusantara A,United States Air Force Academy A,Swarthmore College A,1,3,2,0
+1,ETH Zurich/University of Zurich B,Stanford University C,University of Tokyo A,ASDV Bonaparte A,2,3,1,0
+1,Middlebury Debate society A,University of Waterloo A,Australian National University B,University of Zagreb B,2,0,1,3
+1,"University of California, Los Angeles A",Leiden Debating Union A,University of Zagreb E,Sunway University A,1,0,3,2
+1,Universitas Udayana A,University of Zagreb D,Sociedad de Debates de la Universidad Complutense de Madrid A,University of Zagreb C,0,3,1,2
+2,Durham Debate A,University of Otago B,National University of Singapore A,Stanford University E,1,0,3,2
+2,Nazarbayev University A,International Islamic University Malaysia A,Debate ITAM A,Copenhagen Debating Society B,1,2,3,0
+2,University College London C,"College Historical Society, Trinity College Dublin A",Universidad de Chile A,University of the Philippines Diliman A,1,2,0,3
+2,Universidad del Rosario A,Alneelain University B,Bangladesh University of Engineering and Technology D,Edinburgh University Debates Union B,3,0,1,2
+2,University of Sydney D,Universiti Teknologi MARA B,University of Tokyo C,Carleton University B,3,2,0,1
+2,Cambridge Union Society D,Nanyang Technological University B,Carleton University A,Imperial College London A,1,3,2,0
+2,University of Chicago B,Cornell University A,Bina Nusantara A,National University of Singapore B,0,2,1,3
+2,University of Vermont B,University of Vermont A,University of Hong Kong B,Chulalongkorn University B,1,3,2,0
+2,Hart House C,"University of California, Los Angeles A",Adelaide University A,McGill Debating Union D,1,0,3,2
+2,University of Auckland A,Trinity College Dublin University Philosophical Society C,McGill Debating Union B,Bates College A,2,0,3,1
+2,Université du Québec à Montréal A,University of California Berkeley A,The University of Melbourne A,Chulalongkorn University A,2,0,3,1
+2,Glasgow University Union A,Yale University C,Bangladesh University of Engineering and Technology B,University of Bucharest A,1,3,0,2
+2,Brown University A,ETH Zurich/University of Zurich B,Technion A,Macquarie University A,1,0,3,2
+2,Harvard College E,University of Sydney C,University of Auckland C,University of Zagreb A,1,2,0,3
+2,Yale - NUS A,Korea University Debate Club A,Hart House B,University of Athens A,2,1,3,0
+2,University of Otago A,University of Chicago C,De La Salle University B,University of Tokyo A,2,1,0,3
+2,De La Salle University A,Queen's Debating Union B,Harvard College B,McGill Debating Union C,2,0,3,1
+2,University of Zagreb C,The Oxford Union B,Cambridge Union Society C,Davidson College A,3,1,2,0
+2,University of California Berkeley B,Universiti Teknologi MARA C,University of St Andrews A,Reichman University A,1,2,3,0
+2,University of Technology Sydney A,Cornell University C,University of Zagreb D,Diponegoro University A,3,2,1,0
+2,McGill Debating Union A,University of Sydney B,Debattierklub Wien B,University of Alberta A,1,2,0,3
+2,National University of Singapore C,University of New South Wales B,The Oxford Union D,Harvard College A,0,2,1,3
+2,Wheaton College A,"Hebrew University of Jerusalem, Israel A",Atma Jaya Catholic University of Indonesia A,University of Ghana A,1,3,0,2
+2,ASDV Bonaparte A,The Open University of Israel A,Middlebury Debate society B,Kwame Nkrumah University of Science and Technology A,1,2,0,3
+2,Tel Aviv University C,Sunway University A,University of Western Australia A,Pontificia Universidad Católica del Perú A,0,1,3,2
+2,The Oxford Union C,Middlebury Debate society A,Yale University D,Bangladesh University of Engineering and Technology C,3,0,2,1
+2,University of Alberta B,University of New South Wales D,Vanderbilt University D,Sciences Po Reims A,2,0,1,3
+2,University of Queensland A,Universitas Airlangga A,Kansas State University A,Singapore Management University B,3,0,1,2
+2,Edinburgh University Debates Union C,IT Bandung A,Trinity College Dublin University Philosophical Society B,Stanford University D,2,1,3,0
+2,Cambridge Union Society A,Independent A,Hobart &amp; William Smith A,London School of Economics D,3,0,2,1
+2,Universitas Indonesia A,Harvard College C,Yale University A,London School of Economics B,0,2,1,3
+2,University of New South Wales C,Edinburgh University Debates Union A,Princeton University C,Stanford University B,0,2,1,3
+2,Tel Aviv University A,Debattierklub Wien A,Duke University B,Queen's Debating Union A,3,0,2,1
+2,Colgate University B,Strathmore Debate Society A,University College London B,Colgate University A,1,2,3,0
+2,Ateneo de Manila University C,University of Sofia A,University of Malaya A,Princeton University D,1,3,2,0
+2,University of Sofia B,Split Debating Union A,Monash University A,University of Tokyo D,3,1,2,0
+2,Stanford University C,Trinity College Dublin University Philosophical Society A,Australian National University A,London School of Economics A,0,2,1,3
+2,Yale University B,University of Sydney E,Victoria University of Wellington A,London School of Economics C,3,2,1,0
+2,The University of Melbourne C,University of Chicago D,Monash University D,Cambridge Union Society B,2,1,0,3
+2,University of Tokyo B,University of Zagreb B,Ateneo de Manila University B,Bates College B,1,3,2,0
+2,Comillas A,University of Sydney A,Princeton University B,University of Zagreb E,0,3,2,1
+2,University of Otago C,University of Hong Kong D,Berlin Debating Union A,Brown University B,2,1,3,0
+2,Ben-Gurion University of the Negev A,University of Hong Kong A,ETH Zurich/University of Zurich A,Universidad de Almería A,1,0,3,2
+2,Princeton University A,University of New South Wales A,Ateneo de Manila University A,Vanderbilt University A,2,1,3,0
+2,Copenhagen Debating Society A,University of National and World Economy A,University of Western Ontario Debate Society B,Monash University C,0,3,2,1
+2,Bangladesh University of Engineering and Technology A,University College Dublin Literary and Historical Society A,Hart House A,University of Bucharest B,3,1,2,0
+2,University of Western Ontario Debate Society C,University of Western Ontario Debate Society A,Nottingham Trent University B,University of Auckland B,3,2,0,1
+2,Durham Debate B,Kwame Nkrumah University of Science and Technology B,Nanyang Technological University A,Nanyang Technological University C,0,3,2,1
+2,University of Belgrade A,Universiti Teknologi MARA A,Ben-Gurion University of the Negev B,"Symbiosis Law School, Pune A",1,2,0,3
+2,Swarthmore College B,International Islamic University Malaysia B,Stanford University G,University of Vermont C,1,0,3,2
+2,National Taiwan University A,Universitas Udayana A,University College London D,University of Queensland B,3,0,2,1
+2,Yonsei University A,Australian National University B,University of Chicago A,Reichman University B,2,1,3,0
+2,"College Historical Society, Trinity College Dublin C",Lewis &amp; Clark College A,Swarthmore College A,University of Aberdeen A,1,2,3,0
+2,Stanford University F,Singapore Management University A,De La Salle University C,University of Wollongong A,3,1,2,0
+2,Stanford University A,University of Ottawa A,The Oxford Union A,King’s College London A,3,0,2,1
+2,University of Pennsylvania A,Harvard College D,Universitas Padjadjaran A,Sociedad de Debates de la Universidad Complutense de Madrid A,2,3,0,1
+2,University of Chicago E,Tel Aviv University D,Sciences Po Reims B,Leiden Debating Union A,3,0,2,1
+2,Tel Aviv University B,Glasgow University Union B,Duke University A,Cornell University B,0,2,1,3
+2,Carleton University C,Gadjah Mada University A,Colgate University C,Swarthmore College C,1,2,3,0
+2,United States Air Force Academy A,Imperial College London B,Vanderbilt University B,University of Sydney F,1,2,0,3
+2,University of Coimbra A,"College Historical Society, Trinity College Dublin B",University of Khartoum A,University of Waterloo B,1,0,2,3
+2,Monash University B,Fordham University A,Nottingham Trent University C,Vanderbilt University C,3,0,1,2
+2,University of Waterloo A,Alneelain University A,Middlebury Debate society C,Fordham University B,3,1,0,2
+2,University of Hong Kong C,Williams College A,International Islamic University Malaysia C,Wheaton College B,1,3,2,0
+3,Sociedad de Debates de la Universidad Complutense de Madrid A,Carleton University B,Middlebury Debate society A,Vanderbilt University D,1,0,3,2
+3,Hart House B,Yale University D,Imperial College London B,University of Queensland A,1,2,0,3
+3,Stanford University G,Hart House A,McGill Debating Union A,Colgate University C,1,2,3,0
+3,University of Western Ontario Debate Society B,Harvard College B,University of Sydney E,Carleton University A,1,2,3,0
+3,University of Ottawa A,Stanford University F,University of Pennsylvania A,Glasgow University Union B,0,1,3,2
+3,Singapore Management University B,Monash University B,Nanyang Technological University C,Williams College A,0,3,1,2
+3,Stanford University B,University of Alberta A,University of Zagreb A,University of Sofia A,0,2,1,3
+3,Duke University B,The Oxford Union C,Stanford University E,Cambridge Union Society A,1,3,2,0
+3,University of Queensland B,University of Vermont B,Singapore Management University A,Universitas Airlangga A,3,0,1,2
+3,University of Sydney A,McGill Debating Union B,Tel Aviv University A,University of Technology Sydney A,2,1,3,0
+3,University of Sydney F,University of Zagreb C,University of Auckland A,Trinity College Dublin University Philosophical Society A,1,2,0,3
+3,University of Chicago D,University of Auckland B,Bates College B,University of Waterloo A,3,2,1,0
+3,Chulalongkorn University B,Colgate University A,Alneelain University B,Universitas Udayana A,3,2,0,1
+3,Princeton University C,Sciences Po Reims A,Harvard College D,Adelaide University A,3,1,2,0
+3,University of Hong Kong D,Imperial College London A,Durham Debate B,Duke University A,1,2,0,3
+3,University of Vermont A,Bangladesh University of Engineering and Technology C,Monash University C,Université du Québec à Montréal A,1,2,3,0
+3,University of Zagreb D,University of Zagreb E,Durham Debate A,Cambridge Union Society C,1,2,0,3
+3,Edinburgh University Debates Union A,Cambridge Union Society B,University of the Philippines Diliman A,Cornell University A,3,0,1,2
+3,Debattierklub Wien B,Kwame Nkrumah University of Science and Technology A,"Symbiosis Law School, Pune A",University of Chicago B,2,0,1,3
+3,University of Wollongong A,University of Aberdeen A,University of Hong Kong A,Fordham University A,2,3,1,0
+3,Strathmore Debate Society A,Hart House C,Wheaton College A,Independent A,0,2,1,3
+3,Universiti Teknologi MARA B,Monash University A,National Taiwan University A,ETH Zurich/University of Zurich A,0,3,1,2
+3,Gadjah Mada University A,Yale - NUS A,University of Ghana A,University of New South Wales C,0,2,1,3
+3,University of Waterloo B,University College London B,The Oxford Union B,Comillas A,2,0,3,1
+3,Sunway University A,Swarthmore College A,Debattierklub Wien A,United States Air Force Academy A,1,0,3,2
+3,University of Zagreb B,London School of Economics B,London School of Economics A,Stanford University A,0,1,2,3
+3,Ben-Gurion University of the Negev B,Middlebury Debate society C,Wheaton College B,"College Historical Society, Trinity College Dublin B",2,0,1,3
+3,Universidad de Almería A,Universidad de Chile A,Vanderbilt University C,Nottingham Trent University B,0,3,1,2
+3,Princeton University B,Bangladesh University of Engineering and Technology A,University of National and World Economy A,Harvard College C,3,0,1,2
+3,The Oxford Union D,Cornell University B,King’s College London A,Bina Nusantara A,1,3,2,0
+3,Pontificia Universidad Católica del Perú A,Ateneo de Manila University C,University of Tokyo B,Hobart &amp; William Smith A,2,1,0,3
+3,McGill Debating Union D,University of California Berkeley B,University College London C,Brown University A,2,3,0,1
+3,University of Athens A,University of Tokyo C,University of Hong Kong C,University of California Berkeley A,3,2,1,0
+3,The Open University of Israel A,Carleton University C,Reichman University A,ETH Zurich/University of Zurich B,0,1,3,2
+3,University of Khartoum A,Sciences Po Reims B,Lewis &amp; Clark College A,De La Salle University C,0,3,1,2
+3,Debate ITAM A,De La Salle University A,Universitas Indonesia A,Stanford University C,1,2,0,3
+3,Australian National University B,Swarthmore College B,London School of Economics C,Vanderbilt University B,2,0,3,1
+3,Australian National University A,Bates College A,University of Sofia B,"College Historical Society, Trinity College Dublin A",1,2,3,0
+3,University of Malaya A,University of Western Australia A,University of Sydney B,University of Sydney C,2,0,3,1
+3,Leiden Debating Union A,University of Belgrade A,Queen's Debating Union B,Tel Aviv University B,1,0,2,3
+3,University of Auckland C,University of Vermont C,University of Alberta B,Trinity College Dublin University Philosophical Society C,1,2,0,3
+3,Edinburgh University Debates Union B,Tel Aviv University C,Split Debating Union A,University of Hong Kong B,2,3,1,0
+3,Bangladesh University of Engineering and Technology B,Fordham University B,Davidson College A,Copenhagen Debating Society A,1,2,0,3
+3,Universiti Teknologi MARA A,International Islamic University Malaysia C,Chulalongkorn University A,University College London D,1,0,2,3
+3,Kansas State University A,Monash University D,University of Bucharest B,Korea University Debate Club A,0,3,2,1
+3,University of Otago B,National University of Singapore C,University of Chicago E,Cambridge Union Society D,1,3,0,2
+3,International Islamic University Malaysia B,De La Salle University B,Reichman University B,Colgate University B,3,2,0,1
+3,Alneelain University A,Swarthmore College C,Brown University B,Universitas Padjadjaran A,1,2,3,0
+3,Queen's Debating Union A,University of Tokyo A,"Hebrew University of Jerusalem, Israel A",Berlin Debating Union A,3,1,2,0
+3,Ateneo de Manila University B,University of Western Ontario Debate Society C,Kwame Nkrumah University of Science and Technology B,University of New South Wales B,2,1,0,3
+3,Vanderbilt University A,Universidad del Rosario A,Diponegoro University A,University of Otago A,1,2,0,3
+3,Copenhagen Debating Society B,Stanford University D,Tel Aviv University D,Middlebury Debate society B,0,3,1,2
+3,University of New South Wales D,Bangladesh University of Engineering and Technology D,"University of California, Los Angeles A","College Historical Society, Trinity College Dublin C",0,1,3,2
+3,Yale University C,Technion A,Cornell University C,University of St Andrews A,1,2,0,3
+3,National University of Singapore B,Ateneo de Manila University A,Harvard College A,National University of Singapore A,2,3,1,0
+3,Nanyang Technological University A,Macquarie University A,University of New South Wales A,University of Chicago A,0,3,1,2
+3,IT Bandung A,University of Coimbra A,ASDV Bonaparte A,Nazarbayev University A,1,2,3,0
+3,London School of Economics D,Trinity College Dublin University Philosophical Society B,Glasgow University Union A,Victoria University of Wellington A,0,3,1,2
+3,Nanyang Technological University B,The Oxford Union A,Yale University B,Princeton University A,1,3,2,0
+3,International Islamic University Malaysia A,McGill Debating Union C,University of Chicago C,Edinburgh University Debates Union C,0,3,1,2
+3,University of Bucharest A,The University of Melbourne A,The University of Melbourne C,Universiti Teknologi MARA C,2,3,1,0
+3,University of Western Ontario Debate Society A,University of Sydney D,Harvard College E,Yale University A,0,3,2,1
+3,University of Tokyo D,Nottingham Trent University C,Ben-Gurion University of the Negev A,Atma Jaya Catholic University of Indonesia A,2,0,1,3
+3,University College Dublin Literary and Historical Society A,Princeton University D,University of Otago C,Yonsei University A,2,3,0,1
+4,Bangladesh University of Engineering and Technology C,London School of Economics C,Ateneo de Manila University C,Universidad del Rosario A,3,1,0,2
+4,King’s College London A,Debattierklub Wien A,Stanford University C,Trinity College Dublin University Philosophical Society B,3,0,2,1
+4,"Hebrew University of Jerusalem, Israel A",University of Otago A,University of Western Ontario Debate Society C,University of California Berkeley B,3,1,2,0
+4,Universiti Teknologi MARA C,Colgate University C,Edinburgh University Debates Union C,University of Vermont A,2,1,3,0
+4,McGill Debating Union C,The University of Melbourne C,Glasgow University Union B,University of Auckland B,2,1,3,0
+4,Kwame Nkrumah University of Science and Technology B,Reichman University A,Yale - NUS A,Monash University D,1,2,3,0
+4,Sciences Po Reims A,McGill Debating Union D,Cambridge Union Society D,Debattierklub Wien B,2,3,1,0
+4,Stanford University E,The University of Melbourne A,Macquarie University A,University of Sydney D,0,1,2,3
+4,Hobart &amp; William Smith A,Cornell University A,University of Queensland A,University of Malaya A,3,1,2,0
+4,Victoria University of Wellington A,University of Western Ontario Debate Society B,University College Dublin Literary and Historical Society A,Williams College A,1,0,2,3
+4,Harvard College D,University of the Philippines Diliman A,Stanford University B,Duke University B,3,2,0,1
+4,Vanderbilt University B,University of Alberta B,Universitas Airlangga A,University of Tokyo C,3,1,2,0
+4,Swarthmore College A,University of Tokyo D,University of Waterloo A,University College London B,2,0,1,3
+4,Universidad de Chile A,Duke University A,Cambridge Union Society B,Middlebury Debate society A,1,2,3,0
+4,National University of Singapore A,Monash University C,University of Sydney C,Yale University D,2,1,3,0
+4,Brown University B,Carleton University A,Fordham University B,Stanford University F,3,1,0,2
+4,Davidson College A,University of Wollongong A,Ben-Gurion University of the Negev A,Bangladesh University of Engineering and Technology D,0,1,2,3
+4,University of Queensland B,Nottingham Trent University B,ETH Zurich/University of Zurich B,Hart House C,3,0,1,2
+4,Tel Aviv University D,Reichman University B,University of Vermont B,Wheaton College B,1,2,0,3
+4,Bates College B,Vanderbilt University D,Yonsei University A,Imperial College London B,3,2,0,1
+4,London School of Economics A,Trinity College Dublin University Philosophical Society A,National University of Singapore B,University of Sydney B,2,1,0,3
+4,International Islamic University Malaysia C,University of Hong Kong C,The Open University of Israel A,Kansas State University A,3,0,1,2
+4,Bates College A,University of Chicago A,University of Zagreb B,National University of Singapore C,1,3,2,0
+4,"College Historical Society, Trinity College Dublin B",Kwame Nkrumah University of Science and Technology A,Swarthmore College C,Wheaton College A,0,2,3,1
+4,London School of Economics B,University of Sofia B,Cornell University B,McGill Debating Union A,2,0,1,3
+4,Fordham University A,Copenhagen Debating Society B,Swing C,Swing B,3,1,0,2
+4,Cornell University C,Yale University A,Tel Aviv University C,University of New South Wales A,1,3,0,2
+4,University of Sydney E,Queen's Debating Union A,University of Zagreb C,Princeton University C,1,2,0,3
+4,Colgate University B,University of Hong Kong B,Leiden Debating Union A,International Islamic University Malaysia A,0,3,1,2
+4,Adelaide University A,University of Bucharest B,Vanderbilt University A,University of Auckland C,3,2,0,1
+4,Harvard College A,Technion A,University of Zagreb A,Ateneo de Manila University B,3,1,2,0
+4,Queen's Debating Union B,"College Historical Society, Trinity College Dublin C",Carleton University C,Universitas Indonesia A,3,2,1,0
+4,University of St Andrews A,University of New South Wales B,The Oxford Union C,Princeton University B,0,2,1,3
+4,Nottingham Trent University C,Nazarbayev University A,University of New South Wales D,University of Belgrade A,3,1,2,0
+4,Edinburgh University Debates Union B,De La Salle University C,Brown University A,University of Ghana A,1,3,0,2
+4,Ateneo de Manila University A,Stanford University A,University of Sofia A,Tel Aviv University A,3,2,0,1
+4,Monash University A,University of New South Wales C,University of Chicago B,Harvard College B,0,2,1,3
+4,Diponegoro University A,Chulalongkorn University B,Singapore Management University B,University of Hong Kong D,3,0,2,1
+4,Glasgow University Union A,"Symbiosis Law School, Pune A",University of Otago B,Nanyang Technological University A,3,1,0,2
+4,Bina Nusantara A,University of Athens A,Imperial College London A,Durham Debate A,3,1,2,0
+4,Singapore Management University A,Middlebury Debate society B,Universitas Udayana A,Durham Debate B,3,2,0,1
+4,University of Alberta A,University of Sydney A,Edinburgh University Debates Union A,The Oxford Union A,2,3,1,0
+4,University of Tokyo A,University of Waterloo B,De La Salle University A,University of Zagreb D,3,1,0,2
+4,University of Western Australia A,Hart House B,Princeton University A,Bangladesh University of Engineering and Technology A,3,1,2,0
+4,Tel Aviv University B,Atma Jaya Catholic University of Indonesia A,Sunway University A,University of Tokyo B,3,0,2,1
+4,Nanyang Technological University C,Berlin Debating Union A,University of Western Ontario Debate Society A,"University of California, Los Angeles A",2,0,3,1
+4,Middlebury Debate society C,Universitas Padjadjaran A,University of California Berkeley A,Swing A,1,0,3,2
+4,ETH Zurich/University of Zurich A,University College London D,Copenhagen Debating Society A,The Oxford Union D,0,1,3,2
+4,Trinity College Dublin University Philosophical Society C,University of Sydney F,Monash University B,The Oxford Union B,2,1,0,3
+4,University of National and World Economy A,University of Bucharest A,Yale University C,University of Pennsylvania A,0,2,1,3
+4,ASDV Bonaparte A,Debate ITAM A,Comillas A,Australian National University B,2,3,0,1
+4,Stanford University D,Lewis &amp; Clark College A,Gadjah Mada University A,University College London C,1,3,2,0
+4,Carleton University B,Ben-Gurion University of the Negev B,Strathmore Debate Society A,Swarthmore College B,0,1,2,3
+4,University of Zagreb E,Harvard College E,University of Technology Sydney A,University of Chicago D,1,3,2,0
+4,University of Aberdeen A,Vanderbilt University C,Universiti Teknologi MARA B,Universiti Teknologi MARA A,3,1,0,2
+4,McGill Debating Union B,Cambridge Union Society C,Harvard College C,Yale University B,3,2,0,1
+4,Chulalongkorn University A,National Taiwan University A,"College Historical Society, Trinity College Dublin A",International Islamic University Malaysia B,3,1,0,2
+4,Split Debating Union A,Bangladesh University of Engineering and Technology B,University of Coimbra A,De La Salle University B,2,0,1,3
+4,University of Chicago C,University of Chicago E,London School of Economics D,University of Ottawa A,2,3,1,0
+4,Independent A,Stanford University G,Cambridge Union Society A,University of Auckland A,3,0,2,1
+4,Princeton University D,Pontificia Universidad Católica del Perú A,Nanyang Technological University B,Hart House A,1,2,0,3
+4,Sciences Po Reims B,United States Air Force Academy A,University of Vermont C,Australian National University A,2,0,1,3
+4,Korea University Debate Club A,Sociedad de Debates de la Universidad Complutense de Madrid A,Université du Québec à Montréal A,University of Otago C,1,3,0,2
+4,University of Hong Kong A,Universidad de Almería A,Colgate University A,IT Bandung A,0,1,2,3
+5,University of Hong Kong A,University of Belgrade A,University of Vermont B,Alneelain University B,3,1,2,0
+5,Debattierklub Wien A,National University of Singapore C,Nanyang Technological University C,Victoria University of Wellington A,1,3,0,2
+5,University College London C,University of Otago B,Vanderbilt University C,University of Coimbra A,1,3,2,0
+5,Harvard College A,Tel Aviv University A,University of Alberta A,University of Sydney B,1,3,0,2
+5,Sciences Po Reims A,Brown University B,The Oxford Union D,Duke University A,2,1,3,0
+5,University of Waterloo B,University of Chicago E,University of Vermont C,Lewis &amp; Clark College A,2,3,0,1
+5,University of Athens A,ETH Zurich/University of Zurich B,University of Chicago C,Swarthmore College A,2,1,3,0
+5,Universitas Udayana A,Copenhagen Debating Society B,Middlebury Debate society C,Universitas Padjadjaran A,2,1,0,3
+5,Kansas State University A,Colgate University A,Wheaton College A,University of New South Wales D,1,0,3,2
+5,University of the Philippines Diliman A,University of Sydney E,Independent A,National University of Singapore A,2,1,0,3
+5,University of Ottawa A,The Open University of Israel A,University of Tokyo D,Ben-Gurion University of the Negev B,1,3,2,0
+5,University of Hong Kong C,Nazarbayev University A,Davidson College A,Alneelain University A,1,3,2,0
+5,Bates College B,Adelaide University A,University of Chicago B,De La Salle University C,1,2,3,0
+5,Bangladesh University of Engineering and Technology B,University of Wollongong A,Chulalongkorn University B,Reichman University B,1,3,0,2
+5,Yale - NUS A,Yale University A,Glasgow University Union B,University of Bucharest A,0,2,3,1
+5,Yale University C,University of Queensland B,Trinity College Dublin University Philosophical Society B,Monash University C,1,0,2,3
+5,United States Air Force Academy A,National Taiwan University A,ETH Zurich/University of Zurich A,De La Salle University A,1,2,0,3
+5,Australian National University A,University of Sofia B,Trinity College Dublin University Philosophical Society C,University of Zagreb B,3,1,0,2
+5,Carleton University B,Colgate University B,Tel Aviv University D,University of Khartoum A,3,1,2,0
+5,University of Sydney C,University of Pennsylvania A,Trinity College Dublin University Philosophical Society A,Cambridge Union Society C,3,1,2,0
+5,Hobart &amp; William Smith A,McGill Debating Union B,London School of Economics A,University of Sydney D,2,0,1,3
+5,University of New South Wales B,McGill Debating Union A,Princeton University C,King’s College London A,2,1,3,0
+5,Vanderbilt University D,The University of Melbourne C,Stanford University F,University of Aberdeen A,0,3,2,1
+5,University of Zagreb A,London School of Economics B,University of Chicago A,Harvard College D,2,3,0,1
+5,University of California Berkeley A,University of Waterloo A,Fordham University A,Vanderbilt University A,1,3,0,2
+5,University of Zagreb D,Bates College A,University of Malaya A,Debate ITAM A,1,3,0,2
+5,Technion A,Bangladesh University of Engineering and Technology C,Cornell University B,The University of Melbourne A,2,0,1,3
+5,Williams College A,McGill Debating Union D,Stanford University C,Copenhagen Debating Society A,1,3,0,2
+5,International Islamic University Malaysia B,Cambridge Union Society D,University College London B,Cornell University C,0,3,1,2
+5,University of Tokyo A,University of St Andrews A,Pontificia Universidad Católica del Perú A,National University of Singapore B,1,2,3,0
+5,Ateneo de Manila University C,Tel Aviv University C,Middlebury Debate society A,Colgate University C,2,3,1,0
+5,University of Otago A,University of Zagreb C,Bina Nusantara A,Princeton University A,1,3,0,2
+5,University of Zagreb E,Tel Aviv University B,Duke University B,Ateneo de Manila University B,2,1,3,0
+5,Hart House B,Monash University B,University of Bucharest B,Imperial College London A,2,1,0,3
+5,University of Sydney F,Sciences Po Reims B,University College Dublin Literary and Historical Society A,Princeton University D,2,3,0,1
+5,University of Western Ontario Debate Society A,Chulalongkorn University A,McGill Debating Union C,Harvard College C,0,2,3,1
+5,University of Tokyo C,"College Historical Society, Trinity College Dublin B",Leiden Debating Union A,Universiti Teknologi MARA B,0,2,1,3
+5,Yonsei University A,"College Historical Society, Trinity College Dublin A",Carleton University C,University of Vermont A,2,3,1,0
+5,Kwame Nkrumah University of Science and Technology A,Carleton University A,Debattierklub Wien B,International Islamic University Malaysia C,1,2,3,0
+5,Reichman University A,Cambridge Union Society A,Kwame Nkrumah University of Science and Technology B,Edinburgh University Debates Union C,1,3,0,2
+5,"University of California, Los Angeles A",Universitas Airlangga A,Singapore Management University A,Stanford University G,3,1,0,2
+5,Universidad del Rosario A,University of New South Wales C,The Oxford Union A,University of Western Ontario Debate Society C,1,2,3,0
+5,Monash University A,Vanderbilt University B,Universiti Teknologi MARA C,Nanyang Technological University B,1,2,0,3
+5,Cornell University A,University of Technology Sydney A,University of Western Australia A,Yale University B,1,0,2,3
+5,Universiti Teknologi MARA A,Swarthmore College B,University of Auckland C,Monash University D,1,0,3,2
+5,"Hebrew University of Jerusalem, Israel A",Harvard College B,University of Queensland A,The Oxford Union C,3,1,0,2
+5,University of Hong Kong B,Split Debating Union A,IT Bandung A,University of Western Ontario Debate Society B,1,2,3,0
+5,University of Auckland B,Gadjah Mada University A,Brown University A,University of Tokyo B,0,1,3,2
+5,Edinburgh University Debates Union A,Macquarie University A,University of Sofia A,Cambridge Union Society B,1,2,3,0
+5,Sunway University A,University of Ghana A,University of Chicago D,Diponegoro University A,1,2,3,0
+5,De La Salle University B,Universidad de Chile A,Swarthmore College C,London School of Economics C,3,2,0,1
+5,Universidad de Almería A,Durham Debate B,Université du Québec à Montréal A,Universitas Indonesia A,2,1,0,3
+5,University of Alberta B,Ben-Gurion University of the Negev A,Comillas A,Middlebury Debate society B,1,2,3,0
+5,University of Hong Kong D,Nottingham Trent University C,Stanford University D,Atma Jaya Catholic University of Indonesia A,1,3,0,2
+5,Ateneo de Manila University A,Princeton University B,Stanford University A,University of Sydney A,3,2,1,0
+5,University of Auckland A,ASDV Bonaparte A,Stanford University B,University of National and World Economy A,1,0,2,3
+5,Harvard College E,Hart House A,Queen's Debating Union A,The Oxford Union B,1,3,0,2
+5,Bangladesh University of Engineering and Technology A,Edinburgh University Debates Union B,Singapore Management University B,Imperial College London B,1,3,0,2
+5,University of Otago C,Australian National University B,"Symbiosis Law School, Pune A",International Islamic University Malaysia A,1,2,3,0
+5,Wheaton College B,Nottingham Trent University B,Fordham University B,Durham Debate A,0,1,2,3
+5,Korea University Debate Club A,Berlin Debating Union A,London School of Economics D,Strathmore Debate Society A,1,3,2,0
+5,Queen's Debating Union B,Yale University D,University College London D,Sociedad de Debates de la Universidad Complutense de Madrid A,1,3,0,2
+5,University of New South Wales A,Glasgow University Union A,Stanford University E,University of California Berkeley B,3,2,1,0
+5,Nanyang Technological University A,Bangladesh University of Engineering and Technology D,"College Historical Society, Trinity College Dublin C",Hart House C,2,1,0,3
+6,Tel Aviv University A,Princeton University C,Princeton University B,Ateneo de Manila University A,2,1,0,3
+6,Lewis &amp; Clark College A,London School of Economics C,Split Debating Union A,Debattierklub Wien A,0,2,1,3
+6,Nottingham Trent University B,Carleton University C,University of Alberta B,"College Historical Society, Trinity College Dublin B",0,3,2,1
+6,Hart House A,University of Sydney D,University of Sydney B,Stanford University A,0,3,1,2
+6,University of Tokyo D,University of California Berkeley A,University of Auckland B,Universidad de Almería A,2,1,3,0
+6,"Symbiosis Law School, Pune A",Trinity College Dublin University Philosophical Society C,University of Technology Sydney A,Tel Aviv University C,2,1,3,0
+6,Stanford University E,Nanyang Technological University A,University of Otago A,Brown University B,1,3,2,0
+6,Swarthmore College A,ETH Zurich/University of Zurich A,Reichman University B,University of Hong Kong D,3,0,1,2
+6,Middlebury Debate society A,Universiti Teknologi MARA C,Universitas Airlangga A,Bangladesh University of Engineering and Technology D,1,3,0,2
+6,Ben-Gurion University of the Negev B,Fordham University A,Universitas Udayana A,Université du Québec à Montréal A,2,3,0,1
+6,King’s College London A,University of Chicago D,Hart House C,National University of Singapore C,3,1,2,0
+6,Cornell University C,National University of Singapore B,Princeton University D,University of Sofia B,0,1,2,3
+6,University of New South Wales C,The Oxford Union D,Copenhagen Debating Society A,University of Western Australia A,1,3,0,2
+6,University of Chicago B,University of the Philippines Diliman A,Harvard College B,Cambridge Union Society A,1,3,0,2
+6,Cornell University A,Imperial College London A,Debate ITAM A,Cornell University B,3,0,2,1
+6,University of Sydney A,The Oxford Union B,Sciences Po Reims B,London School of Economics A,3,0,1,2
+6,Harvard College C,Reichman University A,"University of California, Los Angeles A",Stanford University F,1,2,3,0
+6,University of Malaya A,University of Otago C,Stanford University G,Monash University B,3,0,1,2
+6,Durham Debate A,University of Queensland B,Ateneo de Manila University B,Bina Nusantara A,0,1,3,2
+6,Queen's Debating Union A,Nanyang Technological University B,Princeton University A,Cambridge Union Society D,2,1,3,0
+6,Australian National University B,De La Salle University C,Bangladesh University of Engineering and Technology A,University of Auckland A,1,0,2,3
+6,University of Bucharest A,Glasgow University Union A,University of Sydney F,University of Chicago A,3,2,0,1
+6,University of Auckland C,University of Western Ontario Debate Society C,Yale University C,Tel Aviv University B,0,2,1,3
+6,Strathmore Debate Society A,University of Vermont B,Universitas Padjadjaran A,University College London C,3,1,0,2
+6,The Oxford Union A,Harvard College A,National University of Singapore A,University of Zagreb A,2,3,0,1
+6,Alneelain University A,University of Hong Kong C,University of Belgrade A,University of Tokyo C,2,0,1,3
+6,University of Tokyo B,University of Aberdeen A,Sunway University A,Queen's Debating Union B,3,0,1,2
+6,University of Chicago E,Williams College A,Edinburgh University Debates Union C,Sciences Po Reims A,1,2,3,0
+6,London School of Economics D,University of Bucharest B,University of Wollongong A,International Islamic University Malaysia B,3,0,1,2
+6,University of Ghana A,Yale - NUS A,Vanderbilt University B,Debattierklub Wien B,2,3,0,1
+6,Macquarie University A,Yale University B,McGill Debating Union D,Trinity College Dublin University Philosophical Society A,1,3,0,2
+6,University of Sofia A,Hobart &amp; William Smith A,University of Sydney C,McGill Debating Union A,2,1,0,3
+6,The University of Melbourne A,The Oxford Union C,Pontificia Universidad Católica del Perú A,Australian National University A,1,2,3,0
+6,Durham Debate B,Bangladesh University of Engineering and Technology B,University of Ottawa A,Stanford University D,0,2,1,3
+6,Tel Aviv University D,Wheaton College B,International Islamic University Malaysia A,Chulalongkorn University B,1,2,3,0
+6,Carleton University A,Monash University D,University of Athens A,National Taiwan University A,2,1,3,0
+6,McGill Debating Union C,Edinburgh University Debates Union A,Harvard College D,McGill Debating Union B,1,3,0,2
+6,Victoria University of Wellington A,University College London B,Bangladesh University of Engineering and Technology C,University of Zagreb D,1,0,2,3
+6,Leiden Debating Union A,University of Hong Kong A,University of Coimbra A,Colgate University A,2,3,1,0
+6,Middlebury Debate society B,University of Vermont A,Colgate University B,Davidson College A,1,3,0,2
+6,Cambridge Union Society B,University of Chicago C,Universidad del Rosario A,Independent A,3,2,1,0
+6,University of St Andrews A,University of Alberta A,University of Zagreb C,Technion A,0,1,3,2
+6,London School of Economics B,Glasgow University Union B,University of New South Wales B,"Hebrew University of Jerusalem, Israel A",3,1,2,0
+6,Vanderbilt University A,Diponegoro University A,Universitas Indonesia A,University College London D,1,0,2,3
+6,Duke University A,Ateneo de Manila University C,University of Waterloo A,Monash University A,3,2,0,1
+6,Nanyang Technological University C,Fordham University B,Vanderbilt University D,The Open University of Israel A,3,0,1,2
+6,Imperial College London B,Comillas A,"College Historical Society, Trinity College Dublin A",University of Otago B,1,0,3,2
+6,International Islamic University Malaysia C,Singapore Management University B,University of Western Ontario Debate Society B,Carleton University B,0,2,3,1
+6,University of New South Wales D,Colgate University C,Korea University Debate Club A,Kansas State University A,2,3,0,1
+6,Universiti Teknologi MARA B,Ben-Gurion University of the Negev A,University of California Berkeley B,Kwame Nkrumah University of Science and Technology B,3,1,0,2
+6,Stanford University B,De La Salle University A,Universidad de Chile A,Edinburgh University Debates Union B,3,2,0,1
+6,Yale University D,Adelaide University A,Chulalongkorn University A,University of Sydney E,1,3,0,2
+6,Berlin Debating Union A,Hart House B,Sociedad de Debates de la Universidad Complutense de Madrid A,IT Bandung A,1,2,0,3
+6,Vanderbilt University C,ASDV Bonaparte A,Universiti Teknologi MARA A,University of Hong Kong B,2,1,3,0
+6,Monash University C,Harvard College E,Yale University A,Bates College A,0,3,2,1
+6,University of Vermont C,Swarthmore College C,Gadjah Mada University A,United States Air Force Academy A,2,1,3,0
+6,Stanford University C,University of Western Ontario Debate Society A,Bates College B,University of Waterloo B,3,2,0,1
+6,Atma Jaya Catholic University of Indonesia A,Yonsei University A,ETH Zurich/University of Zurich B,Kwame Nkrumah University of Science and Technology A,1,0,2,3
+6,Swarthmore College B,"College Historical Society, Trinity College Dublin C",Nazarbayev University A,Singapore Management University A,0,1,3,2
+6,University of Queensland A,Trinity College Dublin University Philosophical Society B,Cambridge Union Society C,University of Zagreb E,1,0,3,2
+6,University of Khartoum A,Middlebury Debate society C,Alneelain University B,Copenhagen Debating Society B,0,3,2,1
+6,Duke University B,University of Zagreb B,University of New South Wales A,University of Pennsylvania A,1,2,3,0
+6,Brown University A,University College Dublin Literary and Historical Society A,Nottingham Trent University C,Wheaton College A,2,3,0,1
+6,University of National and World Economy A,De La Salle University B,University of Tokyo A,The University of Melbourne C,3,2,1,0
+7,Ben-Gurion University of the Negev A,Vanderbilt University D,Lewis &amp; Clark College A,University College London B,0,2,1,3
+7,Debattierklub Wien B,Bina Nusantara A,University of Waterloo B,Stanford University E,1,3,0,2
+7,National University of Singapore B,Brown University A,University of Western Ontario Debate Society A,Universidad del Rosario A,2,3,1,0
+7,University of Chicago A,University of Auckland A,University of Pennsylvania A,"Symbiosis Law School, Pune A",1,3,0,2
+7,Universitas Padjadjaran A,Korea University Debate Club A,Swarthmore College B,University of Vermont B,1,3,2,0
+7,National University of Singapore A,Duke University B,University of Zagreb E,University of Technology Sydney A,2,3,1,0
+7,Princeton University A,Edinburgh University Debates Union C,Adelaide University A,The University of Melbourne A,1,3,0,2
+7,Colgate University A,Tel Aviv University D,Ben-Gurion University of the Negev B,Nottingham Trent University B,0,3,1,2
+7,The Open University of Israel A,University of Auckland B,Colgate University C,University of Auckland C,1,3,0,2
+7,Wheaton College A,Sunway University A,Brown University B,University of Queensland B,0,3,1,2
+7,The Oxford Union C,"Hebrew University of Jerusalem, Israel A",Harvard College E,Princeton University B,1,3,0,2
+7,University of Zagreb B,University of Bucharest A,Cornell University A,Glasgow University Union B,2,3,0,1
+7,Cambridge Union Society A,University of Zagreb A,Technion A,Yale University A,1,2,0,3
+7,IT Bandung A,Tel Aviv University B,Glasgow University Union A,McGill Debating Union C,1,2,0,3
+7,Williams College A,Debate ITAM A,Australian National University A,De La Salle University B,1,2,3,0
+7,Stanford University A,University of Sydney B,McGill Debating Union A,Princeton University C,1,2,0,3
+7,Gadjah Mada University A,Yale University C,Queen's Debating Union B,Nanyang Technological University C,0,3,2,1
+7,University of New South Wales B,University of New South Wales A,Trinity College Dublin University Philosophical Society A,University of Sydney A,0,1,2,3
+7,Chulalongkorn University B,Universitas Udayana A,Copenhagen Debating Society B,University of Khartoum A,2,1,0,3
+7,Stanford University D,University of Tokyo D,ASDV Bonaparte A,Singapore Management University B,2,1,3,0
+7,Harvard College B,Monash University C,University of Chicago E,University of Queensland A,2,1,0,3
+7,Fordham University A,University of Hong Kong B,University of California Berkeley A,"College Historical Society, Trinity College Dublin C",0,2,3,1
+7,University of Western Australia A,Cambridge Union Society C,University of National and World Economy A,Macquarie University A,1,0,3,2
+7,Kwame Nkrumah University of Science and Technology B,Bangladesh University of Engineering and Technology A,Monash University A,University of Vermont C,2,3,1,0
+7,Middlebury Debate society C,Université du Québec à Montréal A,Durham Debate B,Alneelain University A,2,3,0,1
+7,University College London D,Edinburgh University Debates Union B,Imperial College London A,Vanderbilt University C,2,1,0,3
+7,Singapore Management University A,Strathmore Debate Society A,University of Hong Kong D,University of Hong Kong A,2,0,3,1
+7,Tel Aviv University C,Stanford University G,Swarthmore College A,Australian National University B,0,1,2,3
+7,University of Bucharest B,Carleton University B,Wheaton College B,Bangladesh University of Engineering and Technology B,2,1,0,3
+7,Nottingham Trent University C,Middlebury Debate society A,De La Salle University C,University of Alberta B,0,2,1,3
+7,Diponegoro University A,Reichman University B,Universidad de Almería A,Universitas Airlangga A,1,3,0,2
+7,Harvard College D,Cornell University B,Monash University B,"College Historical Society, Trinity College Dublin A",0,3,2,1
+7,Trinity College Dublin University Philosophical Society B,Sciences Po Reims A,University of Otago B,Universiti Teknologi MARA C,1,2,3,0
+7,Pontificia Universidad Católica del Perú A,University of Sofia A,Yale University B,Harvard College A,1,3,0,2
+7,ETH Zurich/University of Zurich B,Stanford University F,Bangladesh University of Engineering and Technology D,Nazarbayev University A,1,3,0,2
+7,University of Zagreb C,London School of Economics A,King’s College London A,Hobart &amp; William Smith A,0,3,1,2
+7,University of Sydney E,Ateneo de Manila University B,University of Zagreb D,University of Alberta A,1,3,0,2
+7,Copenhagen Debating Society A,University of Athens A,Reichman University A,Yale University D,1,3,0,2
+7,Vanderbilt University B,Independent A,Monash University D,Universidad de Chile A,1,3,2,0
+7,Fordham University B,Kansas State University A,United States Air Force Academy A,Leiden Debating Union A,2,0,1,3
+7,McGill Debating Union B,"University of California, Los Angeles A",Hart House A,University of Sydney C,2,0,1,3
+7,Comillas A,International Islamic University Malaysia A,Vanderbilt University A,University of Wollongong A,1,3,2,0
+7,University of Belgrade A,Colgate University B,University of Hong Kong C,Alneelain University B,0,3,1,2
+7,London School of Economics C,Universitas Indonesia A,Ateneo de Manila University C,London School of Economics D,0,3,2,1
+7,Trinity College Dublin University Philosophical Society C,Chulalongkorn University A,Victoria University of Wellington A,Carleton University A,0,1,2,3
+7,The Oxford Union D,The Oxford Union A,University of the Philippines Diliman A,Edinburgh University Debates Union A,1,3,0,2
+7,Carleton University C,Imperial College London B,Cornell University C,Bates College B,0,2,1,3
+7,ETH Zurich/University of Zurich A,International Islamic University Malaysia C,Middlebury Debate society B,University of Ottawa A,1,0,3,2
+7,University of Coimbra A,Davidson College A,University of Tokyo C,University of Otago C,1,3,0,2
+7,McGill Debating Union D,Stanford University C,Debattierklub Wien A,University of New South Wales C,1,3,0,2
+7,University of Vermont A,Durham Debate A,National Taiwan University A,University of Waterloo A,1,2,3,0
+7,De La Salle University A,University of Otago A,University of St Andrews A,University of Tokyo A,0,1,2,3
+7,Nanyang Technological University B,Princeton University D,Duke University A,University of Chicago D,1,3,0,2
+7,Kwame Nkrumah University of Science and Technology A,University of Western Ontario Debate Society B,National University of Singapore C,University of Sydney F,2,0,1,3
+7,Bangladesh University of Engineering and Technology C,University of Malaya A,University of Tokyo B,University of Chicago C,0,3,1,2
+7,"College Historical Society, Trinity College Dublin B",University of California Berkeley B,University College London C,Yonsei University A,2,0,3,1
+7,Sciences Po Reims B,University of Chicago B,Bates College A,Hart House B,1,2,3,0
+7,University of Aberdeen A,Atma Jaya Catholic University of Indonesia A,University of New South Wales D,Swarthmore College C,1,3,2,0
+7,University of Sydney D,Ateneo de Manila University A,London School of Economics B,Tel Aviv University A,3,1,0,2
+7,University of Western Ontario Debate Society C,University of Ghana A,Universiti Teknologi MARA B,University College Dublin Literary and Historical Society A,1,2,0,3
+7,The Oxford Union B,Stanford University B,University of Sofia B,Yale - NUS A,3,0,2,1
+7,Hart House C,Cambridge Union Society B,Nanyang Technological University A,Queen's Debating Union A,1,3,0,2
+7,The University of Melbourne C,Harvard College C,Cambridge Union Society D,Universiti Teknologi MARA A,2,3,0,1
+7,Sociedad de Debates de la Universidad Complutense de Madrid A,International Islamic University Malaysia B,Berlin Debating Union A,Split Debating Union A,3,1,0,2
+8,Cornell University B,University of Western Australia A,Tel Aviv University B,University of Zagreb C,1,0,2,3
+8,Debate ITAM A,University of Queensland A,Yale - NUS A,Harvard College E,2,3,1,0
+8,Monash University B,Bates College B,University of Western Ontario Debate Society C,Bangladesh University of Engineering and Technology A,3,2,0,1
+8,Technion A,IT Bandung A,Yale University D,Harvard College B,1,2,0,3
+8,Imperial College London A,Stanford University D,Cornell University C,University of California Berkeley A,1,2,3,0
+8,National Taiwan University A,Swarthmore College A,De La Salle University A,Reichman University A,0,3,1,2
+8,University of Otago B,Stanford University E,University of Ghana A,Sciences Po Reims B,1,0,2,3
+8,Independent A,Copenhagen Debating Society A,Australian National University B,Glasgow University Union A,2,3,0,1
+8,Bangladesh University of Engineering and Technology D,University of Vermont C,University of Aberdeen A,University of Tokyo D,1,3,0,2
+8,University of Chicago D,University of Sydney F,Williams College A,Yale University C,2,3,1,0
+8,University of Vermont B,Alneelain University B,Colgate University A,University of Belgrade A,2,0,1,3
+8,University of Western Ontario Debate Society B,Korea University Debate Club A,"College Historical Society, Trinity College Dublin B",Fordham University B,2,3,0,1
+8,Princeton University D,Australian National University A,The University of Melbourne A,University of New South Wales B,0,3,2,1
+8,De La Salle University C,Tel Aviv University D,University of Vermont A,Lewis &amp; Clark College A,1,3,2,0
+8,Debattierklub Wien A,Universiti Teknologi MARA A,Debattierklub Wien B,Bangladesh University of Engineering and Technology C,3,2,0,1
+8,London School of Economics A,University of Sydney A,Harvard College A,Tel Aviv University A,2,0,1,3
+8,Universiti Teknologi MARA C,Vanderbilt University A,The Open University of Israel A,Middlebury Debate society A,1,3,0,2
+8,"College Historical Society, Trinity College Dublin A",University of Chicago A,De La Salle University B,Nanyang Technological University A,0,3,1,2
+8,University College London B,Nanyang Technological University C,Edinburgh University Debates Union B,Trinity College Dublin University Philosophical Society B,0,1,2,3
+8,University of Technology Sydney A,University of Tokyo B,Nanyang Technological University B,Ateneo de Manila University C,1,3,2,0
+8,Princeton University B,Trinity College Dublin University Philosophical Society A,Stanford University A,London School of Economics B,1,3,2,0
+8,University of Auckland B,University College London D,The University of Melbourne C,Sunway University A,1,0,2,3
+8,Universidad de Almería A,Chulalongkorn University B,University of Khartoum A,Universitas Padjadjaran A,1,2,3,0
+8,"College Historical Society, Trinity College Dublin C",University of Ottawa A,Diponegoro University A,Swarthmore College B,0,2,3,1
+8,University of California Berkeley B,University of Tokyo C,Kansas State University A,Middlebury Debate society C,3,0,2,1
+8,Ateneo de Manila University B,Queen's Debating Union A,Cambridge Union Society A,University of the Philippines Diliman A,3,2,0,1
+8,Stanford University G,Singapore Management University A,Durham Debate A,Vanderbilt University B,2,3,0,1
+8,University of Sofia B,National University of Singapore A,University of Auckland A,University of Malaya A,1,2,3,0
+8,University of Zagreb A,The Oxford Union B,University of Zagreb B,Duke University B,2,3,0,1
+8,Reichman University B,Leiden Debating Union A,London School of Economics C,Brown University B,1,3,0,2
+8,Universidad de Chile A,Wheaton College A,University of Hong Kong B,Carleton University C,3,1,0,2
+8,Davidson College A,University of Waterloo B,International Islamic University Malaysia B,Trinity College Dublin University Philosophical Society C,0,2,3,1
+8,Monash University A,University of New South Wales D,University of Otago C,Vanderbilt University D,3,2,0,1
+8,Nazarbayev University A,Duke University A,Imperial College London B,University of Chicago E,0,3,2,1
+8,Yale University A,University of Sydney C,"Hebrew University of Jerusalem, Israel A",Pontificia Universidad Católica del Perú A,1,0,3,2
+8,Cambridge Union Society C,"Symbiosis Law School, Pune A",Monash University C,Cornell University A,3,0,1,2
+8,Colgate University C,Middlebury Debate society B,University of Hong Kong A,Berlin Debating Union A,2,1,3,0
+8,National University of Singapore C,London School of Economics D,Bangladesh University of Engineering and Technology B,University of Western Ontario Debate Society A,1,2,0,3
+8,University of Alberta A,King’s College London A,University of New South Wales C,Hart House A,1,0,2,3
+8,University of Chicago C,University of Zagreb E,Harvard College C,Brown University A,1,0,2,3
+8,Wheaton College B,University of Coimbra A,International Islamic University Malaysia C,Fordham University A,2,3,1,0
+8,Copenhagen Debating Society B,University of Hong Kong C,Universitas Udayana A,Durham Debate B,2,3,0,1
+8,Bates College A,McGill Debating Union B,Cambridge Union Society B,The Oxford Union D,3,2,1,0
+8,Universitas Indonesia A,Victoria University of Wellington A,Sciences Po Reims A,University of Otago A,0,1,2,3
+8,Monash University D,University College London C,University of Queensland B,ASDV Bonaparte A,2,3,1,0
+8,Swarthmore College C,Singapore Management University B,Strathmore Debate Society A,Nottingham Trent University C,2,1,0,3
+8,Yale University B,Princeton University A,Macquarie University A,University of Chicago B,1,2,0,3
+8,Bina Nusantara A,Vanderbilt University C,University of Sydney E,Adelaide University A,1,2,0,3
+8,ETH Zurich/University of Zurich A,Ben-Gurion University of the Negev B,Alneelain University A,Colgate University B,3,0,1,2
+8,University of Sydney B,University of National and World Economy A,Hobart &amp; William Smith A,The Oxford Union A,3,2,1,0
+8,University of Zagreb D,Queen's Debating Union B,Kwame Nkrumah University of Science and Technology A,Stanford University B,0,2,3,1
+8,University College Dublin Literary and Historical Society A,University of Tokyo A,Glasgow University Union B,University of Athens A,3,1,2,0
+8,International Islamic University Malaysia A,University of Hong Kong D,Atma Jaya Catholic University of Indonesia A,Gadjah Mada University A,3,1,2,0
+8,University of Pennsylvania A,Kwame Nkrumah University of Science and Technology B,Harvard College D,Chulalongkorn University A,1,3,0,2
+8,McGill Debating Union D,Hart House C,Carleton University A,University of St Andrews A,0,2,1,3
+8,Split Debating Union A,University of Alberta B,Hart House B,University of Auckland C,2,1,0,3
+8,McGill Debating Union A,McGill Debating Union C,The Oxford Union C,University of New South Wales A,2,1,0,3
+8,Cambridge Union Society D,Universidad del Rosario A,Universiti Teknologi MARA B,ETH Zurich/University of Zurich B,1,2,0,3
+8,Stanford University F,Sociedad de Debates de la Universidad Complutense de Madrid A,National University of Singapore B,"University of California, Los Angeles A",1,0,3,2
+8,Edinburgh University Debates Union C,Edinburgh University Debates Union A,University of Bucharest A,Stanford University C,0,3,2,1
+8,University of Wollongong A,Yonsei University A,Nottingham Trent University B,University of Waterloo A,1,3,0,2
+8,Universitas Airlangga A,Comillas A,Tel Aviv University C,University of Bucharest B,2,3,0,1
+8,Princeton University C,Ateneo de Manila University A,University of Sydney D,University of Sofia A,0,1,2,3
+8,Université du Québec à Montréal A,United States Air Force Academy A,Carleton University B,Ben-Gurion University of the Negev A,0,2,3,1
+9,"Symbiosis Law School, Pune A",Atma Jaya Catholic University of Indonesia A,Imperial College London B,Edinburgh University Debates Union B,3,1,2,0
+9,University of Zagreb B,IT Bandung A,Harvard College C,University of Chicago A,0,2,3,1
+9,Harvard College B,Adelaide University A,University of Sydney F,National University of Singapore B,1,0,2,3
+9,Colgate University C,Harvard College D,Imperial College London A,Nottingham Trent University C,1,3,2,0
+9,Ateneo de Manila University A,University of Sofia A,Tel Aviv University A,University of Sydney D,1,3,2,0
+9,Ben-Gurion University of the Negev B,Universidad de Almería A,Colgate University A,University of Belgrade A,2,0,3,1
+9,Copenhagen Debating Society A,The Oxford Union D,Kwame Nkrumah University of Science and Technology A,University of the Philippines Diliman A,0,1,2,3
+9,Brown University A,McGill Debating Union C,Cambridge Union Society C,Debate ITAM A,2,3,1,0
+9,The Oxford Union A,University of Zagreb A,McGill Debating Union B,University of Auckland A,1,2,3,0
+9,University of Vermont B,Universitas Padjadjaran A,Fordham University A,International Islamic University Malaysia C,3,1,2,0
+9,University of New South Wales B,Tel Aviv University B,Cambridge Union Society B,London School of Economics B,1,2,0,3
+9,Victoria University of Wellington A,Monash University A,Yale University C,Universiti Teknologi MARA A,1,0,2,3
+9,University of Western Ontario Debate Society B,Debattierklub Wien B,Diponegoro University A,Trinity College Dublin University Philosophical Society C,2,3,0,1
+9,Singapore Management University B,University of Wollongong A,Ben-Gurion University of the Negev A,"College Historical Society, Trinity College Dublin B",3,2,1,0
+9,Monash University C,Stanford University B,Reichman University A,University of Sydney E,1,2,0,3
+9,Nanyang Technological University A,University of Otago B,Carleton University A,University of Western Ontario Debate Society A,3,2,0,1
+9,Macquarie University A,Sunway University A,University of Alberta A,International Islamic University Malaysia A,2,0,3,1
+9,London School of Economics C,Universiti Teknologi MARA B,University of Bucharest B,ETH Zurich/University of Zurich A,1,3,0,2
+9,University of Vermont C,"College Historical Society, Trinity College Dublin A",University of Hong Kong D,Nanyang Technological University C,0,3,1,2
+9,Nazarbayev University A,Cambridge Union Society D,Carleton University C,Universiti Teknologi MARA C,2,3,0,1
+9,Stanford University E,Brown University B,University of Waterloo B,University College London D,3,1,2,0
+9,Stanford University G,University of Queensland B,Universidad de Chile A,Tel Aviv University D,3,0,2,1
+9,King’s College London A,"University of California, Los Angeles A",University of Chicago C,Williams College A,1,2,0,3
+9,Princeton University A,University of Sydney C,Yale University B,Cornell University B,0,3,1,2
+9,Trinity College Dublin University Philosophical Society A,University of Sydney B,London School of Economics A,"Hebrew University of Jerusalem, Israel A",3,1,2,0
+9,University of Technology Sydney A,Leiden Debating Union A,Monash University D,Glasgow University Union A,3,1,0,2
+9,University of Waterloo A,University of Coimbra A,Fordham University B,Bangladesh University of Engineering and Technology B,2,3,0,1
+9,University of Chicago E,University of Zagreb D,University of New South Wales D,Korea University Debate Club A,0,1,3,2
+9,University of Bucharest A,Australian National University A,The Oxford Union B,Princeton University C,3,0,1,2
+9,Queen's Debating Union B,Debattierklub Wien A,University of Western Australia A,Trinity College Dublin University Philosophical Society B,1,3,2,0
+9,University of California Berkeley B,University of Vermont A,ASDV Bonaparte A,University of Tokyo D,2,0,1,3
+9,Bates College B,Yale - NUS A,Bina Nusantara A,Swarthmore College A,1,3,2,0
+9,Yale University D,Cornell University C,London School of Economics D,University of Auckland B,2,3,1,0
+9,University College London C,Stanford University F,Vanderbilt University A,McGill Debating Union D,2,3,1,0
+9,Monash University B,University of Otago A,Cornell University A,University of Chicago D,2,1,3,0
+9,Kwame Nkrumah University of Science and Technology B,Technion A,Nanyang Technological University B,Vanderbilt University C,3,1,2,0
+9,Kansas State University A,Swarthmore College B,University of Otago C,Berlin Debating Union A,2,1,0,3
+9,Australian National University B,Ateneo de Manila University C,National University of Singapore C,University of Alberta B,3,0,2,1
+9,University of New South Wales A,Pontificia Universidad Católica del Perú A,Edinburgh University Debates Union A,Stanford University A,3,0,1,2
+9,University of St Andrews A,Stanford University C,Duke University B,National University of Singapore A,3,0,1,2
+9,Sciences Po Reims B,Edinburgh University Debates Union C,University of New South Wales C,Queen's Debating Union A,2,1,0,3
+9,University College London B,Hart House B,National Taiwan University A,Carleton University B,0,3,2,1
+9,The Oxford Union C,University of Sofia B,University of Ghana A,University of Athens A,2,3,1,0
+9,Sociedad de Debates de la Universidad Complutense de Madrid A,Universitas Indonesia A,De La Salle University A,Middlebury Debate society A,3,1,0,2
+9,The University of Melbourne C,Cambridge Union Society A,Sciences Po Reims A,Princeton University D,3,2,0,1
+9,Davidson College A,Swarthmore College C,De La Salle University C,Middlebury Debate society B,2,0,3,1
+9,Bangladesh University of Engineering and Technology D,Durham Debate A,Wheaton College A,University of Ottawa A,0,2,1,3
+9,University College Dublin Literary and Historical Society A,Ateneo de Manila University B,Yale University A,Hart House A,0,2,3,1
+9,Strathmore Debate Society A,Alneelain University A,Université du Québec à Montréal A,University of Hong Kong C,3,2,0,1
+9,Nottingham Trent University B,University of Tokyo C,"College Historical Society, Trinity College Dublin C",Middlebury Debate society C,2,1,3,0
+9,University of California Berkeley A,Gadjah Mada University A,The Open University of Israel A,United States Air Force Academy A,1,2,0,3
+9,Universidad del Rosario A,Vanderbilt University B,Bangladesh University of Engineering and Technology C,Comillas A,3,1,2,0
+9,Reichman University B,Universitas Airlangga A,Yonsei University A,Vanderbilt University D,0,1,2,3
+9,University of Pennsylvania A,University of Hong Kong A,Stanford University D,University of Western Ontario Debate Society C,3,0,1,2
+9,Bates College A,University of National and World Economy A,University of Sydney A,Harvard College A,0,2,1,3
+9,Alneelain University B,Copenhagen Debating Society B,Durham Debate B,Universitas Udayana A,0,3,1,2
+9,Colgate University B,Tel Aviv University C,Lewis &amp; Clark College A,University of Aberdeen A,1,2,3,0
+9,Glasgow University Union B,Hobart &amp; William Smith A,The University of Melbourne A,Princeton University B,0,1,2,3
+9,Wheaton College B,University of Khartoum A,University of Hong Kong B,Chulalongkorn University B,3,2,1,0
+9,Hart House C,University of Tokyo B,University of Tokyo A,University of Malaya A,0,2,3,1
+9,University of Zagreb E,ETH Zurich/University of Zurich B,Chulalongkorn University A,Split Debating Union A,3,2,1,0
+9,University of Queensland A,University of Chicago B,McGill Debating Union A,University of Zagreb C,2,1,3,0
+9,De La Salle University B,International Islamic University Malaysia B,Singapore Management University A,Bangladesh University of Engineering and Technology A,2,3,1,0
+9,Harvard College E,University of Auckland C,Duke University A,Independent A,2,1,0,3

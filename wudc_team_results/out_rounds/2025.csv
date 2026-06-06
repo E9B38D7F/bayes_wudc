@@ -1,0 +1,28 @@
+round_num,round_name,og,oo,cg,co,og_progress,oo_progress,cg_progress,co_progress
+10,Partial Double-Octo Finals,University of New South Wales B,Berlin Debating Union A,Columbia University A,Princeton University E,true,false,true,false
+10,Partial Double-Octo Finals,King's College London A,London School of Economics A,"University of California, Berkeley A","University of California, Los Angeles A",true,true,false,false
+10,Partial Double-Octo Finals,University of Zagreb A,University of Pennsylvania B,Stanford University B,University of Oxford E,false,true,false,true
+10,Partial Double-Octo Finals,University of Oxford B,University of Chicago A,University of Sydney Union F,Princeton University A,false,true,false,true
+10,Partial Double-Octo Finals,Technion Debate Society A,University of Sydney Union H,Trinity College Dublin Philosophical Society A,Hart House Debating Club A,false,true,false,true
+10,Partial Double-Octo Finals,University of Sydney Union D,Yale University A,International Islamic University Malaysia A,Amherst College Gold,false,true,false,true
+10,Partial Double-Octo Finals,University of Chicago B,Edinburgh University Debates Union A,University of Pennsylvania C,Stanford University D,true,false,true,false
+10,Partial Double-Octo Finals,University of Pennsylvania A,University of Oxford D,The University of Tokyo A,Harvard College B,false,true,false,true
+11,Octo Finals,Princeton University A,University of Chicago A,McGill University C,University of Sydney Union B,false,true,false,true
+11,Octo Finals,University of Oxford C,Yale University A,Amherst College Gold,Open University of Israel A,true,true,false,false
+11,Octo Finals,Columbia University A,University of Sydney Union G,University of New South Wales B,University of Sydney Union A,false,true,false,true
+11,Octo Finals,Hart House Debating Club A,Princeton University D,University of Oxford A,University of Sydney Union H,false,true,true,false
+11,Octo Finals,University of New South Wales A,Harvard College A,London School of Economics A,King's College London A,true,true,false,false
+11,Octo Finals,University of Sydney Union C,Manchester Debating Union A,University of Oxford E,University of Pennsylvania B,true,true,false,false
+11,Octo Finals,Stanford University A,Bates College A,University of Chicago B,University of Pennsylvania C,true,true,false,false
+11,Octo Finals,University of Sydney Union E,University of Oxford D,Harvard College B,Dartmouth College A,true,false,false,true
+12,Quarter Finals,University of New South Wales A,Bates College A,Harvard College A,Stanford University A,false,true,false,true
+12,Quarter Finals,Princeton University D,University of Sydney Union B,University of Chicago A,University of Oxford A,false,true,true,false
+12,Quarter Finals,University of Sydney Union G,University of Sydney Union A,Dartmouth College A,University of Sydney Union E,false,true,true,false
+12,Quarter Finals,University of Sydney Union C,University of Oxford C,Manchester Debating Union A,Yale University A,true,true,false,false
+13,Semi Finals,Bates College A,Dartmouth College A,University of Sydney Union A,Stanford University A,true,true,false,false
+13,Semi Finals,University of Oxford C,University of Sydney Union B,University of Sydney Union C,University of Chicago A,true,true,false,false
+14,Grand Final,Bates College A,University of Sydney Union B,Dartmouth College A,University of Oxford C,false,false,true,false
+16,ESL Semi Finals,Pontificia Universidad Católica del Perú CG,Beijing Foreign Studies University A,University of Ljubljana A,Midlands State University B,false,true,true,false
+16,ESL Semi Finals,University of Malaya A,Ben Gurion University of The Negev A,Indian Institute of Technology Bombay A,Indira Gandhi National Open University A,false,true,true,false
+17,ESL Grand Final,Ben Gurion University of The Negev A,University of Ljubljana A,Indian Institute of Technology Bombay A,Beijing Foreign Studies University A,false,true,false,false
+19,EFL Grand Final,Universidad del Rosario D,University of São Paulo A,Instituto Tecnológico y de Estudios Superiores de Monterrey Campus Estado de México M,Universitas Bina Nusantara A,false,false,false,true

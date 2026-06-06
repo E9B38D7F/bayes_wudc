@@ -1,0 +1,28 @@
+round_num,round_name,og,oo,cg,co,og_progress,oo_progress,cg_progress,co_progress
+10,Partial Double-Octofinals,Cornell University A,McGill Debating Union B,Australian National University A,The Oxford Union A,false,false,true,true
+10,Partial Double-Octofinals,McGill Debating Union C,Harvard College C,Pontificia Universidad Católica del Perú A,University of Zagreb A,true,false,false,true
+10,Partial Double-Octofinals,University of Alberta A,National University of Singapore B,Sciences Po Reims B,Edinburgh University Debates Union A,false,true,false,true
+10,Partial Double-Octofinals,Hobart &amp; William Smith A,Ateneo de Manila University B,"Hebrew University of Jerusalem, Israel A",University of Tokyo A,true,false,false,true
+10,Partial Double-Octofinals,University of the Philippines Diliman A,The Oxford Union B,University of Sofia B,University of Sydney C,false,true,false,true
+10,Partial Double-Octofinals,London School of Economics B,University of Queensland A,Tel Aviv University B,National University of Singapore A,true,false,true,false
+10,Partial Double-Octofinals,Queen's Debating Union A,University of Sydney A,University of Chicago B,Hart House A,false,true,false,true
+10,Partial Double-Octofinals,University of St Andrews A,The University of Melbourne A,University of Sydney F,Bates College A,true,true,false,false
+11,Octofinals,University of St Andrews A,University of New South Wales A,The University of Melbourne A,Harvard College A,false,false,true,true
+11,Octofinals,Hart House A,University of Sydney D,Princeton University B,University of Sydney A,false,false,true,true
+11,Octofinals,University of Sofia A,Edinburgh University Debates Union A,University of National and World Economy A,National University of Singapore B,true,false,true,false
+11,Octofinals,Yale University A,The Oxford Union A,Australian National University A,Tel Aviv University A,false,true,false,true
+11,Octofinals,University of Tokyo A,Hobart &amp; William Smith A,London School of Economics A,Stanford University A,false,false,true,true
+11,Octofinals,Princeton University C,London School of Economics B,Ateneo de Manila University A,Tel Aviv University B,false,true,true,false
+11,Octofinals,University of Bucharest A,University of Sydney C,The Oxford Union B,University of Sydney B,false,false,true,true
+11,Octofinals,University of Zagreb A,McGill Debating Union C,McGill Debating Union A,Trinity College Dublin University Philosophical Society A,false,false,true,true
+12,Quarterfinals,McGill Debating Union A,Princeton University B,Trinity College Dublin University Philosophical Society A,University of Sydney A,false,true,false,true
+12,Quarterfinals,The Oxford Union B,The Oxford Union A,Tel Aviv University A,University of Sydney B,false,false,true,true
+12,Quarterfinals,London School of Economics B,London School of Economics A,Stanford University A,Ateneo de Manila University A,false,true,false,true
+12,Quarterfinals,The University of Melbourne A,University of Sofia A,University of National and World Economy A,Harvard College A,false,true,false,true
+13,Semifinals,Tel Aviv University A,London School of Economics A,University of Sydney B,Ateneo de Manila University A,true,false,false,true
+13,Semifinals,University of Sydney A,Princeton University B,University of Sofia A,Harvard College A,false,true,true,false
+14,Grand Final,University of Sofia A,Ateneo de Manila University A,Tel Aviv University A,Princeton University B,false,true,false,false
+15,ESL Semifinals,University of Ghana A,IT Bandung A,University of Tokyo B,Debattierklub Wien A,true,false,false,true
+15,ESL Semifinals,Bina Nusantara A,Kwame Nkrumah University of Science and Technology B,Kwame Nkrumah University of Science and Technology A,University of Zagreb C,false,false,true,true
+16,ESL Finals,Debattierklub Wien A,Kwame Nkrumah University of Science and Technology A,University of Ghana A,University of Zagreb C,true,false,false,false
+17,EFL Finals,Universidad del Rosario A,University of Athens A,University of Zagreb B,University of Zagreb E,false,false,true,false

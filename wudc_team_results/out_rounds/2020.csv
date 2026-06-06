@@ -1,0 +1,34 @@
+round_num,round_name,og,oo,cg,co,og_progress,oo_progress,cg_progress,co_progress
+10,Open Partial Double-Octofinals,University of Otago A,McGill University B,London School of Economics C,University of Durham A,true,false,false,true
+10,Open Partial Double-Octofinals,University of Oxford D,Australian National University A,University of Sydney Union F,Taylor's University B,false,true,true,false
+10,Open Partial Double-Octofinals,National University of Singapore A,Stanford University B,University of Hong Kong A,Stanford University A,true,true,false,false
+10,Open Partial Double-Octofinals,McGill University A,Macquarie University A,Princeton University C,University of Helsinki A,false,true,false,true
+10,Open Partial Double-Octofinals,Victoria University of Wellington A,University of Sydney Union D,University of Pennsylvania A,University of Bristol A,true,true,false,false
+10,Open Partial Double-Octofinals,University of Sydney Union B,Taylor's University A,University of Sydney Union A,University of Belgrade A,false,true,false,true
+10,Open Partial Double-Octofinals,Stanford University C,Symbiosis Law School Pune A,Princeton University D,Yale University E,true,false,true,false
+10,Open Partial Double-Octofinals,Ateneo de Manila University A,Institute of Business Administration at Dhaka University B,Australian National University C,Northeastern University USA A,true,true,false,false
+11,ESL Quarterfinals,University of the Witwatersrand A,Universidad a Distancia de Madrid A,Open University Israel A,Korea University A,false,false,true,true
+11,ESL Quarterfinals,Tel Aviv University B,Universiti Teknologi MARA A,North South University A,University of Belgrade B,true,false,true,false
+11,ESL Quarterfinals,International Islamic University Malaysia A,University of Malaya A,Berlin Debating Union C,International Christian University A,false,true,true,false
+11,ESL Quarterfinals,Solbridge International School A,Tel Aviv University C,Kwame Nkrumah University of Science and Technology B,Universiti Teknologi MARA B,true,true,false,false
+12,Open Octofinals,Princeton University D,University of Sydney Union E,Stanford University C,University of Melbourne A,false,true,false,true
+12,Open Octofinals,Stanford University B,University of Zagreb A,University College Dublin Literature &amp; Historical Society A,National University of Singapore A,true,true,false,false
+12,Open Octofinals,Yale University C,University of Belgrade A,University of Oxford C,Taylor's University A,false,true,true,false
+12,Open Octofinals,University of Oxford B,Harvard University A,Institute of Business Administration at Dhaka University B,Ateneo de Manila University A,false,true,false,true
+12,Open Octofinals,University of Sydney Union F,Yale University A,Australian National University A,Macquarie University B,false,true,false,true
+12,Open Octofinals,University of Sydney Union D,Victoria University of Wellington A,London School of Economics A,Hart House C,false,false,true,true
+12,Open Octofinals,Institute of Business Administration at Dhaka University A,Harvard University B,Macquarie University A,University of Helsinki A,true,true,false,false
+12,Open Octofinals,Backpack,Cambridge University A,University of Otago A,University of Durham A,true,true,false,false
+13,ESL Semifinals,University of Malaya A,Open University Israel A,Berlin Debating Union C,Korea University A,false,true,true,false
+13,ESL Semifinals,Tel Aviv University B,Tel Aviv University C,Solbridge International School A,North South University A,false,false,true,true
+14,EFL Semifinals,University of Macau B,Institut Teknologi Bandung A,Jagiellonian University A,Kyushu University B,false,true,false,true
+14,EFL Semifinals,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,Universidad del Rosario A,Universitas Indonesia A,Airlangga University A,true,true,false,false
+15,Open Quarterfinals,Cambridge University A,Harvard University B,Institute of Business Administration at Dhaka University A,Backpack,false,true,false,true
+15,Open Quarterfinals,London School of Economics A,Hart House C,Harvard University A,Ateneo de Manila University A,true,false,true,false
+15,Open Quarterfinals,Stanford University B,Yale University A,University of Zagreb A,Macquarie University B,false,true,false,true
+15,Open Quarterfinals,University of Sydney Union E,University of Melbourne A,University of Oxford C,University of Belgrade A,false,false,true,true
+16,Open Semifinals,Yale University A,Macquarie University B,Harvard University A,London School of Economics A,true,true,false,false
+16,Open Semifinals,University of Belgrade A,Backpack,Harvard University B,University of Oxford C,true,true,false,false
+17,EFL Grand Final,Universidad del Rosario A,Instituto Tecnologico de Monterrey Campus Estado de Mexico A,Kyushu University B,Institut Teknologi Bandung A,false,false,false,true
+18,ESL Grand Final,Solbridge International School A,North South University A,Berlin Debating Union C,Open University Israel A,false,false,false,true
+19,Open Grand Final,University of Belgrade A,Backpack,Yale University A,Macquarie University B,false,true,false,false
